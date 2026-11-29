@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "How did your exam go?",
+      "q": "Are you attending the art exhibit?",
       "options": [
-        "It was really difficult.",
-        "I think I passed.",
-        "I didn't study enough.",
-        "I'm not sure yet."
+        "Yes, I am.",
+        "No, I'm busy.",
+        "Maybe, not sure.",
+        "I haven't decided yet."
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you get the chance to study for the history exam?\nAdvisor: Yes, I reviewed the main events. How about you?\nStudent: I focused more on the dates than the causes.\nAdvisor: That might be a good strategy. Understanding the causes could help too.",
+    "transcript": "Student: Hey, did you hear about the new art exhibit opening this weekend?\nAdvisor: Yes, I did! It's supposed to feature some local artists.\nStudent: I’m really excited to go. Do you think it will be crowded?\nAdvisor: Probably, especially during the opening. You might want to go early.",
     "questions": [
       {
-        "q": "What did the student focus on when studying?",
+        "q": "What is the main topic of their conversation?",
         "options": [
-          "Causes of events",
-          "Main events",
-          "Important dates",
-          "Historical figures"
+          "An art exhibit opening",
+          "A concert announcement",
+          "A thesis discussion",
+          "A class schedule change"
         ],
-        "correctIndex": 2,
-        "explain": "學生在學習時專注於重要的日期。"
+        "correctIndex": 0,
+        "explain": "他們的對話主要是關於一個藝術展覽的開幕。"
       },
       {
-        "q": "What advice did the advisor give?",
+        "q": "What does the advisor suggest about the timing?",
         "options": [
-          "Focus only on dates",
-          "Understand the causes",
-          "Skip studying altogether",
-          "Review past exams"
+          "Go during the week",
+          "Visit later in the day",
+          "Arrive early",
+          "Avoid the exhibit altogether"
         ],
-        "correctIndex": 1,
-        "explain": "顧問建議學生理解事件的原因。"
+        "correctIndex": 2,
+        "explain": "顧問建議學生要早點去。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The library will be closing early today at 5 PM for maintenance. Please make sure to finish your work and check out any books before that time. Thank you for your understanding!",
+    "transcript": "Attention students! The campus library will be closed for renovations from Monday to Friday next week. Please plan your study time accordingly and check online for resources you may need during this period. Thank you for your understanding.",
     "questions": [
       {
-        "q": "Why is the library closing early today?",
+        "q": "What is the library's status next week?",
         "options": [
-          "For a special event",
-          "For maintenance work",
-          "Due to a holiday",
-          "Because of staff training"
+          "Open all week",
+          "Closed for renovations",
+          "Open only on weekends",
+          "Partially open"
         ],
         "correctIndex": 1,
-        "explain": "圖書館今天提前關閉是因為維護工作。"
+        "explain": "圖書館下週將關閉進行翻新。"
       },
       {
-        "q": "What time will the library close?",
+        "q": "What should students do?",
         "options": [
-          "4 PM",
-          "5 PM",
-          "6 PM",
-          "7 PM"
+          "Study at home",
+          "Check online resources",
+          "Visit other libraries",
+          "Attend workshops"
         ],
         "correctIndex": 1,
-        "explain": "圖書館將在下午5點關閉。"
+        "explain": "學生應該檢查在線資源。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will discuss the importance of biodiversity. Biodiversity refers to the variety of life on Earth, including the variety of species, ecosystems, and genetic differences within species. It plays a critical role in sustaining ecosystem services, such as pollination, nutrient cycling, and climate regulation. A rich biodiversity can enhance resilience against environmental changes, while a loss in biodiversity can lead to ecosystem collapse. Preserving biodiversity is essential not only for the health of our planet but also for our well-being, as it directly impacts food security, clean water access, and medicinal resources.",
+    "transcript": "Today, we will discuss the concept of sustainable agriculture. Sustainable agriculture refers to farming practices that are designed to meet the needs of the present without compromising the ability of future generations to meet their own needs. This involves methods that protect the environment, enhance biodiversity, and promote animal welfare. Techniques like crop rotation, organic farming, and agroforestry are examples of sustainable practices. By prioritizing sustainability, farmers can help ensure a healthy food supply and preserve natural resources for future generations.",
     "questions": [
       {
-        "q": "What does biodiversity refer to?",
+        "q": "What is sustainable agriculture?",
         "options": [
-          "Different climates",
-          "Variety of life on Earth",
-          "Different cultures",
-          "Economic diversity"
+          "Farming without technology",
+          "Farming that protects the environment",
+          "Farming only for profit",
+          "Farming with chemicals"
         ],
         "correctIndex": 1,
-        "explain": "生物多樣性是指地球上生命的多樣性。"
+        "explain": "可持續農業是指保護環境的農業實踐。"
       },
       {
-        "q": "What is one benefit of biodiversity mentioned?",
+        "q": "Which method is NOT mentioned as sustainable?",
         "options": [
-          "Higher temperatures",
-          "Ecosystem collapse",
-          "Improved health",
-          "Resilience against changes"
+          "Crop rotation",
+          "Organic farming",
+          "Agroforestry",
+          "Conventional farming"
         ],
         "correctIndex": 3,
-        "explain": "生物多樣性可以提高對環境變化的抵抗力。"
+        "explain": "傳統農業並未被提及為可持續方法。"
       },
       {
-        "q": "How does biodiversity affect food security?",
+        "q": "What is one benefit of sustainable agriculture?",
         "options": [
-          "It decreases it",
-          "It has no impact",
-          "It improves it",
-          "It complicates it"
+          "Higher yields",
+          "Less labor",
+          "Environmental protection",
+          "Immediate profits"
         ],
         "correctIndex": 2,
-        "explain": "生物多樣性對糧食安全有正面影響。"
+        "explain": "可持續農業的好處之一是環境保護。"
       },
       {
-        "q": "Why is preserving biodiversity important?",
+        "q": "Why is sustainability important for farming?",
         "options": [
-          "For economic growth",
-          "To reduce waste",
-          "For ecosystem health",
-          "To increase pollution"
+          "To reduce costs",
+          "To ensure future food supply",
+          "To increase competition",
+          "To follow trends"
         ],
-        "correctIndex": 2,
-        "explain": "保護生物多樣性對生態系統的健康至關重要。"
+        "correctIndex": 1,
+        "explain": "可持續性對農業的重要性在於確保未來的食物供應。"
       }
     ]
   }

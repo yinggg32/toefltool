@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I enjoy reading books every evening.",
-    "My favorite season is autumn for the colors.",
-    "Cooking new recipes is a fun hobby for me.",
-    "Traveling to new places opens my mind.",
-    "Listening to music helps me relax after work.",
-    "I often go jogging in the park after dinner.",
-    "Gardening is a great way to connect with nature.",
-    "Volunteering at local shelters brings me joy and fulfillment.",
-    "I think learning a new language is both exciting and challenging.",
-    "Writing in a journal every day improves my mental clarity."
+    "I love to read books every day.",
+    "My favorite season is autumn with its colors.",
+    "I usually jog in the park in the morning.",
+    "Cooking new recipes is a fun challenge for me.",
+    "Traveling to new places opens my mind to culture.",
+    "I enjoy listening to music while I work or study.",
+    "Spending time with friends helps me relax after school.",
+    "Gardening is a great way to connect with nature and unwind.",
+    "Learning a new language can be difficult but rewarding.",
+    "Volunteering in my community makes me feel fulfilled and happy."
   ],
   "interviewScenarios": [
     {
-      "topic": "旅行經驗",
-      "intro": "You have agreed to take part in a research study about travel experiences.",
+      "topic": "旅行計劃",
+      "intro": "You have agreed to take part in a research study about travel planning.",
       "questions": [
         "Q1: Can you share a memorable trip you've taken?",
-        "Q2: What challenges did you face while traveling?",
-        "Q3: How do you think travel impacts personal growth?",
-        "Q4: What advice would you give to someone traveling for the first time?"
+        "Q2: What challenges do you face when planning a trip?",
+        "Q3: How important is travel for personal growth?",
+        "Q4: What advice would you give to someone planning their first trip?"
       ]
     },
     {
-      "topic": "音樂對生活的影響",
-      "intro": "You have agreed to take part in a research study about the influence of music in life.",
+      "topic": "音樂欣賞",
+      "intro": "You have agreed to take part in a research study about music appreciation.",
       "questions": [
-        "Q1: How has music played a role in your daily routine?",
-        "Q2: What types of music do you find most uplifting?",
-        "Q3: In your opinion, how does music affect mood and emotions?",
-        "Q4: What recommendations do you have for someone looking to explore new music genres?"
+        "Q1: What types of music do you enjoy listening to?",
+        "Q2: Have you ever attended a live concert? What was it like?",
+        "Q3: Why do you think music is important in people's lives?",
+        "Q4: How would you suggest someone explore new genres of music?"
       ]
     },
     {
-      "topic": "個人健身習慣",
-      "intro": "You have agreed to take part in a research study about personal fitness habits.",
+      "topic": "運動與健身",
+      "intro": "You have agreed to take part in a research study about fitness and exercise.",
       "questions": [
-        "Q1: What kind of fitness activities do you enjoy the most?",
-        "Q2: Have you encountered any obstacles in maintaining your fitness routine?",
-        "Q3: How important do you think fitness is for overall health?",
-        "Q4: What tips would you give someone starting their fitness journey?"
+        "Q1: What sports or activities do you participate in regularly?",
+        "Q2: What obstacles have you encountered in maintaining your fitness?",
+        "Q3: In your opinion, how does exercise impact mental health?",
+        "Q4: What tips would you give someone trying to start a fitness routine?"
       ]
     }
   ]

@@ -4,29 +4,47 @@
       "words": [
         "the",
         "students",
-        "completed",
+        "discussed",
         "the",
-        "assignment",
-        "with",
-        "great",
-        "enthusiasm"
+        "importance",
+        "of",
+        "teamwork",
+        "in",
+        "group",
+        "projects"
       ],
-      "display": "The students completed the assignment with great enthusiasm."
+      "display": "The students discussed the importance of teamwork in group projects."
     },
     {
       "words": [
         "the",
-        "results",
-        "of",
-        "the",
-        "experiment",
-        "were",
-        "surprising",
-        "to",
-        "the",
-        "researchers"
+        "researchers",
+        "published",
+        "their",
+        "findings",
+        "in",
+        "a",
+        "renowned",
+        "scientific",
+        "journal"
       ],
-      "display": "The results of the experiment were surprising to the researchers."
+      "display": "The researchers published their findings in a renowned scientific journal."
+    },
+    {
+      "words": [
+        "the",
+        "professor",
+        "asked",
+        "the",
+        "students",
+        "to",
+        "submit",
+        "their",
+        "assignments",
+        "by",
+        "friday"
+      ],
+      "display": "The professor asked the students to submit their assignments by Friday."
     },
     {
       "words": [
@@ -34,104 +52,96 @@
         "people",
         "believe",
         "that",
-        "climate",
-        "change",
+        "exercise",
         "is",
-        "a",
-        "serious",
-        "issue"
+        "essential",
+        "for",
+        "good",
+        "health"
       ],
-      "display": "Many people believe that climate change is a serious issue."
-    },
-    {
-      "words": [
-        "the",
-        "professor",
-        "encouraged",
-        "students",
-        "to",
-        "participate",
-        "in",
-        "the",
-        "discussion"
-      ],
-      "display": "The professor encouraged students to participate in the discussion."
+      "display": "Many people believe that exercise is essential for good health."
     },
     {
       "words": [
         "the",
         "library",
-        "is",
-        "a",
-        "quiet",
-        "place",
+        "will",
+        "be",
+        "closed",
         "for",
-        "studying",
-        "and",
-        "research"
+        "renovation",
+        "until",
+        "the",
+        "end",
+        "of",
+        "next",
+        "month"
       ],
-      "display": "The library is a quiet place for studying and research."
-    },
-    {
-      "words": [
-        "after",
-        "reviewing",
-        "the",
-        "feedback",
-        "the",
-        "team",
-        "decided",
-        "to",
-        "make",
-        "improvements"
-      ],
-      "display": "After reviewing the feedback the team decided to make improvements."
-    },
-    {
-      "words": [
-        "the",
-        "presentation",
-        "included",
-        "important",
-        "data",
-        "that",
-        "supported",
-        "the",
-        "main",
-        "argument"
-      ],
-      "display": "The presentation included important data that supported the main argument."
+      "display": "The library will be closed for renovation until the end of next month."
     },
     {
       "words": [
         "students",
         "should",
-        "collaborate",
-        "with",
-        "each",
-        "other",
+        "develop",
+        "good",
+        "study",
+        "habits",
         "to",
-        "enhance",
-        "their",
-        "learning"
+        "succeed",
+        "in",
+        "college"
       ],
-      "display": "Students should collaborate with each other to enhance their learning."
+      "display": "Students should develop good study habits to succeed in college."
+    },
+    {
+      "words": [
+        "the",
+        "conference",
+        "will",
+        "feature",
+        "keynote",
+        "speakers",
+        "from",
+        "various",
+        "fields",
+        "of",
+        "study"
+      ],
+      "display": "The conference will feature keynote speakers from various fields of study."
+    },
+    {
+      "words": [
+        "volunteering",
+        "can",
+        "help",
+        "students",
+        "gain",
+        "valuable",
+        "experience",
+        "and",
+        "skills",
+        "for",
+        "their",
+        "careers"
+      ],
+      "display": "Volunteering can help students gain valuable experience and skills for their careers."
     }
   ],
   "emailPrompts": [
-    "寄信給宿舍辦公室，詢問是否可以延長住宿期限。",
-    "寄信給圖書館，申請延遲歸還借的書籍。",
-    "寄信給社團，表達希望參加下次會議的意願。",
-    "寄信給教授，請教有關課程內容的問題。",
-    "寄信給客服，反映產品使用上的問題。",
-    "寄信給學校的輔導中心，詢問心理諮詢的時間安排。"
+    "寄信給教授，詢問上課時間變更的情況。",
+    "寫信給宿舍管理辦公室，反映房間內的水管問題。",
+    "寄信給圖書館，請求延長書籍的借閱期限。",
+    "寫信給社團，詢問即將舉行的活動詳細資訊。",
+    "寄信給客服，反映最近購買商品的問題。",
+    "寄信給學校行政部門，請求補發遺失的學生證。"
   ],
   "discussionPrompts": [
-    "教授問：「如何看待社交媒體在當代社會中的影響？」",
-    "教授問：「環境保護與經濟發展之間是否存在衝突？」",
-    "教授問：「教育應該以什麼為重心，知識還是技能？」",
-    "教授問：「大學應該如何應對心理健康問題？」",
-    "教授問：「科技進步是否會影響人際關係的質量？」",
-    "教授問：「文化多樣性對社會的影響是正面的還是負面的？」"
+    "教授問：「你認為科技對於現代教育的影響是正面還是負面？」",
+    "教授問：「在全球化的背景下，文化多樣性應如何被維護？」",
+    "教授問：「社交媒體對於人際關係的影響有哪些？」",
+    "教授問：「環保與經濟發展之間是否存在矛盾？」",
+    "教授問：「藝術在社會變革中扮演什麼樣的角色？」",
+    "教授問：「教育是否應該以技能為導向，而非僅僅是知識？」"
   ]
 }
