@@ -3,145 +3,139 @@
     {
       "words": [
         "the",
-        "students",
-        "discussed",
-        "the",
-        "importance",
-        "of",
-        "teamwork",
-        "in",
-        "group",
-        "projects"
-      ],
-      "display": "The students discussed the importance of teamwork in group projects."
-    },
-    {
-      "words": [
-        "the",
-        "researchers",
-        "published",
-        "their",
-        "findings",
-        "in",
-        "a",
-        "renowned",
-        "scientific",
-        "journal"
-      ],
-      "display": "The researchers published their findings in a renowned scientific journal."
-    },
-    {
-      "words": [
-        "the",
-        "professor",
-        "asked",
-        "the",
-        "students",
-        "to",
-        "submit",
-        "their",
-        "assignments",
-        "by",
-        "friday"
-      ],
-      "display": "The professor asked the students to submit their assignments by Friday."
-    },
-    {
-      "words": [
-        "many",
-        "people",
-        "believe",
+        "researcher",
+        "found",
         "that",
-        "exercise",
-        "is",
-        "essential",
-        "for",
-        "good",
+        "social",
+        "media",
+        "affects",
+        "mental",
         "health"
       ],
-      "display": "Many people believe that exercise is essential for good health."
-    },
-    {
-      "words": [
-        "the",
-        "library",
-        "will",
-        "be",
-        "closed",
-        "for",
-        "renovation",
-        "until",
-        "the",
-        "end",
-        "of",
-        "next",
-        "month"
-      ],
-      "display": "The library will be closed for renovation until the end of next month."
+      "display": "The researcher found that social media affects mental health."
     },
     {
       "words": [
         "students",
         "should",
-        "develop",
-        "good",
-        "study",
-        "habits",
-        "to",
-        "succeed",
+        "engage",
         "in",
-        "college"
+        "community",
+        "service",
+        "to",
+        "gain",
+        "valuable",
+        "experience"
       ],
-      "display": "Students should develop good study habits to succeed in college."
+      "display": "Students should engage in community service to gain valuable experience."
     },
     {
       "words": [
         "the",
-        "conference",
-        "will",
-        "feature",
-        "keynote",
-        "speakers",
-        "from",
-        "various",
-        "fields",
+        "environmental",
+        "impact",
         "of",
-        "study"
+        "plastic",
+        "pollution",
+        "is",
+        "becoming",
+        "increasingly",
+        "serious"
       ],
-      "display": "The conference will feature keynote speakers from various fields of study."
+      "display": "The environmental impact of plastic pollution is becoming increasingly serious."
     },
     {
       "words": [
-        "volunteering",
-        "can",
-        "help",
+        "the",
+        "professor",
+        "encouraged",
         "students",
-        "gain",
-        "valuable",
-        "experience",
-        "and",
-        "skills",
-        "for",
+        "to",
+        "pursue",
+        "internships",
+        "related",
+        "to",
         "their",
-        "careers"
+        "field"
       ],
-      "display": "Volunteering can help students gain valuable experience and skills for their careers."
+      "display": "The professor encouraged students to pursue internships related to their field."
+    },
+    {
+      "words": [
+        "reading",
+        "literature",
+        "can",
+        "enhance",
+        "empathy",
+        "and",
+        "understanding",
+        "of",
+        "different",
+        "cultures"
+      ],
+      "display": "Reading literature can enhance empathy and understanding of different cultures."
+    },
+    {
+      "words": [
+        "modern",
+        "technology",
+        "has",
+        "revolutionized",
+        "the",
+        "way",
+        "we",
+        "communicate",
+        "and",
+        "learn"
+      ],
+      "display": "Modern technology has revolutionized the way we communicate and learn."
+    },
+    {
+      "words": [
+        "students",
+        "should",
+        "prioritize",
+        "time",
+        "management",
+        "to",
+        "achieve",
+        "academic",
+        "success"
+      ],
+      "display": "Students should prioritize time management to achieve academic success."
+    },
+    {
+      "words": [
+        "the",
+        "global",
+        "economy",
+        "is",
+        "affected",
+        "by",
+        "various",
+        "factors",
+        "including",
+        "politics",
+        "and",
+        "trade"
+      ],
+      "display": "The global economy is affected by various factors including politics and trade."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，詢問上課時間變更的情況。",
-    "寫信給宿舍管理辦公室，反映房間內的水管問題。",
-    "寄信給圖書館，請求延長書籍的借閱期限。",
-    "寫信給社團，詢問即將舉行的活動詳細資訊。",
-    "寄信給客服，反映最近購買商品的問題。",
-    "寄信給學校行政部門，請求補發遺失的學生證。"
+    "寄信給教授，詢問有關期末報告的具體要求。",
+    "寄信給宿舍辦公室，請求更換房間的原因。",
+    "寄信給圖書館，詢問延長借書期限的政策。",
+    "寄信給學生會，表達想加入某個社團的興趣。",
+    "寄信給客服，反映最近一次購買的問題並要求解決方案。",
+    "寄信給導師，請求安排一次面談以討論學習進展。"
   ],
   "discussionPrompts": [
-    "教授問：「你認為科技對於現代教育的影響是正面還是負面？」",
-    "教授問：「在全球化的背景下，文化多樣性應如何被維護？」",
-    "教授問：「社交媒體對於人際關係的影響有哪些？」",
-    "教授問：「環保與經濟發展之間是否存在矛盾？」",
-    "教授問：「藝術在社會變革中扮演什麼樣的角色？」",
-    "教授問：「教育是否應該以技能為導向，而非僅僅是知識？」"
+    "教授問：「你認為網路對青少年心理健康的影響是正面還是負面？」",
+    "教授問：「環保與經濟發展之間的關係應該如何平衡？」",
+    "教授問：「在教育中，科技的使用是否會削弱傳統學習方法？」",
+    "教授問：「文化多樣性對社會整合的影響是什麼？」",
+    "教授問：「你認為社交媒體在政治運動中扮演了什麼角色？」",
+    "教授問：「全球變暖的主要原因是什麼，應該如何應對？」"
   ]
 }

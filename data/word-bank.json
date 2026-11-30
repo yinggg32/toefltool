@@ -10998,5 +10998,61 @@
     "zh": "計畫",
     "ex": "A comprehensive health program can address multiple health issues simultaneously.",
     "cat": "📰 每日新詞：public health"
+  },
+  {
+    "word": "separation",
+    "pos": "n.",
+    "root": "分離—separate + ion",
+    "zh": "分離",
+    "ex": "The separation of powers is a key principle in the design of democratic governments.",
+    "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "politicize",
+    "pos": "v.",
+    "root": "政治化—politic + ize",
+    "zh": "政治化",
+    "ex": "The issue has been politicized, making it difficult to reach a consensus.",
+    "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "electorate",
+    "pos": "n.",
+    "root": "選民—elect + orate",
+    "zh": "選民",
+    "ex": "The electorate plays a crucial role in shaping government policy through voting.",
+    "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "mandate",
+    "pos": "n./v.",
+    "root": "授權—man + date",
+    "zh": "授權",
+    "ex": "The government received a mandate from the voters to implement its proposed reforms.",
+    "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "diplomatic",
+    "pos": "adj.",
+    "root": "外交的—diplomat + ic",
+    "zh": "外交的",
+    "ex": "Diplomatic relations between countries can lead to increased trade and cooperation.",
+    "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "impeachment",
+    "pos": "n.",
+    "root": "彈劾—im + peach + ment",
+    "zh": "彈劾",
+    "ex": "The impeachment process was initiated following allegations of misconduct.",
+    "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "appointment",
+    "pos": "n.",
+    "root": "任命—appoint + ment",
+    "zh": "任命",
+    "ex": "The president's appointment of judges is a significant aspect of his legacy.",
+    "cat": "📰 每日新詞：political science"
   }
 ]

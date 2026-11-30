@@ -2,101 +2,107 @@
   "cloze": {
     "segments": [
       {
-        "text": "The concept of "
+        "text": "The phenomenon of photosynthesis is essential for life on Earth. It occurs primarily in plants, where chlorophyll captures sunlight. This light energy is then used to convert carbon dioxide and water into glucose, a simple sugar that serves as food for the plant. During this process, oxygen is released as a by-product, which is vital for the respiration of most living organisms. The overall equation for photosynthesis can be summarized as follows: light energy plus carbon dioxide plus water results in glucose and oxygen. This cycle not only sustains plant life but also supports the entire food chain."
       },
       {
-        "blank": "holism"
+        "blank": "sis"
       },
       {
-        "text": " in ecology emphasizes that the properties of a system cannot be understood solely by examining its parts. This approach is essential for studying complex systems such as ecosystems, where interactions between organisms and their environment play a crucial role. Researchers argue that a "
+        "text": " The intricate process not only provides essential nutrients for plants but also produces vital oxygen for other living organisms. Understanding this process is important in fields like agriculture and ecology."
       },
       {
-        "blank": "reduc"
+        "blank": "ph"
       },
       {
-        "text": "tionist perspective, which isolates variables, often fails to capture the dynamics at play. For instance, understanding predator-prey relationships requires an appreciation of the broader food web and environmental factors. Thus, holism advocates for a comprehensive "
+        "text": "otosynthesis has a direct impact on carbon cycling in ecosystems. By absorbing carbon dioxide, plants help mitigate climate change. Students studying environmental science often explore the significance of photosynthesis in relation to global warming."
       },
       {
-        "blank": "under"
+        "blank": "n"
       },
       {
-        "text": "standing that integrates various components. Overall, embracing this viewpoint leads to more effective conservation efforts, ensuring that we maintain biodiversity and ecosystem functions."
+        "text": " To grasp its full impact, one must consider both its role in energy conversion and its contribution to biodiversity."
+      },
+      {
+        "blank": "econ"
+      },
+      {
+        "text": "omics, as they intersect with plant biology."
       }
     ]
   },
   "academic": {
-    "passage": "Holism in ecology highlights the necessity of understanding ecosystems as integrated wholes rather than collections of individual parts. This perspective is vital for addressing environmental issues, as the interactions among organisms and their habitats shape ecological dynamics. A holistic approach considers various factors, such as species relationships and environmental influences, which contribute to the stability and resilience of ecosystems. By applying this framework, researchers and conservationists can design more effective strategies for preserving biodiversity and managing natural resources.",
+    "passage": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods with the help of chlorophyll. This process transforms light energy into chemical energy stored in glucose. The importance of photosynthesis extends beyond the survival of plants: it is crucial for the production of oxygen necessary for the respiration of most living organisms on Earth, thereby supporting various ecosystems. Furthermore, photosynthesis plays a pivotal role in the carbon cycle, affecting climate and supporting food webs. Students of biology frequently examine these interactions to understand ecological balance.",
     "questions": [
       {
-        "q": "What is the main idea of the passage?",
+        "q": "What is the main purpose of photosynthesis?",
         "options": [
-          "Holism is essential for understanding ecosystems.",
-          "Ecosystems consist of individual parts only.",
-          "Reductionism is the best approach in ecology.",
-          "Holism applies only to social sciences."
+          "To convert sunlight into chemical energy",
+          "To produce carbon dioxide",
+          "To release nitrogen",
+          "To decompose organic matter"
         ],
         "correctIndex": 0,
-        "explain": "這段文字的主要目的是強調整體論在生態學中的重要性，這是解釋生態系統的關鍵。"
+        "explain": "光合作用的主要目的是將陽光轉換為化學能。"
       },
       {
-        "q": "What does the passage suggest about reductionism?",
+        "q": "What is produced as a by-product of photosynthesis?",
         "options": [
-          "It is more effective than holism.",
-          "It often isolates variables.",
-          "It helps in understanding ecosystems.",
-          "It is a modern approach."
-        ],
-        "correctIndex": 1,
-        "explain": "這段文字指出還原主義常常無法捕捉生態系統中變量之間的相互作用，因此不如整體論有效。"
-      },
-      {
-        "q": "What can be inferred about the relationship between species?",
-        "options": [
-          "Species exist in isolation.",
-          "Species interactions are unimportant.",
-          "Species interactions are key to ecosystem stability.",
-          "Species have no impact on their environment."
+          "Glucose",
+          "Carbon dioxide",
+          "Oxygen",
+          "Nitrogen"
         ],
         "correctIndex": 2,
-        "explain": "根據文中內容，物種之間的互動對生態系統的穩定性至關重要。"
+        "explain": "光合作用的副產品是氧氣，這是許多生物呼吸所需的。"
       },
       {
-        "q": "What does the term 'biodiversity' refer to in this context?",
+        "q": "How does photosynthesis contribute to climate change mitigation?",
         "options": [
-          "Variety of ecosystems",
-          "Diversity of species",
-          "Health of environments",
-          "Number of individuals in a species"
+          "By releasing greenhouse gases",
+          "By absorbing carbon dioxide",
+          "By increasing temperature",
+          "By promoting deforestation"
         ],
         "correctIndex": 1,
-        "explain": "在這裡，'生物多樣性'指的是物種的多樣性，這對於生態系統的健康和穩定至關重要。"
+        "explain": "光合作用通過吸收二氧化碳來減緩氣候變化。"
+      },
+      {
+        "q": "What term refers to the energy stored in glucose?",
+        "options": [
+          "Kinetic energy",
+          "Potential energy",
+          "Chemical energy",
+          "Thermal energy"
+        ],
+        "correctIndex": 2,
+        "explain": "儲存在葡萄糖中的能量稱為化學能。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The campus library will be closed for maintenance on Saturday, November 5th. Please plan accordingly and return any borrowed materials by Friday to avoid late fees. Thank you for your understanding!",
+    "passage": "Attention students! The university library will be undergoing renovations starting next week. Please make sure to return any books you have checked out before the construction begins. Additionally, alternative study spaces will be available in the student center during this time.",
     "questions": [
       {
-        "q": "When will the library be closed?",
+        "q": "When will the library renovations begin?",
         "options": [
-          "Saturday, November 5th",
-          "Friday, November 4th",
-          "Monday, November 7th",
-          "Sunday, November 6th"
+          "Next month",
+          "Next week",
+          "Today",
+          "Next semester"
         ],
-        "correctIndex": 0,
-        "explain": "根據通告，圖書館將於11月5日（星期六）關閉進行維護。"
+        "correctIndex": 1,
+        "explain": "圖書館的翻新將在下週開始。"
       },
       {
-        "q": "What should students do with borrowed materials?",
+        "q": "Where can students study while the library is closed?",
         "options": [
-          "Return them by Friday",
-          "Keep them until Monday",
-          "Ignore the notice",
-          "Return them on Saturday"
+          "In their dorms",
+          "In classrooms",
+          "In the student center",
+          "At home"
         ],
-        "correctIndex": 0,
-        "explain": "學生應在星期五之前歸還借出的資料，以避免逾期罰款。"
+        "correctIndex": 2,
+        "explain": "在圖書館關閉期間，學生可以在學生中心學習。"
       }
     ]
   }

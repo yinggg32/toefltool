@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I love to read books every day.",
-    "My favorite season is autumn with its colors.",
-    "I usually jog in the park in the morning.",
-    "Cooking new recipes is a fun challenge for me.",
-    "Traveling to new places opens my mind to culture.",
-    "I enjoy listening to music while I work or study.",
-    "Spending time with friends helps me relax after school.",
-    "Gardening is a great way to connect with nature and unwind.",
-    "Learning a new language can be difficult but rewarding.",
-    "Volunteering in my community makes me feel fulfilled and happy."
+    "I love reading books in my free time.",
+    "Cooking new recipes is always exciting for me.",
+    "I often go for walks in the park near my house.",
+    "Traveling to different countries broadens your perspective.",
+    "Listening to music helps me relax after a long day.",
+    "I enjoy painting because it allows me to express myself.",
+    "Gardening teaches patience and gives a sense of accomplishment.",
+    "Volunteering in my community makes me feel connected to others.",
+    "Learning a new language can be challenging but very rewarding.",
+    "Exploring local history can reveal fascinating stories about our past."
   ],
   "interviewScenarios": [
     {
-      "topic": "旅行計劃",
-      "intro": "You have agreed to take part in a research study about travel planning.",
+      "topic": "環保意識",
+      "intro": "You have agreed to take part in a research study about environmental awareness.",
       "questions": [
-        "Q1: Can you share a memorable trip you've taken?",
-        "Q2: What challenges do you face when planning a trip?",
-        "Q3: How important is travel for personal growth?",
-        "Q4: What advice would you give to someone planning their first trip?"
+        "Q1: Can you share an experience when you became aware of environmental issues?",
+        "Q2: What challenges do you think people face in being environmentally conscious?",
+        "Q3: In your opinion, why is it important to promote environmental awareness?",
+        "Q4: What advice would you give someone who wants to become more eco-friendly?"
       ]
     },
     {
-      "topic": "音樂欣賞",
-      "intro": "You have agreed to take part in a research study about music appreciation.",
+      "topic": "家鄉文化",
+      "intro": "You have agreed to take part in a research study about hometown culture.",
       "questions": [
-        "Q1: What types of music do you enjoy listening to?",
-        "Q2: Have you ever attended a live concert? What was it like?",
-        "Q3: Why do you think music is important in people's lives?",
-        "Q4: How would you suggest someone explore new genres of music?"
+        "Q1: What is a memorable experience you have related to your hometown's culture?",
+        "Q2: How do you think culture influences the community where you live?",
+        "Q3: What are the benefits of appreciating and preserving local culture?",
+        "Q4: How would you encourage others to learn more about their own culture?"
       ]
     },
     {
-      "topic": "運動與健身",
-      "intro": "You have agreed to take part in a research study about fitness and exercise.",
+      "topic": "時間管理",
+      "intro": "You have agreed to take part in a research study about time management.",
       "questions": [
-        "Q1: What sports or activities do you participate in regularly?",
-        "Q2: What obstacles have you encountered in maintaining your fitness?",
-        "Q3: In your opinion, how does exercise impact mental health?",
-        "Q4: What tips would you give someone trying to start a fitness routine?"
+        "Q1: Can you describe a time when you struggled with managing your time?",
+        "Q2: What factors do you think complicate time management for students?",
+        "Q3: How do you feel about the importance of effective time management?",
+        "Q4: What tips would you offer for someone looking to improve their time management skills?"
       ]
     }
   ]

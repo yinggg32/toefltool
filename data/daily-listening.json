@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "Are you attending the art exhibit?",
+      "q": "What do you think about the new library hours?",
       "options": [
-        "Yes, I am.",
-        "No, I'm busy.",
-        "Maybe, not sure.",
-        "I haven't decided yet."
+        "They're great!",
+        "Not enough time.",
+        "I prefer the old hours.",
+        "I didn't notice."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you hear about the new art exhibit opening this weekend?\nAdvisor: Yes, I did! It's supposed to feature some local artists.\nStudent: I’m really excited to go. Do you think it will be crowded?\nAdvisor: Probably, especially during the opening. You might want to go early.",
+    "transcript": "Student: Hey, have you seen the new library hours?\nAdvisor: Yes, I just heard they extended them! What do you think?\nStudent: I think they're great! It gives us more time to study after classes.\nAdvisor: Absolutely! It seems like they listened to student feedback on this.",
     "questions": [
       {
-        "q": "What is the main topic of their conversation?",
+        "q": "What is the student’s opinion about the new library hours?",
         "options": [
-          "An art exhibit opening",
-          "A concert announcement",
-          "A thesis discussion",
-          "A class schedule change"
+          "They are beneficial.",
+          "They are confusing.",
+          "They are too restrictive.",
+          "They are unchanged."
         ],
         "correctIndex": 0,
-        "explain": "他們的對話主要是關於一個藝術展覽的開幕。"
+        "explain": "學生認為新的圖書館開放時間是有益的。"
       },
       {
-        "q": "What does the advisor suggest about the timing?",
+        "q": "What did the advisor say about the changes?",
         "options": [
-          "Go during the week",
-          "Visit later in the day",
-          "Arrive early",
-          "Avoid the exhibit altogether"
+          "They are temporary.",
+          "They were unexpected.",
+          "They came from student feedback.",
+          "They are too short."
         ],
         "correctIndex": 2,
-        "explain": "顧問建議學生要早點去。"
+        "explain": "顧問提到這些變更是基於學生的反饋。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The campus library will be closed for renovations from Monday to Friday next week. Please plan your study time accordingly and check online for resources you may need during this period. Thank you for your understanding.",
+    "transcript": "Attention students! Starting next week, the campus gym will open at 6 AM instead of 7 AM. This change aims to accommodate early risers and those with morning classes. Thank you for your understanding.",
     "questions": [
       {
-        "q": "What is the library's status next week?",
+        "q": "What is the main purpose of the announcement?",
         "options": [
-          "Open all week",
-          "Closed for renovations",
-          "Open only on weekends",
-          "Partially open"
+          "To inform about gym hours.",
+          "To explain gym fees.",
+          "To discuss gym equipment.",
+          "To promote gym classes."
         ],
-        "correctIndex": 1,
-        "explain": "圖書館下週將關閉進行翻新。"
+        "correctIndex": 0,
+        "explain": "這個公告的主要目的是通知學生健身房的開放時間。"
       },
       {
-        "q": "What should students do?",
+        "q": "When will the gym open?",
         "options": [
-          "Study at home",
-          "Check online resources",
-          "Visit other libraries",
-          "Attend workshops"
+          "At 5 AM.",
+          "At 6 AM.",
+          "At 7 AM.",
+          "At 8 AM."
         ],
         "correctIndex": 1,
-        "explain": "學生應該檢查在線資源。"
+        "explain": "健身房將在早上6點開放。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will discuss the concept of sustainable agriculture. Sustainable agriculture refers to farming practices that are designed to meet the needs of the present without compromising the ability of future generations to meet their own needs. This involves methods that protect the environment, enhance biodiversity, and promote animal welfare. Techniques like crop rotation, organic farming, and agroforestry are examples of sustainable practices. By prioritizing sustainability, farmers can help ensure a healthy food supply and preserve natural resources for future generations.",
+    "transcript": "Today, we will discuss the concept of ecosystem services, which are the benefits that nature provides to humans. These include provisioning services, like food and water; regulating services, such as climate regulation and flood control; supporting services, which maintain ecosystem functions; and cultural services, such as recreational and spiritual benefits. Understanding these services helps us appreciate the environment's role in our lives and encourages sustainable practices to protect them.",
     "questions": [
       {
-        "q": "What is sustainable agriculture?",
+        "q": "What are provisioning services?",
         "options": [
-          "Farming without technology",
-          "Farming that protects the environment",
-          "Farming only for profit",
-          "Farming with chemicals"
+          "Food and water.",
+          "Cultural benefits.",
+          "Climate regulation.",
+          "Recreational activities."
+        ],
+        "correctIndex": 0,
+        "explain": "提供服務是指食物和水等供應。"
+      },
+      {
+        "q": "What is one example of regulating services?",
+        "options": [
+          "Food production.",
+          "Flood control.",
+          "Ecosystem maintenance.",
+          "Cultural activities."
         ],
         "correctIndex": 1,
-        "explain": "可持續農業是指保護環境的農業實踐。"
+        "explain": "調節服務的一個例子是洪水控制。"
       },
       {
-        "q": "Which method is NOT mentioned as sustainable?",
+        "q": "Why is understanding ecosystem services important?",
         "options": [
-          "Crop rotation",
-          "Organic farming",
-          "Agroforestry",
-          "Conventional farming"
-        ],
-        "correctIndex": 3,
-        "explain": "傳統農業並未被提及為可持續方法。"
-      },
-      {
-        "q": "What is one benefit of sustainable agriculture?",
-        "options": [
-          "Higher yields",
-          "Less labor",
-          "Environmental protection",
-          "Immediate profits"
+          "To appreciate art.",
+          "To promote technology.",
+          "To encourage sustainable practices.",
+          "To increase profits."
         ],
         "correctIndex": 2,
-        "explain": "可持續農業的好處之一是環境保護。"
+        "explain": "理解生態系統服務的重要性在於促進可持續的做法。"
       },
       {
-        "q": "Why is sustainability important for farming?",
+        "q": "What type of service includes recreational activities?",
         "options": [
-          "To reduce costs",
-          "To ensure future food supply",
-          "To increase competition",
-          "To follow trends"
+          "Supporting services.",
+          "Cultural services.",
+          "Provisioning services.",
+          "Regulating services."
         ],
         "correctIndex": 1,
-        "explain": "可持續性對農業的重要性在於確保未來的食物供應。"
+        "explain": "包括娛樂活動的服務是文化服務。"
       }
     ]
   }
