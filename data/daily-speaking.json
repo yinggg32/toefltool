@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I love reading books in my free time.",
-    "Cooking new recipes is always exciting for me.",
-    "I often go for walks in the park near my house.",
-    "Traveling to different countries broadens your perspective.",
-    "Listening to music helps me relax after a long day.",
-    "I enjoy painting because it allows me to express myself.",
-    "Gardening teaches patience and gives a sense of accomplishment.",
-    "Volunteering in my community makes me feel connected to others.",
-    "Learning a new language can be challenging but very rewarding.",
-    "Exploring local history can reveal fascinating stories about our past."
+    "I enjoy reading books every day.",
+    "My favorite hobby is painting landscapes.",
+    "Traveling offers new experiences and perspectives.",
+    "Cooking allows me to express my creativity.",
+    "Exercise helps me maintain my physical health.",
+    "Listening to music can improve my mood significantly.",
+    "Learning new languages opens many opportunities for communication.",
+    "Gardening is a relaxing and rewarding pastime for me.",
+    "Volunteering at local shelters helps strengthen community bonds.",
+    "Exploring different cultures enriches our understanding of the world."
   ],
   "interviewScenarios": [
     {
-      "topic": "環保意識",
-      "intro": "You have agreed to take part in a research study about environmental awareness.",
+      "topic": "飲食習慣",
+      "intro": "You have agreed to take part in a research study about eating habits.",
       "questions": [
-        "Q1: Can you share an experience when you became aware of environmental issues?",
-        "Q2: What challenges do you think people face in being environmentally conscious?",
-        "Q3: In your opinion, why is it important to promote environmental awareness?",
-        "Q4: What advice would you give someone who wants to become more eco-friendly?"
+        "Q1: Can you describe your typical eating habits?",
+        "Q2: Have you faced any challenges in maintaining a healthy diet?",
+        "Q3: What do you think about the importance of nutrition in daily life?",
+        "Q4: What advice would you give someone trying to eat healthier?"
       ]
     },
     {
-      "topic": "家鄉文化",
-      "intro": "You have agreed to take part in a research study about hometown culture.",
+      "topic": "運動習慣",
+      "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
-        "Q1: What is a memorable experience you have related to your hometown's culture?",
-        "Q2: How do you think culture influences the community where you live?",
-        "Q3: What are the benefits of appreciating and preserving local culture?",
-        "Q4: How would you encourage others to learn more about their own culture?"
+        "Q1: What types of exercise do you enjoy the most?",
+        "Q2: Have you ever struggled to stay motivated to work out?",
+        "Q3: In your opinion, how does regular exercise affect mental health?",
+        "Q4: What tips would you offer to someone starting a new fitness routine?"
       ]
     },
     {
-      "topic": "時間管理",
-      "intro": "You have agreed to take part in a research study about time management.",
+      "topic": "旅行經歷",
+      "intro": "You have agreed to take part in a research study about travel experiences.",
       "questions": [
-        "Q1: Can you describe a time when you struggled with managing your time?",
-        "Q2: What factors do you think complicate time management for students?",
-        "Q3: How do you feel about the importance of effective time management?",
-        "Q4: What tips would you offer for someone looking to improve their time management skills?"
+        "Q1: What was your most memorable travel experience?",
+        "Q2: What challenges did you face while traveling abroad?",
+        "Q3: How do you feel travel impacts a person's perspective on life?",
+        "Q4: What suggestions would you give to someone planning their first trip?"
       ]
     }
   ]

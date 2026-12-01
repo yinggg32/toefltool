@@ -3,139 +3,135 @@
     {
       "words": [
         "the",
-        "researcher",
-        "found",
-        "that",
-        "social",
-        "media",
-        "affects",
-        "mental",
-        "health"
-      ],
-      "display": "The researcher found that social media affects mental health."
-    },
-    {
-      "words": [
         "students",
-        "should",
-        "engage",
-        "in",
-        "community",
-        "service",
+        "need",
         "to",
-        "gain",
-        "valuable",
-        "experience"
+        "submit",
+        "their",
+        "assignments",
+        "by",
+        "friday"
       ],
-      "display": "Students should engage in community service to gain valuable experience."
+      "display": "The students need to submit their assignments by Friday."
     },
     {
       "words": [
         "the",
-        "environmental",
-        "impact",
-        "of",
-        "plastic",
-        "pollution",
-        "is",
-        "becoming",
-        "increasingly",
-        "serious"
+        "research",
+        "findings",
+        "were",
+        "presented",
+        "at",
+        "the",
+        "international",
+        "conference"
       ],
-      "display": "The environmental impact of plastic pollution is becoming increasingly serious."
+      "display": "The research findings were presented at the international conference."
+    },
+    {
+      "words": [
+        "she",
+        "enjoys",
+        "reading",
+        "books",
+        "about",
+        "history",
+        "and",
+        "science"
+      ],
+      "display": "She enjoys reading books about history and science."
+    },
+    {
+      "words": [
+        "the",
+        "team",
+        "worked",
+        "hard",
+        "to",
+        "complete",
+        "the",
+        "project",
+        "on",
+        "time"
+      ],
+      "display": "The team worked hard to complete the project on time."
+    },
+    {
+      "words": [
+        "we",
+        "should",
+        "discuss",
+        "the",
+        "results",
+        "of",
+        "the",
+        "survey",
+        "in",
+        "the",
+        "next",
+        "meeting"
+      ],
+      "display": "We should discuss the results of the survey in the next meeting."
     },
     {
       "words": [
         "the",
         "professor",
         "encouraged",
+        "her",
         "students",
         "to",
-        "pursue",
-        "internships",
-        "related",
-        "to",
-        "their",
-        "field"
-      ],
-      "display": "The professor encouraged students to pursue internships related to their field."
-    },
-    {
-      "words": [
-        "reading",
-        "literature",
-        "can",
-        "enhance",
-        "empathy",
-        "and",
-        "understanding",
-        "of",
-        "different",
-        "cultures"
-      ],
-      "display": "Reading literature can enhance empathy and understanding of different cultures."
-    },
-    {
-      "words": [
-        "modern",
-        "technology",
-        "has",
-        "revolutionized",
+        "participate",
+        "in",
         "the",
-        "way",
-        "we",
-        "communicate",
-        "and",
-        "learn"
+        "research"
       ],
-      "display": "Modern technology has revolutionized the way we communicate and learn."
+      "display": "The professor encouraged her students to participate in the research."
     },
     {
       "words": [
-        "students",
-        "should",
-        "prioritize",
-        "time",
-        "management",
+        "he",
+        "plans",
         "to",
-        "achieve",
-        "academic",
-        "success"
+        "study",
+        "abroad",
+        "to",
+        "gain",
+        "more",
+        "cultural",
+        "experience"
       ],
-      "display": "Students should prioritize time management to achieve academic success."
+      "display": "He plans to study abroad to gain more cultural experience."
     },
     {
       "words": [
         "the",
-        "global",
-        "economy",
-        "is",
-        "affected",
-        "by",
-        "various",
-        "factors",
-        "including",
-        "politics",
-        "and",
-        "trade"
+        "library",
+        "will",
+        "be",
+        "closed",
+        "for",
+        "renovation",
+        "next",
+        "month"
       ],
-      "display": "The global economy is affected by various factors including politics and trade."
+      "display": "The library will be closed for renovation next month."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，詢問有關期末報告的具體要求。",
-    "寄信給宿舍辦公室，請求更換房間的原因。",
-    "寄信給圖書館，詢問延長借書期限的政策。",
-    "寄信給學生會，表達想加入某個社團的興趣。",
-    "寄信給客服，反映最近一次購買的問題並要求解決方案。",
-    "寄信給導師，請求安排一次面談以討論學習進展。"
+    "寄信給教授，詢問關於期末報告的主題與要求。",
+    "寄信給宿舍辦公室，反映水管問題並請求維修。",
+    "寄信給圖書館，詢問書籍的歸還期限及罰款政策。",
+    "寄信給俱樂部負責人，表達希望參加社團活動的意願。",
+    "寄信給客服部門，反映產品的使用問題並請求幫助。",
+    "寄信給學校的輔導老師，討論選課的建議與意見。"
   ],
   "discussionPrompts": [
-    "教授問：「你認為網路對青少年心理健康的影響是正面還是負面？」",
-    "教授問：「環保與經濟發展之間的關係應該如何平衡？」",
-    "教授問：「在教育中，科技的使用是否會削弱傳統學習方法？」",
-    "教授問：「文化多樣性對社會整合的影響是什麼？」",
-    "教授問：「你認為社交媒體在政治運動中扮演了什麼角色？」",
-    "教授問：「全球變暖的主要原因是什麼，應該如何應對？」"
+    "教授問：「教育體制應該如何調整以適應現代技術？」",
+    "教授問：「社交媒體對青少年的心理健康有何影響？」",
+    "教授問：「可持續發展的經濟模式應當如何實施？」",
+    "教授問：「全球化對文化多樣性造成了什麼影響？」",
+    "教授問：「氣候變化的主要原因是什麼？」",
+    "教授問：「獨立思考與合作學習的平衡應該如何維持？」"
   ]
 }

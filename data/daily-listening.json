@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What do you think about the new library hours?",
+      "q": "What time does the library open?",
       "options": [
-        "They're great!",
-        "Not enough time.",
-        "I prefer the old hours.",
-        "I didn't notice."
+        "At 8 AM",
+        "At 10 AM",
+        "At noon",
+        "At 6 PM"
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, have you seen the new library hours?\nAdvisor: Yes, I just heard they extended them! What do you think?\nStudent: I think they're great! It gives us more time to study after classes.\nAdvisor: Absolutely! It seems like they listened to student feedback on this.",
+    "transcript": "Student: Hi, do you know where the art gallery is?\nAdvisor: Yes, it's on the second floor of the student center.\nStudent: Thanks! Is there an admission fee?\nAdvisor: No, it's free for all students.",
     "questions": [
       {
-        "q": "What is the student’s opinion about the new library hours?",
+        "q": "Where is the art gallery located?",
         "options": [
-          "They are beneficial.",
-          "They are confusing.",
-          "They are too restrictive.",
-          "They are unchanged."
-        ],
-        "correctIndex": 0,
-        "explain": "學生認為新的圖書館開放時間是有益的。"
-      },
-      {
-        "q": "What did the advisor say about the changes?",
-        "options": [
-          "They are temporary.",
-          "They were unexpected.",
-          "They came from student feedback.",
-          "They are too short."
+          "On the first floor",
+          "In the library",
+          "On the second floor",
+          "Near the cafeteria"
         ],
         "correctIndex": 2,
-        "explain": "顧問提到這些變更是基於學生的反饋。"
+        "explain": "藝術畫廊位於學生中心的二樓。"
+      },
+      {
+        "q": "Is there a fee to enter the gallery?",
+        "options": [
+          "Yes, $5",
+          "Yes, $10",
+          "No, it's free",
+          "Only on weekends"
+        ],
+        "correctIndex": 2,
+        "explain": "進入畫廊是免費的，對所有學生開放。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! Starting next week, the campus gym will open at 6 AM instead of 7 AM. This change aims to accommodate early risers and those with morning classes. Thank you for your understanding.",
+    "transcript": "Attention students! The campus will host a cultural festival this Saturday from 12 PM to 6 PM. Join us for food, music, and performances from diverse cultures. All are welcome!",
     "questions": [
       {
-        "q": "What is the main purpose of the announcement?",
+        "q": "When is the cultural festival?",
         "options": [
-          "To inform about gym hours.",
-          "To explain gym fees.",
-          "To discuss gym equipment.",
-          "To promote gym classes."
-        ],
-        "correctIndex": 0,
-        "explain": "這個公告的主要目的是通知學生健身房的開放時間。"
-      },
-      {
-        "q": "When will the gym open?",
-        "options": [
-          "At 5 AM.",
-          "At 6 AM.",
-          "At 7 AM.",
-          "At 8 AM."
+          "This Friday",
+          "This Saturday",
+          "Next Saturday",
+          "Next Sunday"
         ],
         "correctIndex": 1,
-        "explain": "健身房將在早上6點開放。"
+        "explain": "文化節將於本週六舉行。"
+      },
+      {
+        "q": "What can students expect at the festival?",
+        "options": [
+          "Only food",
+          "Only performances",
+          "Food and music",
+          "No activities"
+        ],
+        "correctIndex": 2,
+        "explain": "學生可以期待有食物和音樂等多樣活動。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will discuss the concept of ecosystem services, which are the benefits that nature provides to humans. These include provisioning services, like food and water; regulating services, such as climate regulation and flood control; supporting services, which maintain ecosystem functions; and cultural services, such as recreational and spiritual benefits. Understanding these services helps us appreciate the environment's role in our lives and encourages sustainable practices to protect them.",
+    "transcript": "Today, we'll discuss the concept of renewable energy. Renewable energy comes from sources that are naturally replenished, such as sunlight, wind, and water. Unlike fossil fuels, which can deplete and harm the environment, renewable resources are sustainable and have a much lower carbon footprint. The transition to renewable energy is essential in combating climate change and reducing greenhouse gas emissions. Furthermore, innovations in technology have made harnessing these energy sources more efficient and cost-effective. By investing in renewable energy, we can create a cleaner, healthier planet for future generations.",
     "questions": [
       {
-        "q": "What are provisioning services?",
+        "q": "What is renewable energy?",
         "options": [
-          "Food and water.",
-          "Cultural benefits.",
-          "Climate regulation.",
-          "Recreational activities."
-        ],
-        "correctIndex": 0,
-        "explain": "提供服務是指食物和水等供應。"
-      },
-      {
-        "q": "What is one example of regulating services?",
-        "options": [
-          "Food production.",
-          "Flood control.",
-          "Ecosystem maintenance.",
-          "Cultural activities."
+          "Energy from fossils",
+          "Naturally replenished energy",
+          "Nuclear energy",
+          "Non-renewable resources"
         ],
         "correctIndex": 1,
-        "explain": "調節服務的一個例子是洪水控制。"
+        "explain": "可再生能源是來自自然補充的資源。"
       },
       {
-        "q": "Why is understanding ecosystem services important?",
+        "q": "Why is renewable energy important?",
         "options": [
-          "To appreciate art.",
-          "To promote technology.",
-          "To encourage sustainable practices.",
-          "To increase profits."
-        ],
-        "correctIndex": 2,
-        "explain": "理解生態系統服務的重要性在於促進可持續的做法。"
-      },
-      {
-        "q": "What type of service includes recreational activities?",
-        "options": [
-          "Supporting services.",
-          "Cultural services.",
-          "Provisioning services.",
-          "Regulating services."
+          "It is cheaper",
+          "It helps combat climate change",
+          "It is easy to use",
+          "It requires no technology"
         ],
         "correctIndex": 1,
-        "explain": "包括娛樂活動的服務是文化服務。"
+        "explain": "可再生能源對抗氣候變化至關重要。"
+      },
+      {
+        "q": "What are some examples of renewable energy sources?",
+        "options": [
+          "Coal and oil",
+          "Sunlight and wind",
+          "Natural gas",
+          "Uranium"
+        ],
+        "correctIndex": 1,
+        "explain": "太陽能和風能是可再生能源的例子。"
+      },
+      {
+        "q": "How does renewable energy impact the environment?",
+        "options": [
+          "It harms the environment",
+          "It has a lower carbon footprint",
+          "It uses more resources",
+          "It requires more land"
+        ],
+        "correctIndex": 1,
+        "explain": "可再生能源對環境影響較小，碳足跡較低。"
       }
     ]
   }
