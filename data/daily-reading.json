@@ -2,107 +2,113 @@
   "cloze": {
     "segments": [
       {
-        "text": "The phenomenon of photosynthesis is essential for life on Earth. It occurs primarily in plants, where chlorophyll captures sunlight. This light energy is then used to convert carbon dioxide and water into glucose, a simple sugar that serves as food for the plant. During this process, oxygen is released as a by-product, which is vital for the respiration of most living organisms. The overall equation for photosynthesis can be summarized as follows: light energy plus carbon dioxide plus water results in glucose and oxygen. This cycle not only sustains plant life but also supports the entire food chain."
+        "text": "The process of photosynthesis is essential for life on Earth. Plants take in carbon diox"
       },
       {
-        "blank": "sis"
+        "blank": "ide"
       },
       {
-        "text": " The intricate process not only provides essential nutrients for plants but also produces vital oxygen for other living organisms. Understanding this process is important in fields like agriculture and ecology."
+        "text": " and sunlight to produce oxygen and glucose through a series of chemical reactions. This pro"
       },
       {
-        "blank": "ph"
+        "blank": "cess"
       },
       {
-        "text": "otosynthesis has a direct impact on carbon cycling in ecosystems. By absorbing carbon dioxide, plants help mitigate climate change. Students studying environmental science often explore the significance of photosynthesis in relation to global warming."
+        "text": " is crucial not only for the plants themselves but also for all living organisms that depend on oxygen. The"
       },
       {
-        "blank": "n"
+        "blank": "gluco"
       },
       {
-        "text": " To grasp its full impact, one must consider both its role in energy conversion and its contribution to biodiversity."
+        "text": "se produced serves as an energy source for plants and is also a primary food source for herbivores, which in turn"
       },
       {
-        "blank": "econ"
+        "blank": "con"
       },
       {
-        "text": "omics, as they intersect with plant biology."
+        "text": "tribute to the energy needs of carnivores. Understanding photosynthesis helps us appreciate the intricate balance of"
+      },
+      {
+        "blank": "eco"
+      },
+      {
+        "text": "systems and the importance of preserving plant life."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods with the help of chlorophyll. This process transforms light energy into chemical energy stored in glucose. The importance of photosynthesis extends beyond the survival of plants: it is crucial for the production of oxygen necessary for the respiration of most living organisms on Earth, thereby supporting various ecosystems. Furthermore, photosynthesis plays a pivotal role in the carbon cycle, affecting climate and supporting food webs. Students of biology frequently examine these interactions to understand ecological balance.",
+    "passage": "Photosynthesis is a biochemical process in which green plants, algae, and some bacteria convert light energy into chemical energy. This process occurs primarily in the chloroplasts of plant cells, where chlorophyll captures sunlight. The overall chemical reaction can be summarized as carbon dioxide plus water, in the presence of light, yielding glucose and oxygen. This remarkable transformation supports not only plant life but also sustains life on Earth by providing oxygen and forming the basis of food chains.",
     "questions": [
       {
-        "q": "What is the main purpose of photosynthesis?",
+        "q": "What is the main idea of the passage?",
         "options": [
-          "To convert sunlight into chemical energy",
-          "To produce carbon dioxide",
-          "To release nitrogen",
-          "To decompose organic matter"
+          "Photosynthesis is crucial for life on Earth.",
+          "Chloroplasts are found in plant cells.",
+          "Oxygen is produced as a byproduct of photosynthesis.",
+          "Glucose serves as food for herbivores."
         ],
         "correctIndex": 0,
-        "explain": "光合作用的主要目的是將陽光轉換為化學能。"
+        "explain": "這段文字的主旨是光合作用對地球生命的重要性。"
       },
       {
-        "q": "What is produced as a by-product of photosynthesis?",
+        "q": "Where does photosynthesis primarily occur?",
         "options": [
-          "Glucose",
-          "Carbon dioxide",
-          "Oxygen",
-          "Nitrogen"
+          "In the cytoplasm",
+          "In the mitochondria",
+          "In the chloroplasts",
+          "In the nucleus"
         ],
         "correctIndex": 2,
-        "explain": "光合作用的副產品是氧氣，這是許多生物呼吸所需的。"
+        "explain": "光合作用主要發生在植物細胞的葉綠體中。"
       },
       {
-        "q": "How does photosynthesis contribute to climate change mitigation?",
+        "q": "What can be inferred about the role of oxygen produced during photosynthesis?",
         "options": [
-          "By releasing greenhouse gases",
-          "By absorbing carbon dioxide",
-          "By increasing temperature",
-          "By promoting deforestation"
+          "It is harmful to plants.",
+          "It is used by animals for respiration.",
+          "It is unnecessary for life.",
+          "It only benefits herbivores."
         ],
         "correctIndex": 1,
-        "explain": "光合作用通過吸收二氧化碳來減緩氣候變化。"
+        "explain": "氧氣是光合作用的副產品，動物需要它進行呼吸。"
       },
       {
-        "q": "What term refers to the energy stored in glucose?",
+        "q": "What does the term 'chlorophyll' refer to?",
         "options": [
-          "Kinetic energy",
-          "Potential energy",
-          "Chemical energy",
-          "Thermal energy"
+          "A type of glucose",
+          "The energy source for plants",
+          "The pigment that captures sunlight",
+          "A structure within the nucleus"
         ],
         "correctIndex": 2,
-        "explain": "儲存在葡萄糖中的能量稱為化學能。"
+        "explain": "葉綠素是捕捉陽光的色素。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The university library will be undergoing renovations starting next week. Please make sure to return any books you have checked out before the construction begins. Additionally, alternative study spaces will be available in the student center during this time.",
+    "passage": "Attention students! The library will be closed for renovations from March 1 to March 15. Please plan accordingly for your study needs. Thank you for your understanding.",
     "questions": [
       {
-        "q": "When will the library renovations begin?",
+        "q": "When will the library be closed?",
         "options": [
-          "Next month",
-          "Next week",
-          "Today",
-          "Next semester"
+          "March 1 to March 15",
+          "March 1 to March 10",
+          "April 1 to April 15",
+          "February 28 to March 5"
         ],
-        "correctIndex": 1,
-        "explain": "圖書館的翻新將在下週開始。"
+        "correctIndex": 0,
+        "explain": "圖書館會在3月1日至3月15日關閉，這段時間要注意。"
       },
       {
-        "q": "Where can students study while the library is closed?",
+        "q": "What should students do in light of the library closure?",
         "options": [
-          "In their dorms",
-          "In classrooms",
-          "In the student center",
-          "At home"
+          "Visit during renovations",
+          "Plan their study needs",
+          "Ignore the closure",
+          "Reduce their study time"
         ],
-        "correctIndex": 2,
-        "explain": "在圖書館關閉期間，學生可以在學生中心學習。"
+        "correctIndex": 1,
+        "explain": "學生應該根據圖書館的關閉計劃好他們的學習需求。"
       }
     ]
   }

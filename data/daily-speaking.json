@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I enjoy reading books every day.",
-    "My favorite hobby is painting landscapes.",
-    "Traveling offers new experiences and perspectives.",
-    "Cooking allows me to express my creativity.",
-    "Exercise helps me maintain my physical health.",
-    "Listening to music can improve my mood significantly.",
-    "Learning new languages opens many opportunities for communication.",
-    "Gardening is a relaxing and rewarding pastime for me.",
-    "Volunteering at local shelters helps strengthen community bonds.",
-    "Exploring different cultures enriches our understanding of the world."
+    "I enjoy reading books in my free time.",
+    "Cooking is a great way to relax after work.",
+    "Traveling allows me to learn about different cultures.",
+    "Listening to music helps me focus while studying.",
+    "I often go for walks in the park near my home.",
+    "Gardening teaches me patience and responsibility.",
+    "Participating in sports improves my physical fitness.",
+    "Volunteering at local charities gives me a sense of purpose.",
+    "Finding new hobbies can help with personal growth.",
+    "Taking short breaks during study sessions boosts my productivity."
   ],
   "interviewScenarios": [
     {
-      "topic": "飲食習慣",
-      "intro": "You have agreed to take part in a research study about eating habits.",
+      "topic": "学习技能",
+      "intro": "You have agreed to take part in a research study about learning new skills.",
       "questions": [
-        "Q1: Can you describe your typical eating habits?",
-        "Q2: Have you faced any challenges in maintaining a healthy diet?",
-        "Q3: What do you think about the importance of nutrition in daily life?",
-        "Q4: What advice would you give someone trying to eat healthier?"
+        "Q1: Can you share a skill you recently learned?",
+        "Q2: What challenges did you face while learning that skill?",
+        "Q3: Why do you think learning new skills is important?",
+        "Q4: What advice would you give someone starting to learn a new skill?"
       ]
     },
     {
-      "topic": "運動習慣",
-      "intro": "You have agreed to take part in a research study about exercise habits.",
-      "questions": [
-        "Q1: What types of exercise do you enjoy the most?",
-        "Q2: Have you ever struggled to stay motivated to work out?",
-        "Q3: In your opinion, how does regular exercise affect mental health?",
-        "Q4: What tips would you offer to someone starting a new fitness routine?"
-      ]
-    },
-    {
-      "topic": "旅行經歷",
+      "topic": "旅行体验",
       "intro": "You have agreed to take part in a research study about travel experiences.",
       "questions": [
-        "Q1: What was your most memorable travel experience?",
-        "Q2: What challenges did you face while traveling abroad?",
-        "Q3: How do you feel travel impacts a person's perspective on life?",
-        "Q4: What suggestions would you give to someone planning their first trip?"
+        "Q1: What is your favorite travel destination and why?",
+        "Q2: Have you ever faced any difficulties while traveling?",
+        "Q3: How do you feel traveling impacts your life?",
+        "Q4: What tips would you give for a successful trip?"
+      ]
+    },
+    {
+      "topic": "音乐欣赏",
+      "intro": "You have agreed to take part in a research study about music appreciation.",
+      "questions": [
+        "Q1: What type of music do you enjoy the most?",
+        "Q2: How does music affect your mood or emotions?",
+        "Q3: In your opinion, why is music important in society?",
+        "Q4: What recommendations do you have for someone exploring new music genres?"
       ]
     }
   ]

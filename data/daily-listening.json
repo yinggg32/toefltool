@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time does the library open?",
+      "q": "How did you do on the exam?",
       "options": [
-        "At 8 AM",
-        "At 10 AM",
-        "At noon",
-        "At 6 PM"
+        "I think I did well.",
+        "I didn't study enough.",
+        "It was too difficult.",
+        "I felt confident."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hi, do you know where the art gallery is?\nAdvisor: Yes, it's on the second floor of the student center.\nStudent: Thanks! Is there an admission fee?\nAdvisor: No, it's free for all students.",
+    "transcript": "Student: Hey, did you hear about the guest speaker this Friday?\nAdvisor: Yes! I heard it's going to be really interesting.\nStudent: I can't wait. What time does it start?\nAdvisor: It's at 3 PM in the auditorium. You should definitely attend.",
     "questions": [
       {
-        "q": "Where is the art gallery located?",
+        "q": "What is the main topic of the conversation?",
         "options": [
-          "On the first floor",
-          "In the library",
-          "On the second floor",
-          "Near the cafeteria"
+          "A guest speaker event",
+          "An exam schedule",
+          "A study group",
+          "A campus party"
         ],
-        "correctIndex": 2,
-        "explain": "藝術畫廊位於學生中心的二樓。"
+        "correctIndex": 0,
+        "explain": "這段對話主要是關於一個客座演講者活動。"
       },
       {
-        "q": "Is there a fee to enter the gallery?",
+        "q": "What time is the guest speaker scheduled?",
         "options": [
-          "Yes, $5",
-          "Yes, $10",
-          "No, it's free",
-          "Only on weekends"
+          "1 PM",
+          "2 PM",
+          "3 PM",
+          "4 PM"
         ],
         "correctIndex": 2,
-        "explain": "進入畫廊是免費的，對所有學生開放。"
+        "explain": "客座演講者預定在下午三點開始。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The campus will host a cultural festival this Saturday from 12 PM to 6 PM. Join us for food, music, and performances from diverse cultures. All are welcome!",
+    "transcript": "Attention students! The library will be closed this Saturday for maintenance. Please plan accordingly and return any books before Friday. We apologize for the inconvenience.",
     "questions": [
       {
-        "q": "When is the cultural festival?",
+        "q": "Why will the library be closed?",
         "options": [
-          "This Friday",
-          "This Saturday",
-          "Next Saturday",
-          "Next Sunday"
+          "For a holiday",
+          "For maintenance",
+          "For a special event",
+          "For inventory check"
         ],
         "correctIndex": 1,
-        "explain": "文化節將於本週六舉行。"
+        "explain": "圖書館將於本週六因維修而關閉。"
       },
       {
-        "q": "What can students expect at the festival?",
+        "q": "What should students do before Friday?",
         "options": [
-          "Only food",
-          "Only performances",
-          "Food and music",
-          "No activities"
+          "Borrow more books",
+          "Return any books",
+          "Attend a seminar",
+          "Complete their homework"
         ],
-        "correctIndex": 2,
-        "explain": "學生可以期待有食物和音樂等多樣活動。"
+        "correctIndex": 1,
+        "explain": "學生應在星期五之前歸還任何書籍。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we'll discuss the concept of renewable energy. Renewable energy comes from sources that are naturally replenished, such as sunlight, wind, and water. Unlike fossil fuels, which can deplete and harm the environment, renewable resources are sustainable and have a much lower carbon footprint. The transition to renewable energy is essential in combating climate change and reducing greenhouse gas emissions. Furthermore, innovations in technology have made harnessing these energy sources more efficient and cost-effective. By investing in renewable energy, we can create a cleaner, healthier planet for future generations.",
+    "transcript": "Today, we will explore the concept of renewable energy. Renewable energy comes from sources that are naturally replenished, such as solar, wind, and hydroelectric power. Unlike fossil fuels, these energy sources produce little to no environmental pollution. For example, solar panels convert sunlight directly into electricity, while wind turbines use wind to generate power. The transition to renewable energy is crucial for reducing greenhouse gas emissions and combating climate change. As technology advances, the efficiency and affordability of these energy sources continue to improve, making them more accessible to a broader population.",
     "questions": [
       {
         "q": "What is renewable energy?",
         "options": [
-          "Energy from fossils",
-          "Naturally replenished energy",
-          "Nuclear energy",
-          "Non-renewable resources"
+          "Energy from fossil fuels",
+          "Energy from natural sources",
+          "Energy from nuclear power",
+          "Energy from coal"
         ],
         "correctIndex": 1,
-        "explain": "可再生能源是來自自然補充的資源。"
+        "explain": "可再生能源來自自然源，如太陽能和風能。"
       },
       {
-        "q": "Why is renewable energy important?",
+        "q": "What is one advantage of renewable energy?",
         "options": [
-          "It is cheaper",
-          "It helps combat climate change",
-          "It is easy to use",
-          "It requires no technology"
+          "It is cheaper to produce",
+          "It is environmentally friendly",
+          "It requires less technology",
+          "It is more reliable"
         ],
         "correctIndex": 1,
-        "explain": "可再生能源對抗氣候變化至關重要。"
+        "explain": "可再生能源的優勢之一是它對環境友好。"
       },
       {
-        "q": "What are some examples of renewable energy sources?",
+        "q": "Which energy source is NOT mentioned as renewable?",
         "options": [
-          "Coal and oil",
-          "Sunlight and wind",
-          "Natural gas",
-          "Uranium"
+          "Wind",
+          "Solar",
+          "Nuclear",
+          "Hydroelectric"
         ],
-        "correctIndex": 1,
-        "explain": "太陽能和風能是可再生能源的例子。"
+        "correctIndex": 2,
+        "explain": "核能並未被提及為可再生能源。"
       },
       {
-        "q": "How does renewable energy impact the environment?",
+        "q": "How does technology affect renewable energy?",
         "options": [
-          "It harms the environment",
-          "It has a lower carbon footprint",
-          "It uses more resources",
-          "It requires more land"
+          "Makes it more expensive",
+          "Improves efficiency",
+          "Decreases availability",
+          "Reduces pollution"
         ],
         "correctIndex": 1,
-        "explain": "可再生能源對環境影響較小，碳足跡較低。"
+        "explain": "隨著技術的進步，可再生能源的效率和可負擔性不斷提高。"
       }
     ]
   }
