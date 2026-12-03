@@ -11078,5 +11078,21 @@
     "zh": "修復生態學",
     "ex": "Restoration ecology focuses on rehabilitating degraded ecosystems.",
     "cat": "📰 每日新詞：environmental science"
+  },
+  {
+    "word": "dividend",
+    "pos": "n.",
+    "root": "股息+dividend",
+    "zh": "股息",
+    "ex": "Shareholders receive dividends as a return on their investments.",
+    "cat": "📰 每日新詞：economics"
+  },
+  {
+    "word": "model",
+    "pos": "n./v.",
+    "root": "模型+model",
+    "zh": "模型",
+    "ex": "Economic models are essential for predicting market behavior.",
+    "cat": "📰 每日新詞：economics"
   }
 ]

@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "How did you do on the exam?",
+      "q": "What time is the meeting?",
       "options": [
-        "I think I did well.",
-        "I didn't study enough.",
-        "It was too difficult.",
-        "I felt confident."
+        "At 3 PM",
+        "I forgot",
+        "In the library",
+        "Next week"
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you hear about the guest speaker this Friday?\nAdvisor: Yes! I heard it's going to be really interesting.\nStudent: I can't wait. What time does it start?\nAdvisor: It's at 3 PM in the auditorium. You should definitely attend.",
+    "transcript": "Student: Hi, I heard there's a guest lecture today.\nProfessor: Yes, it's about renewable energy.\nStudent: Who's the speaker?\nProfessor: Dr. Smith, an expert in solar technology.",
     "questions": [
       {
-        "q": "What is the main topic of the conversation?",
+        "q": "What is the topic of the guest lecture?",
         "options": [
-          "A guest speaker event",
-          "An exam schedule",
-          "A study group",
-          "A campus party"
+          "Renewable energy",
+          "Artificial intelligence",
+          "Marine biology",
+          "Cultural studies"
         ],
         "correctIndex": 0,
-        "explain": "這段對話主要是關於一個客座演講者活動。"
+        "explain": "這個問題在問客座講座的主題，是關於可再生能源。"
       },
       {
-        "q": "What time is the guest speaker scheduled?",
+        "q": "Who is the speaker of the lecture?",
         "options": [
-          "1 PM",
-          "2 PM",
-          "3 PM",
-          "4 PM"
+          "Dr. Brown",
+          "Dr. Smith",
+          "Professor Johnson",
+          "Ms. Lee"
         ],
-        "correctIndex": 2,
-        "explain": "客座演講者預定在下午三點開始。"
+        "correctIndex": 1,
+        "explain": "這個問題在問講座的發言者，正確答案是史密斯博士。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The library will be closed this Saturday for maintenance. Please plan accordingly and return any books before Friday. We apologize for the inconvenience.",
+    "transcript": "Attention students: The library will be closed for renovations starting next Monday. We expect it to reopen in two weeks. Please plan accordingly and return any borrowed materials before Friday.",
     "questions": [
       {
-        "q": "Why will the library be closed?",
+        "q": "When will the library close?",
         "options": [
-          "For a holiday",
-          "For maintenance",
-          "For a special event",
-          "For inventory check"
+          "Next Monday",
+          "This Friday",
+          "Tomorrow",
+          "Next month"
         ],
-        "correctIndex": 1,
-        "explain": "圖書館將於本週六因維修而關閉。"
+        "correctIndex": 0,
+        "explain": "問題在問圖書館何時關閉，正確答案是下週一。"
       },
       {
-        "q": "What should students do before Friday?",
+        "q": "When will the library reopen?",
         "options": [
-          "Borrow more books",
-          "Return any books",
-          "Attend a seminar",
-          "Complete their homework"
+          "In one week",
+          "In two weeks",
+          "Next month",
+          "Not specified"
         ],
         "correctIndex": 1,
-        "explain": "學生應在星期五之前歸還任何書籍。"
+        "explain": "問題在問圖書館何時重新開放，正確答案是兩週後。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will explore the concept of renewable energy. Renewable energy comes from sources that are naturally replenished, such as solar, wind, and hydroelectric power. Unlike fossil fuels, these energy sources produce little to no environmental pollution. For example, solar panels convert sunlight directly into electricity, while wind turbines use wind to generate power. The transition to renewable energy is crucial for reducing greenhouse gas emissions and combating climate change. As technology advances, the efficiency and affordability of these energy sources continue to improve, making them more accessible to a broader population.",
+    "transcript": "Today, we will discuss the concept of biodiversity. Biodiversity refers to the variety of life on Earth, including the different species of plants, animals, and microorganisms. It plays a crucial role in ecosystem stability and resilience. High biodiversity can lead to healthier ecosystems that are better able to withstand environmental changes. Conversely, loss of biodiversity can have dire consequences, such as increased vulnerability to diseases and climate change. Protecting biodiversity is essential for sustainable development and maintaining the balance of our natural systems.",
     "questions": [
       {
-        "q": "What is renewable energy?",
+        "q": "What does biodiversity refer to?",
         "options": [
-          "Energy from fossil fuels",
-          "Energy from natural sources",
-          "Energy from nuclear power",
-          "Energy from coal"
+          "Variety of life",
+          "Population density",
+          "Economic growth",
+          "Climate change"
         ],
-        "correctIndex": 1,
-        "explain": "可再生能源來自自然源，如太陽能和風能。"
+        "correctIndex": 0,
+        "explain": "問題在問生物多樣性是指什麼，正確答案是生命的多樣性。"
       },
       {
-        "q": "What is one advantage of renewable energy?",
+        "q": "Why is biodiversity important?",
         "options": [
-          "It is cheaper to produce",
-          "It is environmentally friendly",
-          "It requires less technology",
-          "It is more reliable"
+          "For food production",
+          "For ecosystem stability",
+          "For urban development",
+          "For tourism"
         ],
         "correctIndex": 1,
-        "explain": "可再生能源的優勢之一是它對環境友好。"
+        "explain": "問題在問生物多樣性重要的原因，正確答案是生態系統的穩定性。"
       },
       {
-        "q": "Which energy source is NOT mentioned as renewable?",
+        "q": "What can result from the loss of biodiversity?",
         "options": [
-          "Wind",
-          "Solar",
-          "Nuclear",
-          "Hydroelectric"
+          "Increased species diversity",
+          "Greater ecosystem health",
+          "Vulnerability to diseases",
+          "Improved climate"
         ],
         "correctIndex": 2,
-        "explain": "核能並未被提及為可再生能源。"
+        "explain": "問題在問失去生物多樣性可能帶來的後果，正確答案是對疾病的脆弱性增加。"
       },
       {
-        "q": "How does technology affect renewable energy?",
+        "q": "What is essential for sustainable development?",
         "options": [
-          "Makes it more expensive",
-          "Improves efficiency",
-          "Decreases availability",
-          "Reduces pollution"
+          "Economic growth",
+          "Technological advancement",
+          "Protecting biodiversity",
+          "Increasing population"
         ],
-        "correctIndex": 1,
-        "explain": "隨著技術的進步，可再生能源的效率和可負擔性不斷提高。"
+        "correctIndex": 2,
+        "explain": "問題在問可持續發展的必要條件，正確答案是保護生物多樣性。"
       }
     ]
   }

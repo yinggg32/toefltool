@@ -3,57 +3,99 @@
     {
       "words": [
         "the",
-        "researcher",
-        "published",
-        "an",
-        "important",
-        "paper",
+        "sky",
+        "was",
+        "filled",
+        "with",
+        "bright",
+        "stars",
+        "last",
+        "night"
+      ],
+      "display": "The sky was filled with bright stars last night."
+    },
+    {
+      "words": [
+        "the",
+        "students",
+        "are",
+        "preparing",
+        "for",
+        "their",
+        "final",
+        "exams"
+      ],
+      "display": "The students are preparing for their final exams."
+    },
+    {
+      "words": [
+        "my",
+        "friend",
+        "brought",
+        "me",
+        "a",
+        "beautiful",
+        "gift",
+        "from",
+        "paris"
+      ],
+      "display": "My friend brought me a beautiful gift from Paris."
+    },
+    {
+      "words": [
+        "the",
+        "researchers",
+        "discovered",
+        "a",
+        "new",
+        "species",
         "in",
         "the",
-        "field"
+        "rainforest"
       ],
-      "display": "The researcher published an important paper in the field."
+      "display": "The researchers discovered a new species in the rainforest."
     },
     {
       "words": [
-        "students",
-        "should",
-        "always",
-        "review",
-        "their",
-        "notes",
-        "after",
-        "class"
+        "learning",
+        "new",
+        "languages",
+        "can",
+        "be",
+        "both",
+        "challenging",
+        "and",
+        "rewarding"
       ],
-      "display": "Students should always review their notes after class."
+      "display": "Learning new languages can be both challenging and rewarding."
     },
     {
       "words": [
         "the",
-        "environmental",
-        "impact",
-        "of",
-        "plastic",
-        "pollution",
-        "is",
-        "significant"
+        "team",
+        "worked",
+        "together",
+        "to",
+        "complete",
+        "the",
+        "project",
+        "successfully"
       ],
-      "display": "The environmental impact of plastic pollution is significant."
+      "display": "The team worked together to complete the project successfully."
     },
     {
       "words": [
-        "last",
-        "week",
-        "the",
-        "university",
-        "hosted",
-        "a",
-        "workshop",
-        "on",
-        "sustainable",
-        "practices"
+        "she",
+        "enjoys",
+        "reading",
+        "historical",
+        "novels",
+        "in",
+        "her",
+        "free",
+        "time"
       ],
-      "display": "Last week the university hosted a workshop on sustainable practices."
+      "display": "She enjoys reading historical novels in her free time."
     },
     {
       "words": [
@@ -65,67 +107,25 @@
         "participate",
         "in",
         "the",
-        "debate"
+        "discussion"
       ],
-      "display": "The professor encouraged students to participate in the debate."
-    },
-    {
-      "words": [
-        "reading",
-        "for",
-        "pleasure",
-        "can",
-        "significantly",
-        "enhance",
-        "language",
-        "skills"
-      ],
-      "display": "Reading for pleasure can significantly enhance language skills."
-    },
-    {
-      "words": [
-        "the",
-        "community",
-        "gathered",
-        "to",
-        "celebrate",
-        "the",
-        "annual",
-        "cultural",
-        "festival"
-      ],
-      "display": "The community gathered to celebrate the annual cultural festival."
-    },
-    {
-      "words": [
-        "to",
-        "succeed",
-        "in",
-        "college",
-        "students",
-        "must",
-        "manage",
-        "their",
-        "time",
-        "effectively"
-      ],
-      "display": "To succeed in college students must manage their time effectively."
+      "display": "The professor encouraged students to participate in the discussion."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，請求延遲提交期末報告的時間，因為有其他課程的衝突。",
-    "寄信給宿舍辦公室，詢問關於更換房間的流程和可用性。",
-    "寄信給圖書館，反映某本書的損壞情況，請求更換。",
-    "寄信給學生會，詢問參加下一次會議的具體時間和地點。",
-    "寄信給客服，報告購買的產品有缺陷，並詢問退貨程序。",
-    "寄信給社團負責人，表達希望參加即將舉行的志願者活動。"
+    "寄信給宿舍辦公室，詢問有關換房的程序和可用的房間。",
+    "寄信給圖書館，請求延長書籍的借閱期限。",
+    "寄信給學生社團，表達對即將舉辦的活動的興趣並詢問參加方式。",
+    "寄信給客服部門，反映產品的一些問題並尋求解決方案。",
+    "寄信給教授，請教有關研究報告的指導意見。",
+    "寄信給學校行政部門，詢問有關獎學金申請的截止日期。"
   ],
   "discussionPrompts": [
-    "教授問：「你認為科技對教育的影響是正面的還是負面的？」",
-    "教授問：「在當今社會，社交媒體對人際關係的影響如何？」",
-    "教授問：「氣候變遷的主要原因是什麼，應該如何應對？」",
-    "教授問：「在不同文化中，什麼樣的價值觀最為重要？」",
-    "教授問：「全球化對本地文化的影響是好是壞？」",
-    "教授問：「藝術在社會變革中扮演什麼角色？」"
+    "教授問：「你認為科技對社會的影響是正面還是負面？」",
+    "教授問：「如何看待當代藝術在文化中的角色？」",
+    "教授問：「全球變暖的主要原因是什麼？」",
+    "教授問：「社交媒體對人際關係的影響是什麼？」",
+    "教授問：「教育應該更注重實用技能還是理論知識？」",
+    "教授問：「你對人工智慧的快速發展有何看法？」"
   ]
 }
