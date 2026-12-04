@@ -11094,5 +11094,29 @@
     "zh": "模型",
     "ex": "Economic models are essential for predicting market behavior.",
     "cat": "📰 每日新詞：economics"
+  },
+  {
+    "word": "schemas",
+    "pos": "n.",
+    "root": "schem-計劃, -a-名詞複數",
+    "zh": "圖式",
+    "ex": "Schemas are cognitive frameworks that help organize and interpret information.",
+    "cat": "📰 每日新詞：psychology"
+  },
+  {
+    "word": "psychodynamics",
+    "pos": "n.",
+    "root": "psycho-心理, dynam-力量",
+    "zh": "心理動力學",
+    "ex": "Psychodynamics explores the interplay of unconscious forces and human behavior.",
+    "cat": "📰 每日新詞：psychology"
+  },
+  {
+    "word": "heuristics",
+    "pos": "n.",
+    "root": "heur-發現, -istics-特徵",
+    "zh": "啟發式",
+    "ex": "Heuristics are mental shortcuts that simplify decision making.",
+    "cat": "📰 每日新詞：psychology"
   }
 ]

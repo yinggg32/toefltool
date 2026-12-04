@@ -2,113 +2,107 @@
   "cloze": {
     "segments": [
       {
-        "text": "The process of photosynthesis is essential for life on Earth. Plants take in carbon diox"
+        "text": "The process of photosynthesis is essential for life on Earth. Plants absorb sunlight through their lea"
       },
       {
-        "blank": "ide"
+        "blank": "ves"
       },
       {
-        "text": " and sunlight to produce oxygen and glucose through a series of chemical reactions. This pro"
+        "text": " and convert it into chemical energy. This process involves the use of chlorophyll and occurs in the chlo"
       },
       {
-        "blank": "cess"
+        "blank": "roplasts"
       },
       {
-        "text": " is crucial not only for the plants themselves but also for all living organisms that depend on oxygen. The"
+        "text": " of plant cells. During photosynthesis, carbon dioxide from the atmosphere is mixed with water absorbed"
       },
       {
-        "blank": "gluco"
+        "blank": " by"
       },
       {
-        "text": "se produced serves as an energy source for plants and is also a primary food source for herbivores, which in turn"
+        "text": " the roots. The end products of this process are glucose and oxygen, which are vital for the survival of"
       },
       {
-        "blank": "con"
+        "blank": " many"
       },
       {
-        "text": "tribute to the energy needs of carnivores. Understanding photosynthesis helps us appreciate the intricate balance of"
-      },
-      {
-        "blank": "eco"
-      },
-      {
-        "text": "systems and the importance of preserving plant life."
+        "text": " organisms. The glucose produced serves as an energy source, while oxygen is released back into the atmosphere."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is a biochemical process in which green plants, algae, and some bacteria convert light energy into chemical energy. This process occurs primarily in the chloroplasts of plant cells, where chlorophyll captures sunlight. The overall chemical reaction can be summarized as carbon dioxide plus water, in the presence of light, yielding glucose and oxygen. This remarkable transformation supports not only plant life but also sustains life on Earth by providing oxygen and forming the basis of food chains.",
+    "passage": "Photosynthesis is a critical biological process that enables plants to convert light energy into chemical energy. This occurs primarily in the leaves, where chlorophyll captures sunlight. The main reaction involves combining carbon dioxide with water to produce glucose and oxygen. The glucose serves as food for the plant, while oxygen is released into the atmosphere, supporting aerobic life forms. Understanding photosynthesis is essential for comprehending ecological balance and the carbon cycle.",
     "questions": [
       {
         "q": "What is the main idea of the passage?",
         "options": [
-          "Photosynthesis is crucial for life on Earth.",
-          "Chloroplasts are found in plant cells.",
-          "Oxygen is produced as a byproduct of photosynthesis.",
-          "Glucose serves as food for herbivores."
+          "Photosynthesis is vital for life.",
+          "Chlorophyll captures sunlight.",
+          "Plants absorb water through roots.",
+          "Glucose is a form of energy."
         ],
         "correctIndex": 0,
-        "explain": "這段文字的主旨是光合作用對地球生命的重要性。"
+        "explain": "這段文字主要說明光合作用對生命的重要性。"
       },
       {
-        "q": "Where does photosynthesis primarily occur?",
+        "q": "Where does photosynthesis primarily take place?",
         "options": [
-          "In the cytoplasm",
-          "In the mitochondria",
-          "In the chloroplasts",
-          "In the nucleus"
+          "In the roots",
+          "In the stems",
+          "In the leaves",
+          "In the flowers"
         ],
         "correctIndex": 2,
-        "explain": "光合作用主要發生在植物細胞的葉綠體中。"
+        "explain": "光合作用主要發生在植物的葉子中。"
       },
       {
-        "q": "What can be inferred about the role of oxygen produced during photosynthesis?",
+        "q": "What can be inferred about the relationship between photosynthesis and atmospheric oxygen?",
         "options": [
-          "It is harmful to plants.",
-          "It is used by animals for respiration.",
-          "It is unnecessary for life.",
-          "It only benefits herbivores."
+          "Photosynthesis reduces oxygen levels.",
+          "Photosynthesis has no effect on oxygen.",
+          "Photosynthesis increases oxygen levels.",
+          "Photosynthesis is harmful to oxygen levels."
+        ],
+        "correctIndex": 2,
+        "explain": "光合作用產生氧氣，這表明它會增加大氣中的氧氣水平。"
+      },
+      {
+        "q": "What does the term 'chlorophyll' refer to in the passage?",
+        "options": [
+          "A type of plant",
+          "A green pigment in plants",
+          "A process of energy conversion",
+          "A nutrient for plants"
         ],
         "correctIndex": 1,
-        "explain": "氧氣是光合作用的副產品，動物需要它進行呼吸。"
-      },
-      {
-        "q": "What does the term 'chlorophyll' refer to?",
-        "options": [
-          "A type of glucose",
-          "The energy source for plants",
-          "The pigment that captures sunlight",
-          "A structure within the nucleus"
-        ],
-        "correctIndex": 2,
-        "explain": "葉綠素是捕捉陽光的色素。"
+        "explain": "在這段文字中，'chlorophyll' 指的是植物中的綠色顏料。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The library will be closed for renovations from March 1 to March 15. Please plan accordingly for your study needs. Thank you for your understanding.",
+    "passage": "Attention students: The library will be closed for maintenance this weekend. Please return all books by Friday afternoon. We apologize for any inconvenience and appreciate your understanding.",
     "questions": [
       {
         "q": "When will the library be closed?",
         "options": [
-          "March 1 to March 15",
-          "March 1 to March 10",
-          "April 1 to April 15",
-          "February 28 to March 5"
+          "This weekend",
+          "Next weekend",
+          "On Fridays",
+          "On Mondays"
         ],
         "correctIndex": 0,
-        "explain": "圖書館會在3月1日至3月15日關閉，這段時間要注意。"
+        "explain": "圖書館將在這個週末關閉。"
       },
       {
-        "q": "What should students do in light of the library closure?",
+        "q": "What should students do by Friday afternoon?",
         "options": [
-          "Visit during renovations",
-          "Plan their study needs",
-          "Ignore the closure",
-          "Reduce their study time"
+          "Borrow books",
+          "Return books",
+          "Study in the library",
+          "Attend a workshop"
         ],
         "correctIndex": 1,
-        "explain": "學生應該根據圖書館的關閉計劃好他們的學習需求。"
+        "explain": "學生應在星期五下午前歸還書籍。"
       }
     ]
   }
