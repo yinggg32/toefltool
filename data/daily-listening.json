@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time is the lecture?",
+      "q": "What time is the meeting?",
       "options": [
-        "It's at 10 AM.",
-        "I don't know.",
-        "Can I help you?",
-        "Are you attending?"
+        "At 2 PM.",
+        "In the library.",
+        "Next week.",
+        "I don't know."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hi, do you know when the next biology lecture is?\nAdvisor: Yes, it's scheduled for 10 AM tomorrow in the main hall.\nStudent: Thanks! Is it a big class?\nAdvisor: It usually attracts a lot of students, so it's quite crowded.",
+    "transcript": "Student: Hi, Professor, can I ask you about the assignment?\nProfessor: Of course! What do you need help with?\nStudent: I'm not sure I understand the requirements clearly.\nProfessor: No problem. Let’s go over them together.",
     "questions": [
       {
-        "q": "What time is the biology lecture?",
+        "q": "What does the student need help with?",
         "options": [
-          "It's at 10 AM.",
-          "It's at 2 PM.",
-          "It's at noon.",
-          "It's at 8 AM."
+          "The lecture notes.",
+          "The assignment requirements.",
+          "The exam schedule.",
+          "The project presentation."
         ],
-        "correctIndex": 0,
-        "explain": "生物講座定於上午10點。"
+        "correctIndex": 1,
+        "explain": "學生需要幫助的是作業的要求。"
       },
       {
-        "q": "Where will the lecture be held?",
+        "q": "How does the professor respond?",
         "options": [
-          "In the main hall.",
-          "In the library.",
-          "In the lab.",
-          "In the auditorium."
+          "By ignoring the question.",
+          "By offering to help.",
+          "By giving a vague answer.",
+          "By changing the topic."
         ],
-        "correctIndex": 0,
-        "explain": "講座在主廳舉行。"
+        "correctIndex": 1,
+        "explain": "教授回應是提供幫助。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The library will be closed this Saturday for maintenance. Please plan accordingly and return any borrowed materials before Friday to avoid late fees. Thank you for your understanding.",
+    "transcript": "Attention students: There will be an important guest lecture on climate change this Friday at 3 PM in the main auditorium. Please arrive early to secure your seats. Thank you!",
     "questions": [
       {
-        "q": "Why will the library be closed?",
+        "q": "What is the topic of the guest lecture?",
         "options": [
-          "For maintenance.",
-          "For a holiday.",
-          "For an event.",
-          "For cleaning."
+          "Renewable energy.",
+          "Climate change.",
+          "Sustainable farming.",
+          "Ocean conservation."
         ],
-        "correctIndex": 0,
-        "explain": "圖書館因維護而關閉。"
+        "correctIndex": 1,
+        "explain": "來賓講座的主題是氣候變化。"
       },
       {
-        "q": "When should materials be returned?",
+        "q": "When will the guest lecture take place?",
         "options": [
-          "Before Friday.",
-          "On Saturday.",
-          "Next week.",
-          "On Friday."
+          "Tomorrow at noon.",
+          "This Friday at 3 PM.",
+          "Next Monday at 5 PM.",
+          "This Saturday at 10 AM."
         ],
-        "correctIndex": 0,
-        "explain": "材料應在星期五之前歸還。"
+        "correctIndex": 1,
+        "explain": "來賓講座將在這個星期五下午三點舉行。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we're discussing the concept of renewable energy. Renewable energy comes from resources that are naturally replenished, such as sunlight, wind, and water. These energy sources are crucial for reducing our dependency on fossil fuels, which contribute to climate change. Solar energy, for example, is harnessed by collecting sunlight using solar panels. Wind energy is generated through turbines that convert wind into electricity. Utilizing these resources not only decreases greenhouse gas emissions but also promotes sustainable development, paving the way for a cleaner environment. As technology advances, we are finding more efficient ways to capture and use renewable energy, making it a vital part of our future energy needs.",
+    "transcript": "Today, we'll discuss the concept of cultural relativism. This idea suggests that a person's beliefs and practices should be understood based on that person's own culture, rather than be judged against the criteria of another culture. For instance, what is considered acceptable in one culture may be seen as unusual in another. This perspective encourages greater understanding and tolerance of cultural differences. By recognizing the diversity of cultural norms, we can better appreciate the complexities of human behavior across various societies.",
     "questions": [
       {
-        "q": "What is renewable energy?",
+        "q": "What is cultural relativism?",
         "options": [
-          "Energy from naturally replenished resources.",
-          "Energy from fossil fuels.",
-          "Energy that is always available.",
-          "Energy from nuclear power."
+          "Judging cultures by one's own standards.",
+          "Understanding cultures in their own context.",
+          "Promoting one culture over another.",
+          "Ignoring cultural differences."
         ],
-        "correctIndex": 0,
-        "explain": "可再生能源來自自然再生的資源。"
+        "correctIndex": 1,
+        "explain": "文化相對主義是指在其自己的文化背景下理解文化。"
       },
       {
-        "q": "What is one example of renewable energy mentioned?",
+        "q": "Why is cultural relativism important?",
         "options": [
-          "Solar energy.",
-          "Natural gas.",
-          "Coal.",
-          "Nuclear energy."
+          "It helps to judge cultures.",
+          "It promotes cultural superiority.",
+          "It fosters understanding and tolerance.",
+          "It eliminates cultural differences."
         ],
-        "correctIndex": 0,
-        "explain": "提到的可再生能源例子是太陽能。"
+        "correctIndex": 2,
+        "explain": "文化相對主義促進理解和包容。"
       },
       {
-        "q": "What does using renewable energy help reduce?",
+        "q": "What example is given to illustrate cultural relativism?",
         "options": [
-          "Dependency on fossil fuels.",
-          "Electricity costs.",
-          "Water usage.",
-          "Waste production."
+          "Different languages.",
+          "Varied religious practices.",
+          "Acceptable behaviors across cultures.",
+          "Historical events."
         ],
-        "correctIndex": 0,
-        "explain": "使用可再生能源有助於減少對化石燃料的依賴。"
+        "correctIndex": 2,
+        "explain": "舉的例子是不同文化中的可接受行為。"
       },
       {
-        "q": "What is a benefit of renewable energy mentioned in the talk?",
+        "q": "What is the benefit of recognizing diverse cultural norms?",
         "options": [
-          "Promotes sustainable development.",
-          "Increases air pollution.",
-          "Decreases energy efficiency.",
-          "Requires more resources."
+          "It simplifies human behavior.",
+          "It leads to cultural conflict.",
+          "It enhances appreciation of complexity.",
+          "It makes cultures seem the same."
         ],
-        "correctIndex": 0,
-        "explain": "可再生能源促進可持續發展。"
+        "correctIndex": 2,
+        "explain": "認識多樣的文化規範增強了對複雜性的欣賞。"
       }
     ]
   }

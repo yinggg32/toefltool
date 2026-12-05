@@ -11118,5 +11118,29 @@
     "zh": "啟發式",
     "ex": "Heuristics are mental shortcuts that simplify decision making.",
     "cat": "📰 每日新詞：psychology"
+  },
+  {
+    "word": "sophisticated",
+    "pos": "adj.",
+    "root": "sophistic（精緻的）+ated（的）",
+    "zh": "複雜的",
+    "ex": "Sophisticated algorithms can analyze vast amounts of data quickly.",
+    "cat": "📰 每日新詞：technology and innovation"
+  },
+  {
+    "word": "mobility",
+    "pos": "n.",
+    "root": "mobil（移動）+ity（狀態）",
+    "zh": "移動性",
+    "ex": "Mobility solutions are essential for modern workforce dynamics.",
+    "cat": "📰 每日新詞：technology and innovation"
+  },
+  {
+    "word": "intellectual",
+    "pos": "adj.",
+    "root": "intellect（智力）+ual（的）",
+    "zh": "智力的",
+    "ex": "Intellectual property rights are essential for protecting innovation.",
+    "cat": "📰 每日新詞：technology and innovation"
   }
 ]

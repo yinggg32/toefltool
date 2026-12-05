@@ -2,107 +2,107 @@
   "cloze": {
     "segments": [
       {
-        "text": "The process of photosynthesis is essential for life on Earth. Plants absorb sunlight through their lea"
+        "text": "The human brain is an incredibly complex organ that controls not only our thoughts and emotions, but also our bodily fu"
       },
       {
-        "blank": "ves"
+        "blank": "nctions"
       },
       {
-        "text": " and convert it into chemical energy. This process involves the use of chlorophyll and occurs in the chlo"
+        "text": ". It is made up of approximately 86 billion neurons that communicate through synapses. This communication facilitates learning, memory, and even mo"
       },
       {
-        "blank": "roplasts"
+        "blank": "tor"
       },
       {
-        "text": " of plant cells. During photosynthesis, carbon dioxide from the atmosphere is mixed with water absorbed"
+        "text": " skills. Neuroplasticity is a remarkable feature of the brain that allows it to adapt to new experiences. For instance, when we learn a new skill, the brain can create new synaptic con"
       },
       {
-        "blank": " by"
+        "blank": "nections"
       },
       {
-        "text": " the roots. The end products of this process are glucose and oxygen, which are vital for the survival of"
+        "text": ". Understanding this adaptability is crucial in fields such as rehabilitation, where recovery from injury can often be enhanced through targeted training. Moreover, research suggests that mental exercises may even help to increase bra"
       },
       {
-        "blank": " many"
+        "blank": "in"
       },
       {
-        "text": " organisms. The glucose produced serves as an energy source, while oxygen is released back into the atmosphere."
+        "text": " function over time."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is a critical biological process that enables plants to convert light energy into chemical energy. This occurs primarily in the leaves, where chlorophyll captures sunlight. The main reaction involves combining carbon dioxide with water to produce glucose and oxygen. The glucose serves as food for the plant, while oxygen is released into the atmosphere, supporting aerobic life forms. Understanding photosynthesis is essential for comprehending ecological balance and the carbon cycle.",
+    "passage": "The human brain is an incredibly complex organ that controls not only our thoughts and emotions, but also our bodily functions. It is made up of approximately 86 billion neurons that communicate through synapses. This communication facilitates learning, memory, and even motor skills. Neuroplasticity is a remarkable feature of the brain that allows it to adapt to new experiences. For instance, when we learn a new skill, the brain can create new synaptic connections. Understanding this adaptability is crucial in fields such as rehabilitation, where recovery from injury can often be enhanced through targeted training. Moreover, research suggests that mental exercises may even help to increase brain function over time.",
     "questions": [
       {
-        "q": "What is the main idea of the passage?",
+        "q": "What is the main topic of the passage?",
         "options": [
-          "Photosynthesis is vital for life.",
-          "Chlorophyll captures sunlight.",
-          "Plants absorb water through roots.",
-          "Glucose is a form of energy."
+          "The structure of the brain",
+          "The importance of neuroplasticity",
+          "The functions of the brain",
+          "The complexity of the human brain"
         ],
-        "correctIndex": 0,
-        "explain": "這段文字主要說明光合作用對生命的重要性。"
+        "correctIndex": 3,
+        "explain": "這段文字主要談論人類大腦的複雜性。"
       },
       {
-        "q": "Where does photosynthesis primarily take place?",
+        "q": "How many neurons are estimated to be in the human brain?",
         "options": [
-          "In the roots",
-          "In the stems",
-          "In the leaves",
-          "In the flowers"
-        ],
-        "correctIndex": 2,
-        "explain": "光合作用主要發生在植物的葉子中。"
-      },
-      {
-        "q": "What can be inferred about the relationship between photosynthesis and atmospheric oxygen?",
-        "options": [
-          "Photosynthesis reduces oxygen levels.",
-          "Photosynthesis has no effect on oxygen.",
-          "Photosynthesis increases oxygen levels.",
-          "Photosynthesis is harmful to oxygen levels."
-        ],
-        "correctIndex": 2,
-        "explain": "光合作用產生氧氣，這表明它會增加大氣中的氧氣水平。"
-      },
-      {
-        "q": "What does the term 'chlorophyll' refer to in the passage?",
-        "options": [
-          "A type of plant",
-          "A green pigment in plants",
-          "A process of energy conversion",
-          "A nutrient for plants"
+          "Approximately 100 billion",
+          "About 86 billion",
+          "Roughly 50 billion",
+          "Close to 75 billion"
         ],
         "correctIndex": 1,
-        "explain": "在這段文字中，'chlorophyll' 指的是植物中的綠色顏料。"
+        "explain": "文中提到大約有860億的神經元。"
+      },
+      {
+        "q": "What can neuroplasticity help improve?",
+        "options": [
+          "Cognitive decline",
+          "Physical strength",
+          "Emotional stability",
+          "Recovery after injury"
+        ],
+        "correctIndex": 3,
+        "explain": "神經可塑性可以幫助提升康復效果。"
+      },
+      {
+        "q": "What does the term 'synaptic connections' refer to?",
+        "options": [
+          "Connections between neurons",
+          "Physical links in the brain",
+          "Emotional ties",
+          "Memories stored in the brain"
+        ],
+        "correctIndex": 0,
+        "explain": "突觸連結是指神經元之間的連結。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students: The library will be closed for maintenance this weekend. Please return all books by Friday afternoon. We apologize for any inconvenience and appreciate your understanding.",
+    "passage": "Attention students! The library will be closed for renovations starting next week. Please return all borrowed materials by Friday. We apologize for any inconvenience and appreciate your understanding.",
     "questions": [
       {
         "q": "When will the library be closed?",
         "options": [
-          "This weekend",
-          "Next weekend",
-          "On Fridays",
-          "On Mondays"
-        ],
-        "correctIndex": 0,
-        "explain": "圖書館將在這個週末關閉。"
-      },
-      {
-        "q": "What should students do by Friday afternoon?",
-        "options": [
-          "Borrow books",
-          "Return books",
-          "Study in the library",
-          "Attend a workshop"
+          "Starting next month",
+          "Starting next week",
+          "Starting this week",
+          "Starting next year"
         ],
         "correctIndex": 1,
-        "explain": "學生應在星期五下午前歸還書籍。"
+        "explain": "圖書館將在下周關閉。"
+      },
+      {
+        "q": "What should students do with borrowed materials?",
+        "options": [
+          "Keep them until renovations are done",
+          "Return them by Friday",
+          "Request an extension",
+          "Donate them to the library"
+        ],
+        "correctIndex": 1,
+        "explain": "學生需要在星期五之前歸還借出的材料。"
       }
     ]
   }

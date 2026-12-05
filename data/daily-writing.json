@@ -2,127 +2,128 @@
   "buildSentences": [
     {
       "words": [
+        "the",
+        "quick",
+        "brown",
+        "fox",
+        "jumps",
+        "over",
+        "the",
+        "lazy",
+        "dog"
+      ],
+      "display": "The quick brown fox jumps over the lazy dog."
+    },
+    {
+      "words": [
         "students",
-        "will",
-        "study",
-        "harder",
+        "should",
+        "start",
+        "preparing",
         "for",
-        "the",
-        "upcoming",
-        "exam"
+        "exams",
+        "well",
+        "in",
+        "advance"
       ],
-      "display": "The students will study harder for the upcoming exam."
+      "display": "Students should start preparing for exams well in advance."
     },
     {
       "words": [
-        "the",
-        "new",
-        "library",
-        "opens",
-        "on",
-        "monday",
-        "at",
-        "nine"
+        "reading",
+        "books",
+        "can",
+        "significantly",
+        "improve",
+        "language",
+        "skills"
       ],
-      "display": "The new library opens on Monday at nine."
+      "display": "Reading books can significantly improve language skills."
     },
     {
       "words": [
-        "the",
-        "professor",
-        "gave",
-        "a",
-        "lecture",
-        "that",
-        "was",
-        "very",
-        "informative"
-      ],
-      "display": "The professor gave a lecture that was very informative."
-    },
-    {
-      "words": [
-        "she",
-        "decided",
-        "to",
-        "join",
         "the",
         "university",
-        "debate",
-        "team"
-      ],
-      "display": "She decided to join the university debate team."
-    },
-    {
-      "words": [
-        "they",
-        "will",
-        "organize",
+        "offers",
         "a",
-        "festival",
-        "to",
-        "celebrate",
-        "the",
-        "anniversary"
+        "variety",
+        "of",
+        "courses",
+        "each",
+        "semester"
       ],
-      "display": "They will organize a festival to celebrate the anniversary."
+      "display": "The university offers a variety of courses each semester."
     },
     {
       "words": [
-        "many",
-        "students",
-        "enjoy",
         "participating",
         "in",
         "extracurricular",
         "activities",
-        "together"
+        "is",
+        "beneficial",
+        "for",
+        "students"
       ],
-      "display": "Many students enjoy participating in extracurricular activities together."
+      "display": "Participating in extracurricular activities is beneficial for students."
     },
     {
       "words": [
         "the",
-        "presentation",
-        "was",
-        "successful",
-        "thanks",
-        "to",
-        "the",
-        "team's",
-        "efforts"
+        "global",
+        "warming",
+        "issue",
+        "requires",
+        "immediate",
+        "action",
+        "from",
+        "everyone"
       ],
-      "display": "The presentation was successful thanks to the team's efforts."
+      "display": "The global warming issue requires immediate action from everyone."
     },
     {
       "words": [
-        "this",
-        "semester",
+        "technology",
+        "has",
+        "changed",
         "the",
-        "course",
-        "offers",
-        "more",
-        "interactive",
-        "learning",
-        "opportunities"
+        "way",
+        "we",
+        "communicate",
+        "with",
+        "each",
+        "other"
       ],
-      "display": "This semester the course offers more interactive learning opportunities."
+      "display": "Technology has changed the way we communicate with each other."
+    },
+    {
+      "words": [
+        "effective",
+        "time",
+        "management",
+        "is",
+        "crucial",
+        "for",
+        "academic",
+        "success"
+      ],
+      "display": "Effective time management is crucial for academic success."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，詢問期末報告的提交截止日期。",
-    "寄信給宿舍管理處，請求更換房間。",
-    "寄信給圖書館，詢問延長書籍借閱期限的可能性。",
-    "寄信給社團會長，詢問下週的會議時間。",
-    "寄信給客服部門，反映產品的問題並請求退款。",
-    "寄信給導師，請教課程內容的疑問。"
+    "寄信給教授，詢問課程作業的截止日期及相關要求。",
+    "寄信給宿舍辦公室，要求更換房間的申請表格。",
+    "寄信給圖書館，反映最近借書系統的問題。",
+    "寄信給社團會長，表達對下次活動的建議及參與意願。",
+    "寄信給客服中心，反映最近購買的產品出現的故障。",
+    "寄信給學校的職業發展中心，詢問實習機會的資訊。"
   ],
   "discussionPrompts": [
-    "教授問：「你認為科技對教育的影響是正面還是負面？」",
-    "教授問：「社交媒體是否促進了人際關係的發展？」",
-    "教授問：「全球暖化的主要原因是什麼？」",
-    "教授問：「文化多樣性對社會的意義為何？」",
-    "教授問：「藝術在社會變革中扮演什麼樣的角色？」",
-    "教授問：「經濟增長是否應該是政府的首要目標？」"
+    "教授問：「如何看待社交媒體對青少年心理健康的影響？」",
+    "教授問：「在環境保護與經濟發展之間，應該如何取得平衡？」",
+    "教授問：「科學技術的進步是否會取代人類的工作？」",
+    "教授問：「文化多樣性對社會發展有哪些正面影響？」",
+    "教授問：「教育制度應如何應對快速變化的工作市場？」",
+    "教授問：「在全球化的背景下，地方文化應如何保護？」"
   ]
 }
