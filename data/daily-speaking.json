@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I love to read books every day.",
-    "The weather is quite nice today.",
-    "She enjoys cooking new recipes often.",
-    "He plays soccer with friends on weekends.",
-    "They like visiting museums and galleries.",
-    "We should go hiking in the mountains soon.",
-    "Traveling to new places can be very exciting.",
-    "Learning a new language opens many opportunities.",
-    "Taking care of plants can be very rewarding.",
-    "Volunteering helps build a sense of community and support."
+    "I love going for long walks.",
+    "My friend is learning to play the guitar.",
+    "We should try that new restaurant downtown.",
+    "I enjoy reading books on rainy days.",
+    "Traveling can be a wonderful experience for everyone.",
+    "She prefers tea over coffee in the morning.",
+    "He often volunteers at the local animal shelter.",
+    "Cooking at home can save money and be fun.",
+    "Exploring new places helps us learn about different cultures.",
+    "Maintaining a healthy lifestyle requires dedication and effort."
   ],
   "interviewScenarios": [
     {
-      "topic": "旅行",
+      "topic": "旅行經歷",
       "intro": "You have agreed to take part in a research study about travel experiences.",
       "questions": [
-        "Q1: Can you share a memorable travel experience you've had?",
+        "Q1: Can you share a memorable travel experience you had?",
         "Q2: What challenges did you face while traveling?",
-        "Q3: How do you feel about the importance of travel in life?",
+        "Q3: How do you feel travel impacts personal growth?",
         "Q4: What advice would you give to someone planning their first trip?"
       ]
     },
     {
-      "topic": "健康生活",
-      "intro": "You have agreed to take part in a research study about healthy living.",
+      "topic": "運動習慣",
+      "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
-        "Q1: What do you do to maintain a healthy lifestyle?",
-        "Q2: What challenges do you encounter when trying to stay healthy?",
-        "Q3: In your opinion, why is healthy living important?",
-        "Q4: What recommendations do you have for people starting their health journey?"
+        "Q1: What type of exercise do you enjoy the most?",
+        "Q2: Have you ever struggled to maintain a workout routine?",
+        "Q3: In your opinion, why is regular exercise important?",
+        "Q4: What tips would you give to someone new to exercising?"
       ]
     },
     {
-      "topic": "音樂欣賞",
-      "intro": "You have agreed to take part in a research study about music appreciation.",
+      "topic": "藝術愛好",
+      "intro": "You have agreed to take part in a research study about hobbies in the arts.",
       "questions": [
-        "Q1: What type of music do you enjoy the most and why?",
-        "Q2: Have you ever faced any challenges in finding good music?",
-        "Q3: What is your opinion on the impact of music on emotions?",
-        "Q4: How would you recommend exploring new music styles?"
+        "Q1: What artistic hobby do you pursue and why?",
+        "Q2: What obstacles do you encounter while practicing your art?",
+        "Q3: How do you think art influences our lives?",
+        "Q4: What suggestions would you make for someone starting an art hobby?"
       ]
     }
   ]

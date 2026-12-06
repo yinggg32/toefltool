@@ -3,127 +3,134 @@
     {
       "words": [
         "the",
-        "quick",
-        "brown",
-        "fox",
-        "jumps",
-        "over",
+        "cat",
+        "sat",
+        "on",
         "the",
-        "lazy",
-        "dog"
+        "mat",
+        "and",
+        "slept"
       ],
-      "display": "The quick brown fox jumps over the lazy dog."
+      "display": "The cat sat on the mat and slept."
     },
     {
       "words": [
-        "students",
-        "should",
-        "start",
-        "preparing",
-        "for",
-        "exams",
-        "well",
-        "in",
-        "advance"
-      ],
-      "display": "Students should start preparing for exams well in advance."
-    },
-    {
-      "words": [
+        "she",
+        "enjoys",
         "reading",
-        "books",
-        "can",
-        "significantly",
-        "improve",
-        "language",
-        "skills"
-      ],
-      "display": "Reading books can significantly improve language skills."
-    },
-    {
-      "words": [
-        "the",
-        "university",
-        "offers",
-        "a",
-        "variety",
-        "of",
-        "courses",
-        "each",
-        "semester"
-      ],
-      "display": "The university offers a variety of courses each semester."
-    },
-    {
-      "words": [
-        "participating",
+        "mystery",
+        "novels",
         "in",
-        "extracurricular",
-        "activities",
-        "is",
-        "beneficial",
+        "her",
+        "free",
+        "time"
+      ],
+      "display": "She enjoys reading mystery novels in her free time."
+    },
+    {
+      "words": [
+        "the",
+        "students",
+        "prepared",
         "for",
-        "students"
-      ],
-      "display": "Participating in extracurricular activities is beneficial for students."
-    },
-    {
-      "words": [
         "the",
-        "global",
-        "warming",
-        "issue",
-        "requires",
-        "immediate",
-        "action",
-        "from",
-        "everyone"
-      ],
-      "display": "The global warming issue requires immediate action from everyone."
-    },
-    {
-      "words": [
-        "technology",
-        "has",
-        "changed",
-        "the",
-        "way",
-        "we",
-        "communicate",
+        "exam",
         "with",
-        "each",
-        "other"
+        "great",
+        "dedication"
       ],
-      "display": "Technology has changed the way we communicate with each other."
+      "display": "The students prepared for the exam with great dedication."
     },
     {
       "words": [
-        "effective",
-        "time",
-        "management",
-        "is",
-        "crucial",
-        "for",
-        "academic",
-        "success"
+        "the",
+        "sun",
+        "sets",
+        "in",
+        "the",
+        "west",
+        "and",
+        "rises",
+        "in",
+        "the",
+        "east"
       ],
-      "display": "Effective time management is crucial for academic success."
+      "display": "The sun sets in the west and rises in the east."
+    },
+    {
+      "words": [
+        "many",
+        "people",
+        "prefer",
+        "to",
+        "travel",
+        "by",
+        "train",
+        "for",
+        "its",
+        "convenience"
+      ],
+      "display": "Many people prefer to travel by train for its convenience."
+    },
+    {
+      "words": [
+        "the",
+        "team",
+        "worked",
+        "together",
+        "to",
+        "achieve",
+        "their",
+        "common",
+        "goal"
+      ],
+      "display": "The team worked together to achieve their common goal."
+    },
+    {
+      "words": [
+        "he",
+        "decided",
+        "to",
+        "join",
+        "the",
+        "volunteer",
+        "program",
+        "to",
+        "help",
+        "the",
+        "community"
+      ],
+      "display": "He decided to join the volunteer program to help the community."
+    },
+    {
+      "words": [
+        "the",
+        "researchers",
+        "conducted",
+        "experiments",
+        "to",
+        "test",
+        "their",
+        "theories",
+        "thoroughly"
+      ],
+      "display": "The researchers conducted experiments to test their theories thoroughly."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，詢問課程作業的截止日期及相關要求。",
-    "寄信給宿舍辦公室，要求更換房間的申請表格。",
-    "寄信給圖書館，反映最近借書系統的問題。",
-    "寄信給社團會長，表達對下次活動的建議及參與意願。",
-    "寄信給客服中心，反映最近購買的產品出現的故障。",
-    "寄信給學校的職業發展中心，詢問實習機會的資訊。"
+    "寄信給系主任，請假參加下週的會議，因為要參加國際研討會。",
+    "寄信給宿舍管理辦公室，詢問有關搬入新宿舍的具體安排。",
+    "寄信給圖書館，請求延長書籍的借閱期限。",
+    "寄信給學校社團，詢問加入社團的流程和活動安排。",
+    "寄信給客戶服務部，反映最近購買的產品出現了問題，請求支援。",
+    "寄信給教授，詢問有關期末報告的具體要求和提交日期。"
   ],
   "discussionPrompts": [
-    "教授問：「如何看待社交媒體對青少年心理健康的影響？」",
-    "教授問：「在環境保護與經濟發展之間，應該如何取得平衡？」",
-    "教授問：「科學技術的進步是否會取代人類的工作？」",
-    "教授問：「文化多樣性對社會發展有哪些正面影響？」",
-    "教授問：「教育制度應如何應對快速變化的工作市場？」",
-    "教授問：「在全球化的背景下，地方文化應如何保護？」"
+    "教授問：「在科技日益發展的今天，人工智能的影響是正面還是負面？」",
+    "教授問：「社交媒體對青少年的心理健康有什麼樣的影響？」",
+    "教授問：「全球暖化的主要原因是什麼？我們應該如何應對？」",
+    "教授問：「文化多樣性對社會的發展有何貢獻？」",
+    "教授問：「學校應該如何平衡學術與運動的發展？」",
+    "教授問：「經濟成長與環境保護之間的矛盾應該如何解決？」"
   ]
 }

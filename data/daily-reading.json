@@ -2,107 +2,91 @@
   "cloze": {
     "segments": [
       {
-        "text": "The human brain is an incredibly complex organ that controls not only our thoughts and emotions, but also our bodily fu"
+        "text": "The phenomenon of photosynthesis is essential for life on Earth. It occurs in plants, algae, and some bacteria, where light energy is converted into chemical energy. The process begins when chlorophyll, the green pigment in plants, absorbs sunlight. This light energy is then used to split water molecules, releasing oxygen as a byproduct. The remaining components, including carbon dioxide from the atmosphere, are utilized to produce glucose, a sugar that serves as energy for the plant. In essence, photosynthesis not only provides energy for plants but also plays a crucial role in maintaining the oxygen levels in our atmosphere. Without this process, life as we know it would not be s",
+        "blank": "ustained."
       },
       {
-        "blank": "nctions"
+        "text": "The understanding of photosynthesis has led to advancements in agricultural practices. For instance, optimizing light exposure and carbon dioxide levels can enhance crop yields. Research also focuses on artificial p",
+        "blank": "hotosynthesis,"
       },
       {
-        "text": ". It is made up of approximately 86 billion neurons that communicate through synapses. This communication facilitates learning, memory, and even mo"
-      },
-      {
-        "blank": "tor"
-      },
-      {
-        "text": " skills. Neuroplasticity is a remarkable feature of the brain that allows it to adapt to new experiences. For instance, when we learn a new skill, the brain can create new synaptic con"
-      },
-      {
-        "blank": "nections"
-      },
-      {
-        "text": ". Understanding this adaptability is crucial in fields such as rehabilitation, where recovery from injury can often be enhanced through targeted training. Moreover, research suggests that mental exercises may even help to increase bra"
-      },
-      {
-        "blank": "in"
-      },
-      {
-        "text": " function over time."
+        "text": "which aims to mimic the natural process to produce energy and reduce carbon emissions. This innovation could revolutionize how we produce food and energy, addressing challenges like climate change and food security. Overall, as we delve deeper into the intricacies of photosynthesis, new opportunities arise to harness this natural process for the betterment of humanity."
       }
     ]
   },
   "academic": {
-    "passage": "The human brain is an incredibly complex organ that controls not only our thoughts and emotions, but also our bodily functions. It is made up of approximately 86 billion neurons that communicate through synapses. This communication facilitates learning, memory, and even motor skills. Neuroplasticity is a remarkable feature of the brain that allows it to adapt to new experiences. For instance, when we learn a new skill, the brain can create new synaptic connections. Understanding this adaptability is crucial in fields such as rehabilitation, where recovery from injury can often be enhanced through targeted training. Moreover, research suggests that mental exercises may even help to increase brain function over time.",
+    "passage": "Photosynthesis is a fundamental biological process that allows plants, algae, and some bacteria to convert light energy into chemical energy. This process begins with the absorption of sunlight by chlorophyll, followed by the splitting of water molecules, which releases oxygen. The resulting hydrogen and carbon dioxide are then used to create glucose, a vital energy source for plants. This process not only sustains plant life but also contributes significantly to the oxygen supply in the atmosphere, making it crucial for the survival of all aerobic organisms. Moreover, advancements in understanding photosynthesis have led to improved agricultural practices and research into artificial methods of carbon capture.",
     "questions": [
       {
-        "q": "What is the main topic of the passage?",
+        "q": "What is the main idea of the passage?",
         "options": [
-          "The structure of the brain",
-          "The importance of neuroplasticity",
-          "The functions of the brain",
-          "The complexity of the human brain"
-        ],
-        "correctIndex": 3,
-        "explain": "這段文字主要談論人類大腦的複雜性。"
-      },
-      {
-        "q": "How many neurons are estimated to be in the human brain?",
-        "options": [
-          "Approximately 100 billion",
-          "About 86 billion",
-          "Roughly 50 billion",
-          "Close to 75 billion"
-        ],
-        "correctIndex": 1,
-        "explain": "文中提到大約有860億的神經元。"
-      },
-      {
-        "q": "What can neuroplasticity help improve?",
-        "options": [
-          "Cognitive decline",
-          "Physical strength",
-          "Emotional stability",
-          "Recovery after injury"
-        ],
-        "correctIndex": 3,
-        "explain": "神經可塑性可以幫助提升康復效果。"
-      },
-      {
-        "q": "What does the term 'synaptic connections' refer to?",
-        "options": [
-          "Connections between neurons",
-          "Physical links in the brain",
-          "Emotional ties",
-          "Memories stored in the brain"
+          "Photosynthesis is crucial for life on Earth.",
+          "Chlorophyll is the only pigment involved in photosynthesis.",
+          "Plants do not need sunlight for photosynthesis.",
+          "Photosynthesis only occurs in green plants."
         ],
         "correctIndex": 0,
-        "explain": "突觸連結是指神經元之間的連結。"
+        "explain": "本文主要探討光合作用對地球生命的重要性。"
+      },
+      {
+        "q": "What is produced as a byproduct of the photosynthesis process?",
+        "options": [
+          "Glucose",
+          "Carbon dioxide",
+          "Oxygen",
+          "Water"
+        ],
+        "correctIndex": 2,
+        "explain": "光合作用的副產品是氧氣。"
+      },
+      {
+        "q": "What inference can be made about the role of photosynthesis in the atmosphere?",
+        "options": [
+          "It decreases plant growth.",
+          "It increases carbon dioxide levels.",
+          "It is unnecessary for survival.",
+          "It maintains oxygen levels."
+        ],
+        "correctIndex": 3,
+        "explain": "可以推斷光合作用有助於維持大氣中的氧氣水平。"
+      },
+      {
+        "q": "What does the term 'chlorophyll' refer to in the passage?",
+        "options": [
+          "A type of energy",
+          "A pigment in plants",
+          "A byproduct of photosynthesis",
+          "A method of farming"
+        ],
+        "correctIndex": 1,
+        "explain": "在本文中，'葉綠素'指的是植物中的一種色素。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The library will be closed for renovations starting next week. Please return all borrowed materials by Friday. We apologize for any inconvenience and appreciate your understanding.",
+    "passage": "Dear students, please be reminded that the library will be closed for maintenance this Friday. All services will resume on Monday. We apologize for any inconvenience. Thank you for your understanding.",
     "questions": [
       {
-        "q": "When will the library be closed?",
+        "q": "Why will the library be closed?",
         "options": [
-          "Starting next month",
-          "Starting next week",
-          "Starting this week",
-          "Starting next year"
+          "For a holiday",
+          "For maintenance",
+          "For a special event",
+          "For inventory"
         ],
         "correctIndex": 1,
-        "explain": "圖書館將在下周關閉。"
+        "explain": "圖書館將因為維護工作而關閉。"
       },
       {
-        "q": "What should students do with borrowed materials?",
+        "q": "When will the library reopen?",
         "options": [
-          "Keep them until renovations are done",
-          "Return them by Friday",
-          "Request an extension",
-          "Donate them to the library"
+          "On Saturday",
+          "On Sunday",
+          "On Monday",
+          "On Tuesday"
         ],
-        "correctIndex": 1,
-        "explain": "學生需要在星期五之前歸還借出的材料。"
+        "correctIndex": 2,
+        "explain": "圖書館將於星期一重新開放。"
       }
     ]
   }

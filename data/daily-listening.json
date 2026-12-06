@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time is the meeting?",
+      "q": "What time is the meeting scheduled?",
       "options": [
-        "At 2 PM.",
-        "In the library.",
+        "At 3 PM.",
+        "In the cafeteria.",
         "Next week.",
-        "I don't know."
+        "With the professor."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hi, Professor, can I ask you about the assignment?\nProfessor: Of course! What do you need help with?\nStudent: I'm not sure I understand the requirements clearly.\nProfessor: No problem. Let’s go over them together.",
+    "transcript": "Student: Hey, did you hear about the guest speaker on Friday?\nAdvisor: Yes, I did! Have you decided if you're going to attend?\nStudent: I think I will. I'm really interested in the topic.\nAdvisor: That's great! It should be very informative.",
     "questions": [
       {
-        "q": "What does the student need help with?",
+        "q": "What is the topic of the guest speaker?",
         "options": [
-          "The lecture notes.",
-          "The assignment requirements.",
-          "The exam schedule.",
-          "The project presentation."
+          "Not mentioned.",
+          "Environmental science.",
+          "Literature analysis.",
+          "Digital marketing."
         ],
-        "correctIndex": 1,
-        "explain": "學生需要幫助的是作業的要求。"
+        "correctIndex": 0,
+        "explain": "主題未提及。"
       },
       {
-        "q": "How does the professor respond?",
+        "q": "How does the advisor feel about the event?",
         "options": [
-          "By ignoring the question.",
-          "By offering to help.",
-          "By giving a vague answer.",
-          "By changing the topic."
+          "Excited about it.",
+          "Unsure about it.",
+          "Indifferent to it.",
+          "Disappointed by it."
         ],
-        "correctIndex": 1,
-        "explain": "教授回應是提供幫助。"
+        "correctIndex": 0,
+        "explain": "顧問對活動感到興奮。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students: There will be an important guest lecture on climate change this Friday at 3 PM in the main auditorium. Please arrive early to secure your seats. Thank you!",
+    "transcript": "Attention students! There will be an important seminar on mental health awareness this Thursday at 5 PM in the main auditorium. Please make sure to attend as we will cover essential resources and strategies for maintaining well-being. Refreshments will be provided.",
     "questions": [
       {
-        "q": "What is the topic of the guest lecture?",
+        "q": "What is the seminar about?",
         "options": [
-          "Renewable energy.",
-          "Climate change.",
-          "Sustainable farming.",
-          "Ocean conservation."
+          "Physical health.",
+          "Mental health awareness.",
+          "Career opportunities.",
+          "Financial planning."
         ],
         "correctIndex": 1,
-        "explain": "來賓講座的主題是氣候變化。"
+        "explain": "研討會的主題是心理健康意識。"
       },
       {
-        "q": "When will the guest lecture take place?",
+        "q": "What will be provided at the seminar?",
         "options": [
-          "Tomorrow at noon.",
-          "This Friday at 3 PM.",
-          "Next Monday at 5 PM.",
-          "This Saturday at 10 AM."
+          "No refreshments.",
+          "Free meals.",
+          "Some handouts.",
+          "Refreshments."
         ],
-        "correctIndex": 1,
-        "explain": "來賓講座將在這個星期五下午三點舉行。"
+        "correctIndex": 3,
+        "explain": "在研討會上將提供茶點。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we'll discuss the concept of cultural relativism. This idea suggests that a person's beliefs and practices should be understood based on that person's own culture, rather than be judged against the criteria of another culture. For instance, what is considered acceptable in one culture may be seen as unusual in another. This perspective encourages greater understanding and tolerance of cultural differences. By recognizing the diversity of cultural norms, we can better appreciate the complexities of human behavior across various societies.",
+    "transcript": "Today, we'll be discussing the concept of biodiversity. Biodiversity refers to the variety of life found on Earth, encompassing different species of plants, animals, and microorganisms. It is crucial for ecosystem stability, providing essential services like pollination, nutrient cycling, and climate regulation. Unfortunately, human activities such as habitat destruction and pollution threaten biodiversity, leading to species extinction. Conservation efforts are vital to protect our planet's diverse ecosystems, ensuring that future generations can enjoy the myriad forms of life that share our world.",
     "questions": [
       {
-        "q": "What is cultural relativism?",
+        "q": "What does biodiversity encompass?",
         "options": [
-          "Judging cultures by one's own standards.",
-          "Understanding cultures in their own context.",
-          "Promoting one culture over another.",
-          "Ignoring cultural differences."
+          "Only animal species.",
+          "Only plant species.",
+          "All forms of life.",
+          "Mainly microorganisms."
+        ],
+        "correctIndex": 2,
+        "explain": "生物多樣性包括所有生命形式。"
+      },
+      {
+        "q": "Why is biodiversity important?",
+        "options": [
+          "For aesthetic purposes.",
+          "For ecosystem stability.",
+          "For urban development.",
+          "For species extinction."
         ],
         "correctIndex": 1,
-        "explain": "文化相對主義是指在其自己的文化背景下理解文化。"
+        "explain": "生物多樣性對生態系統的穩定性至關重要。"
       },
       {
-        "q": "Why is cultural relativism important?",
+        "q": "What threatens biodiversity?",
         "options": [
-          "It helps to judge cultures.",
-          "It promotes cultural superiority.",
-          "It fosters understanding and tolerance.",
-          "It eliminates cultural differences."
+          "Conservation efforts.",
+          "Human activities.",
+          "Natural disasters.",
+          "Population growth."
         ],
-        "correctIndex": 2,
-        "explain": "文化相對主義促進理解和包容。"
+        "correctIndex": 1,
+        "explain": "人類活動威脅生物多樣性。"
       },
       {
-        "q": "What example is given to illustrate cultural relativism?",
+        "q": "What is vital for protecting ecosystems?",
         "options": [
-          "Different languages.",
-          "Varied religious practices.",
-          "Acceptable behaviors across cultures.",
-          "Historical events."
+          "Industrial growth.",
+          "Conservation efforts.",
+          "Urbanization.",
+          "Deforestation."
         ],
-        "correctIndex": 2,
-        "explain": "舉的例子是不同文化中的可接受行為。"
-      },
-      {
-        "q": "What is the benefit of recognizing diverse cultural norms?",
-        "options": [
-          "It simplifies human behavior.",
-          "It leads to cultural conflict.",
-          "It enhances appreciation of complexity.",
-          "It makes cultures seem the same."
-        ],
-        "correctIndex": 2,
-        "explain": "認識多樣的文化規範增強了對複雜性的欣賞。"
+        "correctIndex": 1,
+        "explain": "保護生態系統至關重要的是保護工作。"
       }
     ]
   }
