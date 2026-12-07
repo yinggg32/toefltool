@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time is the meeting scheduled?",
+      "q": "What are your plans for the weekend?",
       "options": [
-        "At 3 PM.",
-        "In the cafeteria.",
-        "Next week.",
-        "With the professor."
+        "I'm going hiking.",
+        "I have a project due.",
+        "I'm studying for finals.",
+        "I might go to a concert."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you hear about the guest speaker on Friday?\nAdvisor: Yes, I did! Have you decided if you're going to attend?\nStudent: I think I will. I'm really interested in the topic.\nAdvisor: That's great! It should be very informative.",
+    "transcript": "Student: Hey, did you hear about the new art exhibit downtown?\nAdvisor: Yes, I did! Are you planning to visit it?\nStudent: I want to, but I'm not sure if I have time.\nAdvisor: You should definitely find the time. It's only here for a month.",
     "questions": [
       {
-        "q": "What is the topic of the guest speaker?",
+        "q": "What is the main topic of the conversation?",
         "options": [
-          "Not mentioned.",
-          "Environmental science.",
-          "Literature analysis.",
-          "Digital marketing."
+          "An art exhibit",
+          "A music concert",
+          "A study group",
+          "A campus event"
         ],
         "correctIndex": 0,
-        "explain": "主題未提及。"
+        "explain": "這段對話的主題是關於一個新的藝術展覽。"
       },
       {
-        "q": "How does the advisor feel about the event?",
+        "q": "What does the advisor encourage the student to do?",
         "options": [
-          "Excited about it.",
-          "Unsure about it.",
-          "Indifferent to it.",
-          "Disappointed by it."
+          "Visit the exhibit",
+          "Finish a project",
+          "Join a club",
+          "Attend a lecture"
         ],
         "correctIndex": 0,
-        "explain": "顧問對活動感到興奮。"
+        "explain": "顧問鼓勵學生去參觀展覽。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! There will be an important seminar on mental health awareness this Thursday at 5 PM in the main auditorium. Please make sure to attend as we will cover essential resources and strategies for maintaining well-being. Refreshments will be provided.",
+    "transcript": "Attention students! The library will be closing early today at 5 PM due to maintenance. Please make sure to gather your materials and leave by then. Thank you for your understanding.",
     "questions": [
       {
-        "q": "What is the seminar about?",
+        "q": "Why is the library closing early?",
         "options": [
-          "Physical health.",
-          "Mental health awareness.",
-          "Career opportunities.",
-          "Financial planning."
+          "For a staff meeting",
+          "Due to maintenance",
+          "For a special event",
+          "To update the catalog"
         ],
         "correctIndex": 1,
-        "explain": "研討會的主題是心理健康意識。"
+        "explain": "圖書館提前關閉是因為需要進行維護。"
       },
       {
-        "q": "What will be provided at the seminar?",
+        "q": "What time will the library close today?",
         "options": [
-          "No refreshments.",
-          "Free meals.",
-          "Some handouts.",
-          "Refreshments."
+          "4 PM",
+          "5 PM",
+          "6 PM",
+          "7 PM"
         ],
-        "correctIndex": 3,
-        "explain": "在研討會上將提供茶點。"
+        "correctIndex": 1,
+        "explain": "圖書館今天將於下午5點關閉。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we'll be discussing the concept of biodiversity. Biodiversity refers to the variety of life found on Earth, encompassing different species of plants, animals, and microorganisms. It is crucial for ecosystem stability, providing essential services like pollination, nutrient cycling, and climate regulation. Unfortunately, human activities such as habitat destruction and pollution threaten biodiversity, leading to species extinction. Conservation efforts are vital to protect our planet's diverse ecosystems, ensuring that future generations can enjoy the myriad forms of life that share our world.",
+    "transcript": "Today, we will discuss the importance of biodiversity. Biodiversity refers to the variety of life on Earth, including the differences in species, ecosystems, and genetic variations. It is crucial for ecosystem resilience, enabling environments to recover from disturbances. High biodiversity contributes to food security, healthy ecosystems, and provides materials for medicines. However, human activities like deforestation and pollution threaten biodiversity, leading to habitat loss and species extinction. Protecting biodiversity is essential for maintaining ecological balance and ensuring a sustainable future.",
     "questions": [
       {
-        "q": "What does biodiversity encompass?",
+        "q": "What is biodiversity?",
         "options": [
-          "Only animal species.",
-          "Only plant species.",
-          "All forms of life.",
-          "Mainly microorganisms."
+          "Variety of life",
+          "Global warming",
+          "Human population",
+          "Soil quality"
         ],
-        "correctIndex": 2,
-        "explain": "生物多樣性包括所有生命形式。"
+        "correctIndex": 0,
+        "explain": "生物多樣性指的是地球上生命的多樣性。"
       },
       {
         "q": "Why is biodiversity important?",
         "options": [
-          "For aesthetic purposes.",
-          "For ecosystem stability.",
-          "For urban development.",
-          "For species extinction."
+          "It reduces pollution",
+          "It enhances food security",
+          "It increases land area",
+          "It promotes technology"
         ],
         "correctIndex": 1,
-        "explain": "生物多樣性對生態系統的穩定性至關重要。"
+        "explain": "生物多樣性對於增強食品安全至關重要。"
       },
       {
-        "q": "What threatens biodiversity?",
+        "q": "What threatens biodiversity according to the talk?",
         "options": [
-          "Conservation efforts.",
-          "Human activities.",
-          "Natural disasters.",
-          "Population growth."
+          "Climate change",
+          "Human activities",
+          "Natural disasters",
+          "Invasive species"
         ],
         "correctIndex": 1,
-        "explain": "人類活動威脅生物多樣性。"
+        "explain": "根據講座，人類活動威脅到生物多樣性。"
       },
       {
-        "q": "What is vital for protecting ecosystems?",
+        "q": "What can be a consequence of losing biodiversity?",
         "options": [
-          "Industrial growth.",
-          "Conservation efforts.",
-          "Urbanization.",
-          "Deforestation."
+          "Increased technology",
+          "Reduced habitat",
+          "More species",
+          "Better health"
         ],
         "correctIndex": 1,
-        "explain": "保護生態系統至關重要的是保護工作。"
+        "explain": "失去生物多樣性的後果可能是棲息地減少。"
       }
     ]
   }
