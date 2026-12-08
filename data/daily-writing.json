@@ -3,129 +3,133 @@
     {
       "words": [
         "the",
-        "researcher",
-        "found",
-        "results",
+        "students",
+        "are",
+        "preparing",
+        "for",
+        "their",
+        "final",
+        "exams"
+      ],
+      "display": "The students are preparing for their final exams."
+    },
+    {
+      "words": [
+        "the",
+        "researchers",
+        "published",
+        "their",
+        "findings",
         "in",
+        "a",
+        "reputable",
+        "journal"
+      ],
+      "display": "The researchers published their findings in a reputable journal."
+    },
+    {
+      "words": [
+        "the",
+        "presentation",
+        "was",
+        "well",
+        "received",
+        "by",
+        "the",
+        "audience"
+      ],
+      "display": "The presentation was well received by the audience."
+    },
+    {
+      "words": [
+        "she",
+        "decided",
+        "to",
+        "join",
         "the",
         "study",
-        "surprising"
-      ],
-      "display": "The researcher found the results in the study surprising."
-    },
-    {
-      "words": [
-        "many",
-        "students",
-        "enjoy",
-        "participating",
-        "in",
-        "extracurricular",
-        "activities",
-        "during"
-      ],
-      "display": "Many students enjoy participating in extracurricular activities during."
-    },
-    {
-      "words": [
-        "the",
-        "conference",
-        "will",
-        "feature",
-        "keynote",
-        "speakers",
-        "from",
-        "various",
-        "fields"
-      ],
-      "display": "The conference will feature keynote speakers from various fields."
-    },
-    {
-      "words": [
-        "one",
-        "of",
-        "the",
-        "most",
-        "important",
-        "skills",
-        "is",
-        "effective",
-        "communication"
-      ],
-      "display": "One of the most important skills is effective communication."
-    },
-    {
-      "words": [
+        "group",
         "to",
         "improve",
-        "your",
-        "writing",
-        "practice",
-        "reading",
-        "different",
-        "types",
-        "of",
-        "materials"
+        "her",
+        "grades"
       ],
-      "display": "To improve your writing practice reading different types of materials."
+      "display": "She decided to join the study group to improve her grades."
     },
     {
       "words": [
         "the",
         "professor",
-        "assigned",
-        "a",
-        "challenging",
-        "project",
-        "that",
-        "requires",
-        "teamwork"
+        "encouraged",
+        "students",
+        "to",
+        "ask",
+        "questions",
+        "during",
+        "lectures"
       ],
-      "display": "The professor assigned a challenging project that requires teamwork."
+      "display": "The professor encouraged students to ask questions during lectures."
+    },
+    {
+      "words": [
+        "the",
+        "library",
+        "is",
+        "hosting",
+        "a",
+        "workshop",
+        "on",
+        "effective",
+        "research",
+        "strategies"
+      ],
+      "display": "The library is hosting a workshop on effective research strategies."
+    },
+    {
+      "words": [
+        "the",
+        "new",
+        "club",
+        "aims",
+        "to",
+        "promote",
+        "cultural",
+        "awareness",
+        "on",
+        "campus"
+      ],
+      "display": "The new club aims to promote cultural awareness on campus."
     },
     {
       "words": [
         "students",
-        "should",
-        "review",
-        "the",
-        "guidelines",
-        "before",
-        "submitting",
+        "are",
+        "invited",
+        "to",
+        "submit",
         "their",
-        "assignments"
-      ],
-      "display": "Students should review the guidelines before submitting their assignments."
-    },
-    {
-      "words": [
-        "attending",
-        "lectures",
-        "regularly",
-        "is",
-        "essential",
+        "papers",
         "for",
-        "understanding",
         "the",
-        "course"
+        "conference"
       ],
-      "display": "Attending lectures regularly is essential for understanding the course."
+      "display": "Students are invited to submit their papers for the conference."
     }
   ],
   "emailPrompts": [
     "寄信給教授，說明因病無法參加期中考，詢問補考事宜。",
-    "寫信給宿舍辦公室，請求更換房間的原因是噪音問題。",
-    "給圖書館的工作人員發送電子郵件，詢問如何續借書籍。",
-    "寫信給學生會，表達對即將舉行的活動的興趣並詢問參加方式。",
-    "寄信給客服，反映最近購買產品的問題並請求退款。",
-    "給導師寫信，請教有關研究項目的建議和指導。"
+    "寫信給宿舍管理辦公室，請求延長租約。",
+    "寄信給圖書館，詢問如何借書和還書的流程。",
+    "寫信給社團，表達希望參加活動的意願。",
+    "寄信給客服，請求了解訂單的狀態。",
+    "寫信給學校的職業輔導中心，詢問實習機會的資訊。"
   ],
   "discussionPrompts": [
-    "教授問：「你認為科技對人際關係的影響是正面還是負面？」",
-    "教授問：「在當今社會中，教育的重要性體現在哪些方面？」",
-    "教授問：「我們該如何平衡經濟發展與環境保護？」",
-    "教授問：「社交媒體是否促進了社會運動的發展？」",
-    "教授問：「文化多樣性對社會的影響有哪些？」",
-    "教授問：「未來的工作市場對人類技能有何要求？」"
+    "教授問：「你認為科技對教育的影響是正面還是負面？」",
+    "教授問：「文化多樣性在全球化中扮演什麼角色？」",
+    "教授問：「社交媒體對青少年心理健康的影響是什麼？」",
+    "教授問：「是否應該對網路言論自由設限？」",
+    "教授問：「環境保護與經濟發展之間的平衡應該如何實現？」",
+    "教授問：「藝術教育在學生全面發展中有何重要性？」"
   ]
 }

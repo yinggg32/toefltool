@@ -2,91 +2,95 @@
   "cloze": {
     "segments": [
       {
-        "text": "The phenomenon of photosynthesis is essential for life on Earth. It occurs in plants, algae, and some bacteria, where light energy is converted into chemical energy. The process begins when chlorophyll, the green pigment in plants, absorbs sunlight. This light energy is then used to split water molecules, releasing oxygen as a byproduct. The remaining components, including carbon dioxide from the atmosphere, are utilized to produce glucose, a sugar that serves as energy for the plant. In essence, photosynthesis not only provides energy for plants but also plays a crucial role in maintaining the oxygen levels in our atmosphere. Without this process, life as we know it would not be s",
-        "blank": "ustained."
+        "text": "The process of photosynthesis is vital for life on Earth. It primarily occurs in plants, algae, and some bacteria, where sunlight is converted into chemical energy. The process begins when light energy is absorbed by chlorophyll, a green pigment found in plant leaves. This energy is used to convert carbon dioxide from the atmosphere and water from the soil into glucose. This glucose provides energy for the plant and serves as a building block for growth. Oxygen is released as a by-product, which is essential for most living organisms. Without photosynthesis, life as we know it would be severely affe"
       },
       {
-        "text": "The understanding of photosynthesis has led to advancements in agricultural practices. For instance, optimizing light exposure and carbon dioxide levels can enhance crop yields. Research also focuses on artificial p",
-        "blank": "hotosynthesis,"
+        "blank": "cted"
       },
       {
-        "text": "which aims to mimic the natural process to produce energy and reduce carbon emissions. This innovation could revolutionize how we produce food and energy, addressing challenges like climate change and food security. Overall, as we delve deeper into the intricacies of photosynthesis, new opportunities arise to harness this natural process for the betterment of humanity."
+        "text": ", leading to a decline in oxygen levels and food sources. Understanding photosynthesis helps us grasp the importance of plants in ecosystems and their role in the carbon cycle."
+      },
+      {
+        "blank": "carbo"
+      },
+      {
+        "text": "n cycling is crucial to maintaining balance in nature. By studying these processes, scientists can develop strategies to improve crop yields and address climate change."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is a fundamental biological process that allows plants, algae, and some bacteria to convert light energy into chemical energy. This process begins with the absorption of sunlight by chlorophyll, followed by the splitting of water molecules, which releases oxygen. The resulting hydrogen and carbon dioxide are then used to create glucose, a vital energy source for plants. This process not only sustains plant life but also contributes significantly to the oxygen supply in the atmosphere, making it crucial for the survival of all aerobic organisms. Moreover, advancements in understanding photosynthesis have led to improved agricultural practices and research into artificial methods of carbon capture.",
+    "passage": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods from carbon dioxide and water. It is essential for life on Earth as it provides the primary energy source for nearly all living organisms. The process not only produces food but also releases oxygen, which is vital for respiration in humans and animals. Understanding photosynthesis is crucial for various fields, including agriculture and environmental science, as it helps in developing sustainable practices to combat climate change and improve food security.",
     "questions": [
       {
         "q": "What is the main idea of the passage?",
         "options": [
           "Photosynthesis is crucial for life on Earth.",
-          "Chlorophyll is the only pigment involved in photosynthesis.",
-          "Plants do not need sunlight for photosynthesis.",
-          "Photosynthesis only occurs in green plants."
+          "Photosynthesis occurs only in green plants.",
+          "Oxygen production is the main aim of photosynthesis.",
+          "Photosynthesis affects human respiration."
         ],
         "correctIndex": 0,
-        "explain": "本文主要探討光合作用對地球生命的重要性。"
+        "explain": "這篇文章的主要觀點是光合作用對地球上的生命至關重要。"
       },
       {
-        "q": "What is produced as a byproduct of the photosynthesis process?",
+        "q": "What does photosynthesis use to produce food?",
         "options": [
-          "Glucose",
-          "Carbon dioxide",
-          "Oxygen",
-          "Water"
+          "Light and minerals.",
+          "Water and soil.",
+          "Sunlight and carbon dioxide.",
+          "Oxygen and glucose."
         ],
         "correctIndex": 2,
-        "explain": "光合作用的副產品是氧氣。"
+        "explain": "光合作用使用陽光和二氧化碳來產生食物。"
       },
       {
-        "q": "What inference can be made about the role of photosynthesis in the atmosphere?",
+        "q": "What can be inferred about the importance of studying photosynthesis?",
         "options": [
-          "It decreases plant growth.",
-          "It increases carbon dioxide levels.",
-          "It is unnecessary for survival.",
-          "It maintains oxygen levels."
-        ],
-        "correctIndex": 3,
-        "explain": "可以推斷光合作用有助於維持大氣中的氧氣水平。"
-      },
-      {
-        "q": "What does the term 'chlorophyll' refer to in the passage?",
-        "options": [
-          "A type of energy",
-          "A pigment in plants",
-          "A byproduct of photosynthesis",
-          "A method of farming"
+          "It helps in understanding human biology.",
+          "It may lead to improved agricultural methods.",
+          "It is irrelevant to climate change issues.",
+          "It focuses solely on plant health."
         ],
         "correctIndex": 1,
-        "explain": "在本文中，'葉綠素'指的是植物中的一種色素。"
+        "explain": "研究光合作用可能導致改進農業方法，這是推斷的結果。"
+      },
+      {
+        "q": "What does the term 'synthesize' most closely mean in the context of the passage?",
+        "options": [
+          "To break down.",
+          "To create or produce.",
+          "To analyze.",
+          "To destroy."
+        ],
+        "correctIndex": 1,
+        "explain": "在這篇文章的上下文中，'synthesize' 的意思是創造或生產。"
       }
     ]
   },
   "daily": {
-    "passage": "Dear students, please be reminded that the library will be closed for maintenance this Friday. All services will resume on Monday. We apologize for any inconvenience. Thank you for your understanding.",
+    "passage": "The campus library will be closed for maintenance this weekend. Please ensure that you return any borrowed materials by Friday. The library will reopen on Monday with regular hours. Thank you for your understanding.",
     "questions": [
       {
-        "q": "Why will the library be closed?",
+        "q": "When will the library be closed?",
         "options": [
-          "For a holiday",
-          "For maintenance",
-          "For a special event",
-          "For inventory"
+          "This weekend.",
+          "Next week.",
+          "Today.",
+          "Tomorrow."
         ],
-        "correctIndex": 1,
-        "explain": "圖書館將因為維護工作而關閉。"
+        "correctIndex": 0,
+        "explain": "公告中提到圖書館將在這個週末關閉。"
       },
       {
         "q": "When will the library reopen?",
         "options": [
-          "On Saturday",
-          "On Sunday",
-          "On Monday",
-          "On Tuesday"
+          "On Friday.",
+          "On Saturday.",
+          "On Sunday.",
+          "On Monday."
         ],
-        "correctIndex": 2,
-        "explain": "圖書館將於星期一重新開放。"
+        "correctIndex": 3,
+        "explain": "圖書館將在週一恢復開放。"
       }
     ]
   }

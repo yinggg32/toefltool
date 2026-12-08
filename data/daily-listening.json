@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What are your plans for the weekend?",
+      "q": "What time is the meeting tomorrow?",
       "options": [
-        "I'm going hiking.",
-        "I have a project due.",
-        "I'm studying for finals.",
-        "I might go to a concert."
+        "At 10 AM",
+        "In the library",
+        "With the professor",
+        "About the project"
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you hear about the new art exhibit downtown?\nAdvisor: Yes, I did! Are you planning to visit it?\nStudent: I want to, but I'm not sure if I have time.\nAdvisor: You should definitely find the time. It's only here for a month.",
+    "transcript": "Student: Did you finish the history assignment?\nProfessor: Yes, I did it last night. Did you have any trouble with it?\nStudent: A bit, actually. I wasn’t sure about the sources.\nProfessor: I can help with that. What specific part was confusing?",
     "questions": [
       {
-        "q": "What is the main topic of the conversation?",
+        "q": "What was the student's concern?",
         "options": [
-          "An art exhibit",
-          "A music concert",
-          "A study group",
-          "A campus event"
+          "The due date",
+          "The sources",
+          "The length",
+          "The format"
         ],
-        "correctIndex": 0,
-        "explain": "這段對話的主題是關於一個新的藝術展覽。"
+        "correctIndex": 1,
+        "explain": "學生對參考來源感到困惑。"
       },
       {
-        "q": "What does the advisor encourage the student to do?",
+        "q": "What does the professor offer?",
         "options": [
-          "Visit the exhibit",
-          "Finish a project",
-          "Join a club",
-          "Attend a lecture"
+          "To grade the assignment",
+          "To help with the sources",
+          "To extend the deadline",
+          "To review the lecture"
         ],
-        "correctIndex": 0,
-        "explain": "顧問鼓勵學生去參觀展覽。"
+        "correctIndex": 1,
+        "explain": "教授提出幫助學生理解參考來源。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The library will be closing early today at 5 PM due to maintenance. Please make sure to gather your materials and leave by then. Thank you for your understanding.",
+    "transcript": "Attention students! The annual science fair will take place next Friday in the main auditorium. Participants can showcase their projects and win prizes. Please register by Wednesday to reserve your space!",
     "questions": [
       {
-        "q": "Why is the library closing early?",
+        "q": "When is the science fair?",
         "options": [
-          "For a staff meeting",
-          "Due to maintenance",
-          "For a special event",
-          "To update the catalog"
+          "Next Friday",
+          "This Friday",
+          "Next Monday",
+          "Tomorrow"
         ],
-        "correctIndex": 1,
-        "explain": "圖書館提前關閉是因為需要進行維護。"
+        "correctIndex": 0,
+        "explain": "科學博覽會在下週五舉行。"
       },
       {
-        "q": "What time will the library close today?",
+        "q": "What must participants do by Wednesday?",
         "options": [
-          "4 PM",
-          "5 PM",
-          "6 PM",
-          "7 PM"
+          "Prepare their projects",
+          "Register for the fair",
+          "Attend a meeting",
+          "Submit their reports"
         ],
         "correctIndex": 1,
-        "explain": "圖書館今天將於下午5點關閉。"
+        "explain": "參加者需要在星期三之前報名。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will discuss the importance of biodiversity. Biodiversity refers to the variety of life on Earth, including the differences in species, ecosystems, and genetic variations. It is crucial for ecosystem resilience, enabling environments to recover from disturbances. High biodiversity contributes to food security, healthy ecosystems, and provides materials for medicines. However, human activities like deforestation and pollution threaten biodiversity, leading to habitat loss and species extinction. Protecting biodiversity is essential for maintaining ecological balance and ensuring a sustainable future.",
+    "transcript": "Today we will discuss photosynthesis, a crucial process in plants. During photosynthesis, plants convert sunlight into energy using carbon dioxide and water. This process occurs in the chloroplasts, where chlorophyll captures light. The energy produced is stored in glucose, which not only fuels plant growth but also supports the entire ecosystem. Understanding this process is vital for appreciating our food sources and addressing environmental issues like climate change.",
     "questions": [
       {
-        "q": "What is biodiversity?",
+        "q": "What is photosynthesis?",
         "options": [
-          "Variety of life",
-          "Global warming",
-          "Human population",
-          "Soil quality"
+          "A chemical reaction",
+          "A plant process",
+          "An animal behavior",
+          "A type of energy"
+        ],
+        "correctIndex": 1,
+        "explain": "光合作用是植物的一種過程。"
+      },
+      {
+        "q": "Where does photosynthesis take place in plants?",
+        "options": [
+          "In the roots",
+          "In the leaves",
+          "In the flowers",
+          "In the stems"
+        ],
+        "correctIndex": 1,
+        "explain": "光合作用在植物的葉子中進行。"
+      },
+      {
+        "q": "What do plants produce during photosynthesis?",
+        "options": [
+          "Oxygen",
+          "Carbon dioxide",
+          "Nitrogen",
+          "Hydrogen"
         ],
         "correctIndex": 0,
-        "explain": "生物多樣性指的是地球上生命的多樣性。"
+        "explain": "植物在光合作用中產生氧氣。"
       },
       {
-        "q": "Why is biodiversity important?",
+        "q": "Why is photosynthesis important?",
         "options": [
-          "It reduces pollution",
-          "It enhances food security",
-          "It increases land area",
-          "It promotes technology"
+          "It helps plants grow",
+          "It produces energy",
+          "It supports ecosystems",
+          "All of the above"
         ],
-        "correctIndex": 1,
-        "explain": "生物多樣性對於增強食品安全至關重要。"
-      },
-      {
-        "q": "What threatens biodiversity according to the talk?",
-        "options": [
-          "Climate change",
-          "Human activities",
-          "Natural disasters",
-          "Invasive species"
-        ],
-        "correctIndex": 1,
-        "explain": "根據講座，人類活動威脅到生物多樣性。"
-      },
-      {
-        "q": "What can be a consequence of losing biodiversity?",
-        "options": [
-          "Increased technology",
-          "Reduced habitat",
-          "More species",
-          "Better health"
-        ],
-        "correctIndex": 1,
-        "explain": "失去生物多樣性的後果可能是棲息地減少。"
+        "correctIndex": 3,
+        "explain": "光合作用對於植物生長和生態系統的支撐都是重要的。"
       }
     ]
   }

@@ -2,44 +2,44 @@
   "shadowSentences": [
     "I enjoy reading books in my free time.",
     "My favorite season is autumn because of the colors.",
-    "I often go for walks in the nearby park.",
-    "Cooking is a relaxing activity for me after work.",
-    "Traveling to new places teaches me about different cultures.",
-    "I like to listen to music while studying or working.",
-    "Spending time with friends helps me recharge my energy.",
-    "I believe learning a new language is a valuable skill.",
-    "Gardening has become a new hobby that I truly enjoy.",
-    "Volunteering at local shelters gives me a sense of purpose."
+    "I often go for walks in the evening after dinner.",
+    "Cooking new recipes has become a fun hobby for me.",
+    "Traveling to new places helps me learn about different cultures.",
+    "I like to listen to music while studying for my exams.",
+    "Spending time with friends is important for my mental health.",
+    "Volunteering at local shelters has given me a sense of purpose.",
+    "I often watch documentaries to stay informed about the world.",
+    "Learning a new language opens up many opportunities for me."
   ],
   "interviewScenarios": [
     {
-      "topic": "旅行計畫",
-      "intro": "You have agreed to take part in a research study about travel planning.",
+      "topic": "旅行經驗",
+      "intro": "You have agreed to take part in a research study about travel experiences.",
       "questions": [
-        "Q1: Can you tell me about your last travel experience?",
-        "Q2: What challenges do you face when planning a trip?",
-        "Q3: How do you feel about spontaneous travel versus planned trips?",
-        "Q4: What advice would you give someone who is planning their first trip?"
+        "Q1: Can you share a memorable trip you have taken?",
+        "Q2: What difficulties did you face during that trip?",
+        "Q3: How do you feel travel influences personal growth?",
+        "Q4: What advice would you give someone planning their first trip?"
       ]
     },
     {
       "topic": "運動習慣",
       "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
-        "Q1: What type of exercise do you enjoy the most?",
-        "Q2: Have you ever faced any obstacles in maintaining a workout routine?",
-        "Q3: In your opinion, why is regular exercise important for health?",
-        "Q4: What tips would you give to someone starting to exercise?"
+        "Q1: What types of exercise do you enjoy doing?",
+        "Q2: Have you ever struggled to maintain a regular exercise routine?",
+        "Q3: In your opinion, how important is exercise for overall well-being?",
+        "Q4: What tips would you give to someone starting an exercise program?"
       ]
     },
     {
-      "topic": "音樂偏好",
-      "intro": "You have agreed to take part in a research study about music preferences.",
+      "topic": "飲食選擇",
+      "intro": "You have agreed to take part in a research study about dietary choices.",
       "questions": [
-        "Q1: What kind of music do you like to listen to?",
-        "Q2: How has your taste in music changed over the years?",
-        "Q3: Do you think music influences our emotions? Why or why not?",
-        "Q4: What recommendations do you have for someone exploring new music genres?"
+        "Q1: What is your favorite type of cuisine and why?",
+        "Q2: Have you ever tried to change your eating habits?",
+        "Q3: What do you think about the impact of diet on health?",
+        "Q4: How would you advise someone looking to eat healthier?"
       ]
     }
   ]
