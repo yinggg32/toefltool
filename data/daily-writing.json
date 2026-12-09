@@ -3,133 +3,123 @@
     {
       "words": [
         "the",
-        "students",
+        "effects",
+        "of",
+        "climate",
+        "change",
         "are",
-        "preparing",
-        "for",
-        "their",
-        "final",
-        "exams"
+        "visible",
+        "everywhere"
       ],
-      "display": "The students are preparing for their final exams."
+      "display": "The effects of climate change are visible everywhere."
     },
     {
       "words": [
-        "the",
-        "researchers",
-        "published",
-        "their",
-        "findings",
-        "in",
-        "a",
-        "reputable",
-        "journal"
-      ],
-      "display": "The researchers published their findings in a reputable journal."
-    },
-    {
-      "words": [
-        "the",
-        "presentation",
-        "was",
-        "well",
-        "received",
-        "by",
-        "the",
-        "audience"
-      ],
-      "display": "The presentation was well received by the audience."
-    },
-    {
-      "words": [
-        "she",
-        "decided",
-        "to",
-        "join",
-        "the",
-        "study",
-        "group",
-        "to",
-        "improve",
-        "her",
-        "grades"
-      ],
-      "display": "She decided to join the study group to improve her grades."
-    },
-    {
-      "words": [
-        "the",
-        "professor",
-        "encouraged",
         "students",
+        "should",
+        "learn",
         "to",
-        "ask",
-        "questions",
-        "during",
-        "lectures"
+        "manage",
+        "their",
+        "time",
+        "effectively"
       ],
-      "display": "The professor encouraged students to ask questions during lectures."
+      "display": "Students should learn to manage their time effectively."
     },
     {
       "words": [
         "the",
-        "library",
-        "is",
-        "hosting",
-        "a",
-        "workshop",
-        "on",
-        "effective",
         "research",
-        "strategies"
-      ],
-      "display": "The library is hosting a workshop on effective research strategies."
-    },
-    {
-      "words": [
-        "the",
+        "team",
+        "discovered",
+        "a",
         "new",
-        "club",
-        "aims",
-        "to",
-        "promote",
-        "cultural",
-        "awareness",
-        "on",
-        "campus"
+        "species",
+        "of",
+        "plant"
       ],
-      "display": "The new club aims to promote cultural awareness on campus."
+      "display": "The research team discovered a new species of plant."
     },
     {
       "words": [
-        "students",
-        "are",
-        "invited",
-        "to",
-        "submit",
-        "their",
-        "papers",
-        "for",
-        "the",
-        "conference"
+        "reading",
+        "books",
+        "can",
+        "improve",
+        "language",
+        "skills",
+        "and",
+        "knowledge"
       ],
-      "display": "Students are invited to submit their papers for the conference."
+      "display": "Reading books can improve language skills and knowledge."
+    },
+    {
+      "words": [
+        "the",
+        "university",
+        "offers",
+        "various",
+        "courses",
+        "in",
+        "different",
+        "fields"
+      ],
+      "display": "The university offers various courses in different fields."
+    },
+    {
+      "words": [
+        "regular",
+        "exercise",
+        "is",
+        "important",
+        "for",
+        "maintaining",
+        "good",
+        "health"
+      ],
+      "display": "Regular exercise is important for maintaining good health."
+    },
+    {
+      "words": [
+        "the",
+        "documentary",
+        "highlighted",
+        "the",
+        "importance",
+        "of",
+        "biodiversity",
+        "preservation"
+      ],
+      "display": "The documentary highlighted the importance of biodiversity preservation."
+    },
+    {
+      "words": [
+        "effective",
+        "communication",
+        "skills",
+        "are",
+        "essential",
+        "in",
+        "the",
+        "workplace"
+      ],
+      "display": "Effective communication skills are essential in the workplace."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，說明因病無法參加期中考，詢問補考事宜。",
-    "寫信給宿舍管理辦公室，請求延長租約。",
-    "寄信給圖書館，詢問如何借書和還書的流程。",
-    "寫信給社團，表達希望參加活動的意願。",
-    "寄信給客服，請求了解訂單的狀態。",
-    "寫信給學校的職業輔導中心，詢問實習機會的資訊。"
+    "寄信給圖書館，詢問關於延遲歸還書籍的罰款政策。",
+    "寄信給宿舍辦公室，請求更換房間因為噪音問題。",
+    "寄信給學生活動中心，報名參加下週的文化節活動。",
+    "寄信給教授，請教有關期末報告的具體要求。",
+    "寄信給客服，詢問訂單狀態並要求發票。",
+    "寄信給學校輔導中心，請求安排心理諮詢時間。"
   ],
   "discussionPrompts": [
-    "教授問：「你認為科技對教育的影響是正面還是負面？」",
-    "教授問：「文化多樣性在全球化中扮演什麼角色？」",
-    "教授問：「社交媒體對青少年心理健康的影響是什麼？」",
-    "教授問：「是否應該對網路言論自由設限？」",
-    "教授問：「環境保護與經濟發展之間的平衡應該如何實現？」",
-    "教授問：「藝術教育在學生全面發展中有何重要性？」"
+    "教授問：「你認為科技對人際關係的影響是正面還是負面？」",
+    "教授問：「環境保護是否應該優先於經濟發展？」",
+    "教授問：「社會媒體對青年的心理健康有何影響？」",
+    "教授問：「學校應該如何平衡學術要求和學生的心理健康？」",
+    "教授問：「藝術在社會變遷中扮演什麼角色？」",
+    "教授問：「全球化對當地文化的影響是好是壞？」"
   ]
 }

@@ -11238,5 +11238,29 @@
     "zh": "内脏的",
     "ex": "The visceral reaction to the artwork is often a measure of its impact.",
     "cat": "📰 每日新詞：art and architecture"
+  },
+  {
+    "word": "mitochondria",
+    "pos": "n.",
+    "root": "mito-絲+chondrion-顆粒",
+    "zh": "線粒體",
+    "ex": "Mitochondria are known as the powerhouses of the cell due to their role in energy production.",
+    "cat": "📰 每日新詞：biology"
+  },
+  {
+    "word": "nutrient",
+    "pos": "n.",
+    "root": "nutri-滋養+ent-形容詞後綴",
+    "zh": "營養物質",
+    "ex": "Plants absorb nutrients from the soil to support their growth and development.",
+    "cat": "📰 每日新詞：biology"
+  },
+  {
+    "word": "genotype",
+    "pos": "n.",
+    "root": "geno-基因+type-類型",
+    "zh": "基因型",
+    "ex": "The genotype of an organism determines its potential characteristics.",
+    "cat": "📰 每日新詞：biology"
   }
 ]

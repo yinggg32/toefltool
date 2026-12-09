@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I enjoy reading books in my free time.",
-    "My favorite season is autumn because of the colors.",
-    "I often go for walks in the evening after dinner.",
-    "Cooking new recipes has become a fun hobby for me.",
-    "Traveling to new places helps me learn about different cultures.",
-    "I like to listen to music while studying for my exams.",
-    "Spending time with friends is important for my mental health.",
-    "Volunteering at local shelters has given me a sense of purpose.",
-    "I often watch documentaries to stay informed about the world.",
-    "Learning a new language opens up many opportunities for me."
+    "I enjoy reading books every evening.",
+    "The weather today is quite pleasant.",
+    "She is learning to play the guitar.",
+    "We visited the museum last weekend.",
+    "He trains hard to improve his skills.",
+    "They often go hiking in the mountains.",
+    "My favorite food is sushi from Japan.",
+    "I like to watch movies with friends on Fridays.",
+    "Traveling to new places teaches us valuable lessons.",
+    "Cooking at home can be both fun and rewarding."
   ],
   "interviewScenarios": [
     {
-      "topic": "旅行經驗",
-      "intro": "You have agreed to take part in a research study about travel experiences.",
+      "topic": "環保意識",
+      "intro": "You have agreed to take part in a research study about environmental awareness.",
       "questions": [
-        "Q1: Can you share a memorable trip you have taken?",
-        "Q2: What difficulties did you face during that trip?",
-        "Q3: How do you feel travel influences personal growth?",
-        "Q4: What advice would you give someone planning their first trip?"
+        "Q1: Can you share an experience when you became more aware of environmental issues?",
+        "Q2: What challenges do you think people face in being environmentally conscious?",
+        "Q3: In your opinion, why is it important to care about the environment?",
+        "Q4: What advice would you give someone wanting to live a more eco-friendly lifestyle?"
       ]
     },
     {
       "topic": "運動習慣",
       "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
-        "Q1: What types of exercise do you enjoy doing?",
-        "Q2: Have you ever struggled to maintain a regular exercise routine?",
-        "Q3: In your opinion, how important is exercise for overall well-being?",
-        "Q4: What tips would you give to someone starting an exercise program?"
+        "Q1: What types of exercise do you enjoy the most?",
+        "Q2: How do you stay motivated to maintain your exercise routine?",
+        "Q3: What role do you think exercise plays in a person's overall health?",
+        "Q4: What tips would you give to someone who wants to start exercising regularly?"
       ]
     },
     {
-      "topic": "飲食選擇",
-      "intro": "You have agreed to take part in a research study about dietary choices.",
+      "topic": "學習技巧",
+      "intro": "You have agreed to take part in a research study about effective study techniques.",
       "questions": [
-        "Q1: What is your favorite type of cuisine and why?",
-        "Q2: Have you ever tried to change your eating habits?",
-        "Q3: What do you think about the impact of diet on health?",
-        "Q4: How would you advise someone looking to eat healthier?"
+        "Q1: What study techniques have you found most helpful in your learning?",
+        "Q2: What challenges do you encounter when trying to study effectively?",
+        "Q3: How do you believe good study habits impact academic success?",
+        "Q4: What recommendations would you offer to students struggling with their study methods?"
       ]
     }
   ]

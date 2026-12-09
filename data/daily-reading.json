@@ -2,95 +2,101 @@
   "cloze": {
     "segments": [
       {
-        "text": "The process of photosynthesis is vital for life on Earth. It primarily occurs in plants, algae, and some bacteria, where sunlight is converted into chemical energy. The process begins when light energy is absorbed by chlorophyll, a green pigment found in plant leaves. This energy is used to convert carbon dioxide from the atmosphere and water from the soil into glucose. This glucose provides energy for the plant and serves as a building block for growth. Oxygen is released as a by-product, which is essential for most living organisms. Without photosynthesis, life as we know it would be severely affe"
+        "text": "The process of photosynthesis is crucial for life on Earth. This is the way in which plants, algae, and some bacteria convert light energy into chemical energy. During this process, carbon dioxide and water are used to produce glucose and oxyg"
       },
       {
-        "blank": "cted"
+        "blank": "en"
       },
       {
-        "text": ", leading to a decline in oxygen levels and food sources. Understanding photosynthesis helps us grasp the importance of plants in ecosystems and their role in the carbon cycle."
+        "text": " in the presence of sunlight. The overall reaction can be summarized by the equation: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. This remarkable ability not only sustains plant life but also supports all crea"
       },
       {
-        "blank": "carbo"
+        "blank": "tures"
       },
       {
-        "text": "n cycling is crucial to maintaining balance in nature. By studying these processes, scientists can develop strategies to improve crop yields and address climate change."
+        "text": " that depend on plants for food. Furthermore, photosynthesis plays a vital role in regulating atmospheric gases and thus impacts climate patterns. It is essential for maintaining ecological balanc"
+      },
+      {
+        "blank": "e."
+      },
+      {
+        "text": " Understanding this process is fundamental for advancements in agriculture and renewable energy."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods from carbon dioxide and water. It is essential for life on Earth as it provides the primary energy source for nearly all living organisms. The process not only produces food but also releases oxygen, which is vital for respiration in humans and animals. Understanding photosynthesis is crucial for various fields, including agriculture and environmental science, as it helps in developing sustainable practices to combat climate change and improve food security.",
+    "passage": "Photosynthesis is the process by which green plants and some organisms convert light energy into chemical energy stored in glucose. This process involves several stages, including light-dependent reactions and the Calvin cycle. Light energy is absorbed by chlorophyll, which then facilitates the transformation of carbon dioxide and water into glucose and oxygen. This not only fuels the plants' growth but also contributes to the oxygen supply in Earth's atmosphere.",
     "questions": [
       {
-        "q": "What is the main idea of the passage?",
+        "q": "What is the main purpose of photosynthesis?",
         "options": [
-          "Photosynthesis is crucial for life on Earth.",
-          "Photosynthesis occurs only in green plants.",
-          "Oxygen production is the main aim of photosynthesis.",
-          "Photosynthesis affects human respiration."
+          "To produce glucose and oxygen",
+          "To absorb carbon dioxide",
+          "To facilitate plant growth",
+          "To support animal life"
         ],
         "correctIndex": 0,
-        "explain": "這篇文章的主要觀點是光合作用對地球上的生命至關重要。"
+        "explain": "光合作用的主要目的是產生葡萄糖和氧氣。"
       },
       {
-        "q": "What does photosynthesis use to produce food?",
+        "q": "What do chlorophyll molecules do during photosynthesis?",
         "options": [
-          "Light and minerals.",
-          "Water and soil.",
-          "Sunlight and carbon dioxide.",
-          "Oxygen and glucose."
+          "Absorb nutrients",
+          "Reflect light",
+          "Absorb light energy",
+          "Release oxygen"
         ],
         "correctIndex": 2,
-        "explain": "光合作用使用陽光和二氧化碳來產生食物。"
+        "explain": "葉綠素在光合作用中吸收光能。"
       },
       {
-        "q": "What can be inferred about the importance of studying photosynthesis?",
+        "q": "Why is photosynthesis important for the atmosphere?",
         "options": [
-          "It helps in understanding human biology.",
-          "It may lead to improved agricultural methods.",
-          "It is irrelevant to climate change issues.",
-          "It focuses solely on plant health."
+          "It prevents drought",
+          "It produces food for animals",
+          "It regulates atmospheric gases",
+          "It increases carbon dioxide levels"
         ],
-        "correctIndex": 1,
-        "explain": "研究光合作用可能導致改進農業方法，這是推斷的結果。"
+        "correctIndex": 2,
+        "explain": "光合作用對大氣的重要性在於它調節大氣中的氣體。"
       },
       {
-        "q": "What does the term 'synthesize' most closely mean in the context of the passage?",
+        "q": "What does the term 'Calvin cycle' refer to?",
         "options": [
-          "To break down.",
-          "To create or produce.",
-          "To analyze.",
-          "To destroy."
+          "A stage in photosynthesis",
+          "A type of plant",
+          "A method of energy storage",
+          "A kind of light reaction"
         ],
-        "correctIndex": 1,
-        "explain": "在這篇文章的上下文中，'synthesize' 的意思是創造或生產。"
+        "correctIndex": 0,
+        "explain": "'卡爾文循環'是指光合作用中的一個階段。"
       }
     ]
   },
   "daily": {
-    "passage": "The campus library will be closed for maintenance this weekend. Please ensure that you return any borrowed materials by Friday. The library will reopen on Monday with regular hours. Thank you for your understanding.",
+    "passage": "Attention students! The university library will be closed for renovations from June 1 to June 15. Please plan your study schedules accordingly. The library will reopen on June 16 with extended hours.",
     "questions": [
       {
         "q": "When will the library be closed?",
         "options": [
-          "This weekend.",
-          "Next week.",
-          "Today.",
-          "Tomorrow."
+          "From June 1 to June 15",
+          "From June 16 to June 30",
+          "From May 25 to June 1",
+          "From June 15 to June 20"
         ],
         "correctIndex": 0,
-        "explain": "公告中提到圖書館將在這個週末關閉。"
+        "explain": "圖書館將於6月1日至6月15日關閉。"
       },
       {
-        "q": "When will the library reopen?",
+        "q": "What is the reopening date of the library?",
         "options": [
-          "On Friday.",
-          "On Saturday.",
-          "On Sunday.",
-          "On Monday."
+          "June 16",
+          "June 15",
+          "May 30",
+          "June 1"
         ],
-        "correctIndex": 3,
-        "explain": "圖書館將在週一恢復開放。"
+        "correctIndex": 0,
+        "explain": "圖書館將於6月16日重新開放。"
       }
     ]
   }

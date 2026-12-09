@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time is the meeting tomorrow?",
+      "q": "What did you think of the lecture?",
       "options": [
-        "At 10 AM",
-        "In the library",
-        "With the professor",
-        "About the project"
+        "It was really interesting!",
+        "I didn't like it.",
+        "I fell asleep.",
+        "It was too long."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Did you finish the history assignment?\nProfessor: Yes, I did it last night. Did you have any trouble with it?\nStudent: A bit, actually. I wasn’t sure about the sources.\nProfessor: I can help with that. What specific part was confusing?",
+    "transcript": "Student: Hey, did you go to the art exhibit last night?\nAdvisor: Yes, I did. It was fantastic! Did you see the sculpture section?\nStudent: I missed that. What was it like?\nAdvisor: It was really impressive, especially the modern pieces. You should check it out.",
     "questions": [
       {
-        "q": "What was the student's concern?",
+        "q": "What did the student miss?",
         "options": [
-          "The due date",
-          "The sources",
-          "The length",
-          "The format"
+          "The sculpture section",
+          "The painting section",
+          "The photography section",
+          "The opening speech"
         ],
-        "correctIndex": 1,
-        "explain": "學生對參考來源感到困惑。"
+        "correctIndex": 0,
+        "explain": "學生錯過了雕塑區。"
       },
       {
-        "q": "What does the professor offer?",
+        "q": "How did the advisor feel about the exhibit?",
         "options": [
-          "To grade the assignment",
-          "To help with the sources",
-          "To extend the deadline",
-          "To review the lecture"
+          "It was boring.",
+          "It was fantastic.",
+          "It was confusing.",
+          "It was too crowded."
         ],
         "correctIndex": 1,
-        "explain": "教授提出幫助學生理解參考來源。"
+        "explain": "顧問覺得展覽很棒。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The annual science fair will take place next Friday in the main auditorium. Participants can showcase their projects and win prizes. Please register by Wednesday to reserve your space!",
+    "transcript": "Attention students! The library will be closed this Saturday for maintenance. Please plan accordingly and ensure you have all necessary materials before then. Thank you for your understanding.",
     "questions": [
       {
-        "q": "When is the science fair?",
+        "q": "Why will the library be closed?",
         "options": [
-          "Next Friday",
-          "This Friday",
-          "Next Monday",
-          "Tomorrow"
-        ],
-        "correctIndex": 0,
-        "explain": "科學博覽會在下週五舉行。"
-      },
-      {
-        "q": "What must participants do by Wednesday?",
-        "options": [
-          "Prepare their projects",
-          "Register for the fair",
-          "Attend a meeting",
-          "Submit their reports"
+          "For an event",
+          "For maintenance",
+          "For inventory",
+          "For renovations"
         ],
         "correctIndex": 1,
-        "explain": "參加者需要在星期三之前報名。"
+        "explain": "圖書館將因為維護而關閉。"
+      },
+      {
+        "q": "When will the library be closed?",
+        "options": [
+          "This Friday",
+          "This Saturday",
+          "Next Monday",
+          "This Sunday"
+        ],
+        "correctIndex": 1,
+        "explain": "圖書館將在這個星期六關閉。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today we will discuss photosynthesis, a crucial process in plants. During photosynthesis, plants convert sunlight into energy using carbon dioxide and water. This process occurs in the chloroplasts, where chlorophyll captures light. The energy produced is stored in glucose, which not only fuels plant growth but also supports the entire ecosystem. Understanding this process is vital for appreciating our food sources and addressing environmental issues like climate change.",
+    "transcript": "Today, we're going to explore the concept of renewable energy. Renewable energy comes from natural sources that are constantly replenished, such as sunlight, wind, and water. Unlike fossil fuels, which can deplete over time, renewable energy sources are sustainable and can help reduce carbon emissions. Solar panels convert sunlight into electricity, while wind turbines harness wind power. Hydropower utilizes flowing water to generate energy. By investing in renewable energy, we can create a more sustainable future and combat climate change effectively.",
     "questions": [
       {
-        "q": "What is photosynthesis?",
+        "q": "What is renewable energy?",
         "options": [
-          "A chemical reaction",
-          "A plant process",
-          "An animal behavior",
-          "A type of energy"
+          "Energy from fossil fuels",
+          "Energy that depletes over time",
+          "Energy from natural sources",
+          "Energy that is not sustainable"
+        ],
+        "correctIndex": 2,
+        "explain": "可再生能源來自自然來源。"
+      },
+      {
+        "q": "What is one example of renewable energy mentioned?",
+        "options": [
+          "Coal",
+          "Natural gas",
+          "Solar energy",
+          "Nuclear energy"
+        ],
+        "correctIndex": 2,
+        "explain": "提到的可再生能源之一是太陽能。"
+      },
+      {
+        "q": "How does hydropower generate energy?",
+        "options": [
+          "From sunlight",
+          "From wind",
+          "From flowing water",
+          "From solar panels"
+        ],
+        "correctIndex": 2,
+        "explain": "水力發電利用流動的水來產生能量。"
+      },
+      {
+        "q": "Why is renewable energy important?",
+        "options": [
+          "It is cheaper than fossil fuels",
+          "It helps reduce carbon emissions",
+          "It is easier to obtain",
+          "It is more efficient"
         ],
         "correctIndex": 1,
-        "explain": "光合作用是植物的一種過程。"
-      },
-      {
-        "q": "Where does photosynthesis take place in plants?",
-        "options": [
-          "In the roots",
-          "In the leaves",
-          "In the flowers",
-          "In the stems"
-        ],
-        "correctIndex": 1,
-        "explain": "光合作用在植物的葉子中進行。"
-      },
-      {
-        "q": "What do plants produce during photosynthesis?",
-        "options": [
-          "Oxygen",
-          "Carbon dioxide",
-          "Nitrogen",
-          "Hydrogen"
-        ],
-        "correctIndex": 0,
-        "explain": "植物在光合作用中產生氧氣。"
-      },
-      {
-        "q": "Why is photosynthesis important?",
-        "options": [
-          "It helps plants grow",
-          "It produces energy",
-          "It supports ecosystems",
-          "All of the above"
-        ],
-        "correctIndex": 3,
-        "explain": "光合作用對於植物生長和生態系統的支撐都是重要的。"
+        "explain": "可再生能源有助於減少碳排放。"
       }
     ]
   }
