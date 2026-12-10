@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I enjoy reading books every evening.",
-    "The weather today is quite pleasant.",
-    "She is learning to play the guitar.",
-    "We visited the museum last weekend.",
-    "He trains hard to improve his skills.",
-    "They often go hiking in the mountains.",
-    "My favorite food is sushi from Japan.",
-    "I like to watch movies with friends on Fridays.",
-    "Traveling to new places teaches us valuable lessons.",
-    "Cooking at home can be both fun and rewarding."
+    "I enjoy reading books at night.",
+    "My favorite hobby is painting landscapes.",
+    "I often go hiking on the weekends.",
+    "Traveling to new places helps me relax.",
+    "Cooking delicious meals is my passion.",
+    "I like to listen to music while studying.",
+    "Exploring different cultures broadens my perspective.",
+    "Finding a balance between work and play is important.",
+    "Volunteering in my community brings me joy and fulfillment.",
+    "Learning a new language opens doors to new opportunities."
   ],
   "interviewScenarios": [
+    {
+      "topic": "家鄉文化",
+      "intro": "You have agreed to take part in a research study about your hometown culture.",
+      "questions": [
+        "Q1: Can you describe a unique tradition from your hometown?",
+        "Q2: What challenges do young people face in maintaining these traditions?",
+        "Q3: In your opinion, why is it important to preserve local culture?",
+        "Q4: What advice would you give to someone wanting to learn more about their hometown's culture?"
+      ]
+    },
     {
       "topic": "環保意識",
       "intro": "You have agreed to take part in a research study about environmental awareness.",
       "questions": [
-        "Q1: Can you share an experience when you became more aware of environmental issues?",
-        "Q2: What challenges do you think people face in being environmentally conscious?",
-        "Q3: In your opinion, why is it important to care about the environment?",
-        "Q4: What advice would you give someone wanting to live a more eco-friendly lifestyle?"
+        "Q1: What steps do you take to live an eco-friendly lifestyle?",
+        "Q2: What are some challenges people face when trying to be more sustainable?",
+        "Q3: Why do you think environmental awareness is crucial today?",
+        "Q4: What recommendations would you offer to someone aiming to reduce their carbon footprint?"
       ]
     },
     {
-      "topic": "運動習慣",
-      "intro": "You have agreed to take part in a research study about exercise habits.",
+      "topic": "數位學習",
+      "intro": "You have agreed to take part in a research study about digital learning.",
       "questions": [
-        "Q1: What types of exercise do you enjoy the most?",
-        "Q2: How do you stay motivated to maintain your exercise routine?",
-        "Q3: What role do you think exercise plays in a person's overall health?",
-        "Q4: What tips would you give to someone who wants to start exercising regularly?"
-      ]
-    },
-    {
-      "topic": "學習技巧",
-      "intro": "You have agreed to take part in a research study about effective study techniques.",
-      "questions": [
-        "Q1: What study techniques have you found most helpful in your learning?",
-        "Q2: What challenges do you encounter when trying to study effectively?",
-        "Q3: How do you believe good study habits impact academic success?",
-        "Q4: What recommendations would you offer to students struggling with their study methods?"
+        "Q1: How has digital learning impacted your education?",
+        "Q2: What difficulties do students encounter with online classes?",
+        "Q3: Do you think digital learning is better than traditional methods? Why or why not?",
+        "Q4: What tips would you give to someone new to online learning?"
       ]
     }
   ]

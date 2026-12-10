@@ -3,114 +3,114 @@
     {
       "q": "What did you think of the lecture?",
       "options": [
-        "It was really interesting!",
-        "I didn't like it.",
-        "I fell asleep.",
-        "It was too long."
+        "It was really interesting.",
+        "I didn't understand much.",
+        "It was too long.",
+        "I fell asleep."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you go to the art exhibit last night?\nAdvisor: Yes, I did. It was fantastic! Did you see the sculpture section?\nStudent: I missed that. What was it like?\nAdvisor: It was really impressive, especially the modern pieces. You should check it out.",
+    "transcript": "Student: Have you started working on the group project?\nProfessor: Yes, I have. I think we need to meet to discuss our ideas.\nStudent: Agreed. When do you think we should meet?\nProfessor: How about tomorrow afternoon after class?",
     "questions": [
       {
-        "q": "What did the student miss?",
+        "q": "What will they discuss in their meeting?",
         "options": [
-          "The sculpture section",
-          "The painting section",
-          "The photography section",
-          "The opening speech"
+          "Group project ideas",
+          "Exam preparation",
+          "Class schedules",
+          "Social activities"
         ],
         "correctIndex": 0,
-        "explain": "學生錯過了雕塑區。"
+        "explain": "他們將討論小組專案的想法。"
       },
       {
-        "q": "How did the advisor feel about the exhibit?",
+        "q": "When is the proposed meeting time?",
         "options": [
-          "It was boring.",
-          "It was fantastic.",
-          "It was confusing.",
-          "It was too crowded."
+          "Tomorrow morning",
+          "Tomorrow afternoon",
+          "Next week",
+          "This evening"
         ],
         "correctIndex": 1,
-        "explain": "顧問覺得展覽很棒。"
+        "explain": "提議的會議時間是明天下午。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The library will be closed this Saturday for maintenance. Please plan accordingly and ensure you have all necessary materials before then. Thank you for your understanding.",
+    "transcript": "Attention students! The library will be closing early on Friday at 5 PM for maintenance. Please plan your study time accordingly and return any books you may have. Thank you for your understanding.",
     "questions": [
       {
-        "q": "Why will the library be closed?",
+        "q": "Why is the library closing early?",
         "options": [
-          "For an event",
+          "For a holiday",
           "For maintenance",
-          "For inventory",
-          "For renovations"
+          "For an event",
+          "For staffing issues"
         ],
         "correctIndex": 1,
-        "explain": "圖書館將因為維護而關閉。"
+        "explain": "圖書館提前關閉是因為維護。"
       },
       {
-        "q": "When will the library be closed?",
+        "q": "What time will the library close on Friday?",
         "options": [
-          "This Friday",
-          "This Saturday",
-          "Next Monday",
-          "This Sunday"
+          "4 PM",
+          "5 PM",
+          "6 PM",
+          "7 PM"
         ],
         "correctIndex": 1,
-        "explain": "圖書館將在這個星期六關閉。"
+        "explain": "圖書館將在星期五下午5點關閉。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we're going to explore the concept of renewable energy. Renewable energy comes from natural sources that are constantly replenished, such as sunlight, wind, and water. Unlike fossil fuels, which can deplete over time, renewable energy sources are sustainable and can help reduce carbon emissions. Solar panels convert sunlight into electricity, while wind turbines harness wind power. Hydropower utilizes flowing water to generate energy. By investing in renewable energy, we can create a more sustainable future and combat climate change effectively.",
+    "transcript": "Today, we will explore the concept of renewable energy. Renewable energy sources like solar, wind, and hydroelectric power are crucial in reducing our reliance on fossil fuels. Unlike traditional energy sources, renewable energy is sustainable and can be replenished naturally. For example, solar panels convert sunlight into electricity, while wind turbines harness wind to generate power. The shift towards renewable energy is essential for combating climate change and promoting environmental sustainability. As technology advances, the efficiency and accessibility of these energy sources continue to improve, making them a viable alternative for the future.",
     "questions": [
       {
-        "q": "What is renewable energy?",
+        "q": "What is the main topic of the talk?",
         "options": [
-          "Energy from fossil fuels",
-          "Energy that depletes over time",
-          "Energy from natural sources",
-          "Energy that is not sustainable"
+          "Fossil fuels",
+          "Renewable energy",
+          "Climate change",
+          "Energy efficiency"
         ],
-        "correctIndex": 2,
-        "explain": "可再生能源來自自然來源。"
+        "correctIndex": 1,
+        "explain": "演講的主要主題是可再生能源。"
       },
       {
-        "q": "What is one example of renewable energy mentioned?",
+        "q": "Which of the following is NOT mentioned as a renewable energy source?",
         "options": [
-          "Coal",
-          "Natural gas",
-          "Solar energy",
-          "Nuclear energy"
+          "Solar",
+          "Wind",
+          "Hydroelectric",
+          "Natural gas"
         ],
-        "correctIndex": 2,
-        "explain": "提到的可再生能源之一是太陽能。"
-      },
-      {
-        "q": "How does hydropower generate energy?",
-        "options": [
-          "From sunlight",
-          "From wind",
-          "From flowing water",
-          "From solar panels"
-        ],
-        "correctIndex": 2,
-        "explain": "水力發電利用流動的水來產生能量。"
+        "correctIndex": 3,
+        "explain": "天然氣不是提到的可再生能源。"
       },
       {
         "q": "Why is renewable energy important?",
         "options": [
-          "It is cheaper than fossil fuels",
-          "It helps reduce carbon emissions",
-          "It is easier to obtain",
-          "It is more efficient"
+          "To increase fossil fuel use",
+          "To combat climate change",
+          "To reduce electricity bills",
+          "To eliminate all energy"
         ],
         "correctIndex": 1,
-        "explain": "可再生能源有助於減少碳排放。"
+        "explain": "可再生能源對抗氣候變化至關重要。"
+      },
+      {
+        "q": "What does the speaker suggest about future energy technology?",
+        "options": [
+          "It will become less efficient.",
+          "It will stay the same.",
+          "It will become more efficient and accessible.",
+          "It will be replaced by fossil fuels."
+        ],
+        "correctIndex": 2,
+        "explain": "演講者建議未來的能源技術將變得更高效和更易獲得。"
       }
     ]
   }

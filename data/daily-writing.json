@@ -2,56 +2,71 @@
   "buildSentences": [
     {
       "words": [
+        "students",
+        "study",
+        "in",
         "the",
-        "effects",
-        "of",
-        "climate",
-        "change",
-        "are",
-        "visible",
-        "everywhere"
+        "library",
+        "to",
+        "prepare",
+        "for",
+        "exams"
       ],
-      "display": "The effects of climate change are visible everywhere."
+      "display": "Students study in the library to prepare for exams."
+    },
+    {
+      "words": [
+        "the",
+        "professor",
+        "assigned",
+        "a",
+        "research",
+        "project",
+        "to",
+        "the",
+        "class"
+      ],
+      "display": "The professor assigned a research project to the class."
+    },
+    {
+      "words": [
+        "participating",
+        "in",
+        "the",
+        "club",
+        "meeting",
+        "is",
+        "very",
+        "important"
+      ],
+      "display": "Participating in the club meeting is very important."
+    },
+    {
+      "words": [
+        "the",
+        "team",
+        "won",
+        "the",
+        "championship",
+        "game",
+        "last",
+        "week"
+      ],
+      "display": "The team won the championship game last week."
     },
     {
       "words": [
         "students",
         "should",
-        "learn",
+        "attend",
+        "lectures",
         "to",
-        "manage",
-        "their",
-        "time",
-        "effectively"
-      ],
-      "display": "Students should learn to manage their time effectively."
-    },
-    {
-      "words": [
-        "the",
-        "research",
-        "team",
-        "discovered",
+        "gain",
         "a",
-        "new",
-        "species",
-        "of",
-        "plant"
+        "better",
+        "understanding"
       ],
-      "display": "The research team discovered a new species of plant."
-    },
-    {
-      "words": [
-        "reading",
-        "books",
-        "can",
-        "improve",
-        "language",
-        "skills",
-        "and",
-        "knowledge"
-      ],
-      "display": "Reading books can improve language skills and knowledge."
+      "display": "Students should attend lectures to gain a better understanding."
     },
     {
       "words": [
@@ -60,66 +75,53 @@
         "offers",
         "various",
         "courses",
-        "in",
-        "different",
-        "fields"
+        "to",
+        "enhance",
+        "learning"
       ],
-      "display": "The university offers various courses in different fields."
-    },
-    {
-      "words": [
-        "regular",
-        "exercise",
-        "is",
-        "important",
-        "for",
-        "maintaining",
-        "good",
-        "health"
-      ],
-      "display": "Regular exercise is important for maintaining good health."
+      "display": "The university offers various courses to enhance learning."
     },
     {
       "words": [
         "the",
-        "documentary",
-        "highlighted",
-        "the",
-        "importance",
-        "of",
-        "biodiversity",
-        "preservation"
+        "customer",
+        "service",
+        "department",
+        "handles",
+        "all",
+        "complaints",
+        "efficiently"
       ],
-      "display": "The documentary highlighted the importance of biodiversity preservation."
+      "display": "The customer service department handles all complaints efficiently."
     },
     {
       "words": [
-        "effective",
-        "communication",
-        "skills",
+        "researchers",
         "are",
-        "essential",
-        "in",
-        "the",
-        "workplace"
+        "conducting",
+        "studies",
+        "to",
+        "find",
+        "new",
+        "treatments"
       ],
-      "display": "Effective communication skills are essential in the workplace."
+      "display": "Researchers are conducting studies to find new treatments."
     }
   ],
   "emailPrompts": [
-    "寄信給圖書館，詢問關於延遲歸還書籍的罰款政策。",
-    "寄信給宿舍辦公室，請求更換房間因為噪音問題。",
-    "寄信給學生活動中心，報名參加下週的文化節活動。",
-    "寄信給教授，請教有關期末報告的具體要求。",
-    "寄信給客服，詢問訂單狀態並要求發票。",
-    "寄信給學校輔導中心，請求安排心理諮詢時間。"
+    "寄信給教授，詢問有關期末報告的具體要求。",
+    "寄信給宿舍辦公室，請求更換房間的事宜。",
+    "寄信給圖書館，反映有關噪音的問題。",
+    "寄信給社團，表達對參加活動的興趣。",
+    "寄信給客服，詢問訂單的狀態。",
+    "寄信給導師，請求會議的時間安排。"
   ],
   "discussionPrompts": [
-    "教授問：「你認為科技對人際關係的影響是正面還是負面？」",
-    "教授問：「環境保護是否應該優先於經濟發展？」",
-    "教授問：「社會媒體對青年的心理健康有何影響？」",
-    "教授問：「學校應該如何平衡學術要求和學生的心理健康？」",
-    "教授問：「藝術在社會變遷中扮演什麼角色？」",
-    "教授問：「全球化對當地文化的影響是好是壞？」"
+    "教授問：「如何看待科技對教育的影響？」",
+    "教授問：「在全球化背景下，文化保護的重要性是什麼？」",
+    "教授問：「社交媒體對人際關係的影響如何？」",
+    "教授問：「氣候變化對經濟發展的挑戰是什麼？」",
+    "教授問：「應該如何平衡科學研究與道德考量？」",
+    "教授問：「藝術教育對學生創造力的影響有哪些？」"
   ]
 }

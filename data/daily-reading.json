@@ -2,101 +2,113 @@
   "cloze": {
     "segments": [
       {
-        "text": "The process of photosynthesis is crucial for life on Earth. This is the way in which plants, algae, and some bacteria convert light energy into chemical energy. During this process, carbon dioxide and water are used to produce glucose and oxyg"
+        "text": "The process of phos"
       },
       {
-        "blank": "en"
+        "blank": "phorylation"
       },
       {
-        "text": " in the presence of sunlight. The overall reaction can be summarized by the equation: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. This remarkable ability not only sustains plant life but also supports all crea"
+        "text": " is critical in many biological pathways. This chemical"
       },
       {
-        "blank": "tures"
+        "blank": "reac"
       },
       {
-        "text": " that depend on plants for food. Furthermore, photosynthesis plays a vital role in regulating atmospheric gases and thus impacts climate patterns. It is essential for maintaining ecological balanc"
+        "text": "tion involves the addition of a phosphate group to a molecule, often a"
       },
       {
-        "blank": "e."
+        "blank": "sub"
       },
       {
-        "text": " Understanding this process is fundamental for advancements in agriculture and renewable energy."
+        "text": "strate, affecting its activity. Understanding how phosphorylation occurs can help in"
+      },
+      {
+        "blank": "deve"
+      },
+      {
+        "text": "loping targeted therapies for diseases such as cancer. Researchers are continually studying these"
+      },
+      {
+        "blank": "path"
+      },
+      {
+        "text": "ways to uncover new treatment methods."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is the process by which green plants and some organisms convert light energy into chemical energy stored in glucose. This process involves several stages, including light-dependent reactions and the Calvin cycle. Light energy is absorbed by chlorophyll, which then facilitates the transformation of carbon dioxide and water into glucose and oxygen. This not only fuels the plants' growth but also contributes to the oxygen supply in Earth's atmosphere.",
+    "passage": "Phosphorylation is a biochemical process that plays a key role in regulating various cellular activities. It involves the transfer of a phosphate group to a protein or other organic molecule, which can alter that molecule's function. This modification is essential for processes such as cell signaling, metabolism, and programmed cell death. Abnormal phosphorylation patterns are linked to numerous diseases, including diabetes and cancer, making it a significant area of study in molecular biology. By targeting specific kinases involved in phosphorylation, scientists aim to develop novel therapeutic strategies.",
     "questions": [
       {
-        "q": "What is the main purpose of photosynthesis?",
+        "q": "What is the main topic of the passage?",
         "options": [
-          "To produce glucose and oxygen",
-          "To absorb carbon dioxide",
-          "To facilitate plant growth",
-          "To support animal life"
+          "Phosphorylation and its implications",
+          "Cell signaling processes",
+          "The role of enzymes in metabolism",
+          "Disease mechanisms related to protein structure"
         ],
         "correctIndex": 0,
-        "explain": "光合作用的主要目的是產生葡萄糖和氧氣。"
+        "explain": "這段文字的主要主題是磷酸化及其在生物學中的重要性。"
       },
       {
-        "q": "What do chlorophyll molecules do during photosynthesis?",
+        "q": "What is phosphorylation primarily involved in?",
         "options": [
-          "Absorb nutrients",
-          "Reflect light",
-          "Absorb light energy",
-          "Release oxygen"
+          "Cell structure",
+          "Protein synthesis",
+          "Regulating cellular activities",
+          "Gene expression"
         ],
         "correctIndex": 2,
-        "explain": "葉綠素在光合作用中吸收光能。"
+        "explain": "磷酸化主要涉及調節細胞活動，這是文章中提到的主要功能。"
       },
       {
-        "q": "Why is photosynthesis important for the atmosphere?",
+        "q": "What inference can be drawn regarding abnormal phosphorylation?",
         "options": [
-          "It prevents drought",
-          "It produces food for animals",
-          "It regulates atmospheric gases",
-          "It increases carbon dioxide levels"
+          "It is unrelated to any health condition.",
+          "It may lead to significant health issues.",
+          "It only affects protein synthesis.",
+          "It is a normal cellular process."
         ],
-        "correctIndex": 2,
-        "explain": "光合作用對大氣的重要性在於它調節大氣中的氣體。"
+        "correctIndex": 1,
+        "explain": "文章提到異常的磷酸化模式與多種疾病有關，這暗示它可能導致健康問題。"
       },
       {
-        "q": "What does the term 'Calvin cycle' refer to?",
+        "q": "What does the term 'kinases' refer to in the context of the passage?",
         "options": [
-          "A stage in photosynthesis",
-          "A type of plant",
-          "A method of energy storage",
-          "A kind of light reaction"
+          "Proteins that initiate cell death",
+          "Enzymes that facilitate phosphorylation",
+          "Molecules that inhibit cellular processes",
+          "Cells that are involved in metabolism"
         ],
-        "correctIndex": 0,
-        "explain": "'卡爾文循環'是指光合作用中的一個階段。"
+        "correctIndex": 1,
+        "explain": "在此文脈中，'kinases' 是指促進磷酸化的酶。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The university library will be closed for renovations from June 1 to June 15. Please plan your study schedules accordingly. The library will reopen on June 16 with extended hours.",
+    "passage": "Attention students! The library will be closed for renovations from October 10 to October 20. Please plan your visits accordingly. We apologize for any inconvenience this may cause.",
     "questions": [
       {
         "q": "When will the library be closed?",
         "options": [
-          "From June 1 to June 15",
-          "From June 16 to June 30",
-          "From May 25 to June 1",
-          "From June 15 to June 20"
+          "From October 1 to October 10",
+          "From October 10 to October 20",
+          "From October 20 to October 30",
+          "From October 15 to October 25"
         ],
-        "correctIndex": 0,
-        "explain": "圖書館將於6月1日至6月15日關閉。"
+        "correctIndex": 1,
+        "explain": "公告清楚指出圖書館將於10月10日至20日關閉。"
       },
       {
-        "q": "What is the reopening date of the library?",
+        "q": "What should students do regarding library visits?",
         "options": [
-          "June 16",
-          "June 15",
-          "May 30",
-          "June 1"
+          "Visit before October 1",
+          "Plan visits accordingly",
+          "Avoid the library completely",
+          "Only visit on weekends"
         ],
-        "correctIndex": 0,
-        "explain": "圖書館將於6月16日重新開放。"
+        "correctIndex": 1,
+        "explain": "學生應根據公告的關閉時間適當安排圖書館的訪問。"
       }
     ]
   }
