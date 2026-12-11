@@ -11262,5 +11262,29 @@
     "zh": "基因型",
     "ex": "The genotype of an organism determines its potential characteristics.",
     "cat": "📰 每日新詞：biology"
+  },
+  {
+    "word": "hypernova",
+    "pos": "n.",
+    "root": "hyper-超過,nova-新星",
+    "zh": "超新星",
+    "ex": "A hypernova is an exceptionally energetic supernova, often associated with gamma-ray bursts.",
+    "cat": "📰 每日新詞：astronomy and space science"
+  },
+  {
+    "word": "chromosphere",
+    "pos": "n.",
+    "root": "chrom-顏色,sphere-球體",
+    "zh": "色球層",
+    "ex": "The chromosphere is a layer of the Sun's atmosphere that is visible during a solar eclipse.",
+    "cat": "📰 每日新詞：astronomy and space science"
+  },
+  {
+    "word": "astral",
+    "pos": "adj.",
+    "root": "astr-星,al-的",
+    "zh": "星的",
+    "ex": "Astral phenomena can include anything from meteors to auroras.",
+    "cat": "📰 每日新詞：astronomy and space science"
   }
 ]

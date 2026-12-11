@@ -2,126 +2,140 @@
   "buildSentences": [
     {
       "words": [
+        "the",
         "students",
-        "study",
         "in",
         "the",
         "library",
-        "to",
-        "prepare",
+        "are",
+        "studying",
         "for",
-        "exams"
+        "their",
+        "finals"
       ],
-      "display": "Students study in the library to prepare for exams."
+      "display": "The students in the library are studying for their finals."
     },
     {
       "words": [
         "the",
-        "professor",
-        "assigned",
-        "a",
-        "research",
-        "project",
-        "to",
-        "the",
-        "class"
-      ],
-      "display": "The professor assigned a research project to the class."
-    },
-    {
-      "words": [
-        "participating",
-        "in",
-        "the",
-        "club",
-        "meeting",
+        "environment",
+        "protection",
         "is",
-        "very",
-        "important"
+        "a",
+        "global",
+        "issue",
+        "that",
+        "affects",
+        "everyone"
       ],
-      "display": "Participating in the club meeting is very important."
+      "display": "Environmental protection is a global issue that affects everyone."
     },
     {
       "words": [
         "the",
         "team",
-        "won",
+        "will",
+        "present",
+        "their",
+        "research",
+        "findings",
+        "at",
         "the",
-        "championship",
-        "game",
-        "last",
-        "week"
+        "conference"
       ],
-      "display": "The team won the championship game last week."
+      "display": "The team will present their research findings at the conference."
     },
     {
       "words": [
-        "students",
-        "should",
-        "attend",
-        "lectures",
+        "many",
+        "people",
+        "prefer",
         "to",
-        "gain",
+        "travel",
+        "during",
+        "the",
+        "summer",
+        "months",
+        "for",
+        "vacation"
+      ],
+      "display": "Many people prefer to travel during the summer months for vacation."
+    },
+    {
+      "words": [
+        "learning",
         "a",
-        "better",
-        "understanding"
-      ],
-      "display": "Students should attend lectures to gain a better understanding."
-    },
-    {
-      "words": [
-        "the",
-        "university",
-        "offers",
-        "various",
-        "courses",
-        "to",
-        "enhance",
-        "learning"
-      ],
-      "display": "The university offers various courses to enhance learning."
-    },
-    {
-      "words": [
-        "the",
-        "customer",
-        "service",
-        "department",
-        "handles",
-        "all",
-        "complaints",
-        "efficiently"
-      ],
-      "display": "The customer service department handles all complaints efficiently."
-    },
-    {
-      "words": [
-        "researchers",
-        "are",
-        "conducting",
-        "studies",
-        "to",
-        "find",
         "new",
-        "treatments"
+        "language",
+        "can",
+        "be",
+        "challenging",
+        "but",
+        "also",
+        "rewarding"
       ],
-      "display": "Researchers are conducting studies to find new treatments."
+      "display": "Learning a new language can be challenging but also rewarding."
+    },
+    {
+      "words": [
+        "the",
+        "professor",
+        "encouraged",
+        "the",
+        "students",
+        "to",
+        "participate",
+        "in",
+        "the",
+        "research",
+        "project"
+      ],
+      "display": "The professor encouraged the students to participate in the research project."
+    },
+    {
+      "words": [
+        "reading",
+        "books",
+        "is",
+        "important",
+        "for",
+        "developing",
+        "critical",
+        "thinking",
+        "skills"
+      ],
+      "display": "Reading books is important for developing critical thinking skills."
+    },
+    {
+      "words": [
+        "the",
+        "new",
+        "policy",
+        "aims",
+        "to",
+        "reduce",
+        "waste",
+        "and",
+        "promote",
+        "sustainability"
+      ],
+      "display": "The new policy aims to reduce waste and promote sustainability."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，詢問有關期末報告的具體要求。",
-    "寄信給宿舍辦公室，請求更換房間的事宜。",
-    "寄信給圖書館，反映有關噪音的問題。",
-    "寄信給社團，表達對參加活動的興趣。",
-    "寄信給客服，詢問訂單的狀態。",
-    "寄信給導師，請求會議的時間安排。"
+    "寄信給教授，請假參加實驗課，因為最近感到不適。",
+    "寄信給宿舍辦公室，詢問有關房間分配的問題。",
+    "寄信給圖書館，請求延長借書期限。",
+    "寄信給社團負責人，報名參加下週的社團活動。",
+    "寄信給客服，詢問訂單的運送狀態。",
+    "寄信給導師，請求有關研究計畫的建議。"
   ],
   "discussionPrompts": [
-    "教授問：「如何看待科技對教育的影響？」",
-    "教授問：「在全球化背景下，文化保護的重要性是什麼？」",
-    "教授問：「社交媒體對人際關係的影響如何？」",
-    "教授問：「氣候變化對經濟發展的挑戰是什麼？」",
-    "教授問：「應該如何平衡科學研究與道德考量？」",
-    "教授問：「藝術教育對學生創造力的影響有哪些？」"
+    "教授問：「在現今社會，科技對人際關係的影響是正面還是負面？」",
+    "教授問：「應該如何評估大學教育的價值？」",
+    "教授問：「環保和經濟發展之間的矛盾應該如何解決？」",
+    "教授問：「藝術在教育中的角色是什麼？」",
+    "教授問：「社交媒體對年輕人的心理健康有何影響？」",
+    "教授問：「全球化對本地文化的影響是利還是弊？」"
   ]
 }

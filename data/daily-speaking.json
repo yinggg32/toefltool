@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I enjoy reading books at night.",
-    "My favorite hobby is painting landscapes.",
-    "I often go hiking on the weekends.",
-    "Traveling to new places helps me relax.",
-    "Cooking delicious meals is my passion.",
+    "I enjoy going for long walks.",
+    "Cooking is one of my favorite hobbies.",
+    "Reading books helps me relax after work.",
+    "Traveling to new places brings me joy.",
     "I like to listen to music while studying.",
-    "Exploring different cultures broadens my perspective.",
-    "Finding a balance between work and play is important.",
-    "Volunteering in my community brings me joy and fulfillment.",
-    "Learning a new language opens doors to new opportunities."
+    "My friends and I often play board games together.",
+    "Gardening is a great way to spend time outdoors.",
+    "Volunteering at local shelters is very rewarding.",
+    "Learning a new language can be quite challenging yet fun.",
+    "Taking up photography has opened my eyes to new perspectives."
   ],
   "interviewScenarios": [
     {
-      "topic": "家鄉文化",
-      "intro": "You have agreed to take part in a research study about your hometown culture.",
+      "topic": "旅行經歷",
+      "intro": "You have agreed to take part in a research study about travel experiences.",
       "questions": [
-        "Q1: Can you describe a unique tradition from your hometown?",
-        "Q2: What challenges do young people face in maintaining these traditions?",
-        "Q3: In your opinion, why is it important to preserve local culture?",
-        "Q4: What advice would you give to someone wanting to learn more about their hometown's culture?"
+        "Q1: Can you tell me about a memorable trip you've taken?",
+        "Q2: What challenges did you face during that trip?",
+        "Q3: How do you feel about the impact of travel on personal growth?",
+        "Q4: What advice would you give to someone planning their first trip?"
       ]
     },
     {
-      "topic": "環保意識",
-      "intro": "You have agreed to take part in a research study about environmental awareness.",
+      "topic": "音樂對生活的影響",
+      "intro": "You have agreed to take part in a research study about the impact of music on life.",
       "questions": [
-        "Q1: What steps do you take to live an eco-friendly lifestyle?",
-        "Q2: What are some challenges people face when trying to be more sustainable?",
-        "Q3: Why do you think environmental awareness is crucial today?",
-        "Q4: What recommendations would you offer to someone aiming to reduce their carbon footprint?"
+        "Q1: How has music played a role in your daily life?",
+        "Q2: Are there any specific challenges you've faced related to music enjoyment?",
+        "Q3: What is your opinion on music's influence on emotions?",
+        "Q4: What recommendations do you have for someone looking to explore new music?"
       ]
     },
     {
-      "topic": "數位學習",
-      "intro": "You have agreed to take part in a research study about digital learning.",
+      "topic": "運動習慣",
+      "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
-        "Q1: How has digital learning impacted your education?",
-        "Q2: What difficulties do students encounter with online classes?",
-        "Q3: Do you think digital learning is better than traditional methods? Why or why not?",
-        "Q4: What tips would you give to someone new to online learning?"
+        "Q1: What types of exercise do you enjoy the most?",
+        "Q2: Have you encountered any obstacles in maintaining your exercise routine?",
+        "Q3: How important do you think exercise is for overall well-being?",
+        "Q4: What tips would you offer to someone starting a new fitness journey?"
       ]
     }
   ]

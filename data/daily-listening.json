@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What did you think of the lecture?",
+      "q": "What are your plans for the weekend?",
       "options": [
-        "It was really interesting.",
-        "I didn't understand much.",
-        "It was too long.",
-        "I fell asleep."
+        "I might go hiking.",
+        "I'm not sure yet.",
+        "I will study all weekend.",
+        "I plan to watch movies."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Have you started working on the group project?\nProfessor: Yes, I have. I think we need to meet to discuss our ideas.\nStudent: Agreed. When do you think we should meet?\nProfessor: How about tomorrow afternoon after class?",
+    "transcript": "Student: Hey, did you see the new art exhibit at the gallery?\nAdvisor: Yes, I went last weekend! It's amazing how they display the modern pieces.\nStudent: I heard they have some interactive installations too.\nAdvisor: Absolutely! I think they really engage the audience in a unique way.",
     "questions": [
       {
-        "q": "What will they discuss in their meeting?",
+        "q": "What does the student mention about the art exhibit?",
         "options": [
-          "Group project ideas",
-          "Exam preparation",
-          "Class schedules",
-          "Social activities"
-        ],
-        "correctIndex": 0,
-        "explain": "他們將討論小組專案的想法。"
-      },
-      {
-        "q": "When is the proposed meeting time?",
-        "options": [
-          "Tomorrow morning",
-          "Tomorrow afternoon",
-          "Next week",
-          "This evening"
+          "It has a lot of paintings.",
+          "It includes interactive installations.",
+          "It's very traditional.",
+          "It is closing soon."
         ],
         "correctIndex": 1,
-        "explain": "提議的會議時間是明天下午。"
+        "explain": "學生提到藝術展覽有互動裝置。"
+      },
+      {
+        "q": "How does the advisor feel about the exhibit?",
+        "options": [
+          "It's boring.",
+          "It was amazing.",
+          "I don't like modern art.",
+          "It's too crowded."
+        ],
+        "correctIndex": 1,
+        "explain": "顧問覺得展覽非常棒。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The library will be closing early on Friday at 5 PM for maintenance. Please plan your study time accordingly and return any books you may have. Thank you for your understanding.",
+    "transcript": "Attention students! The university will host a cultural festival this Saturday from 10 AM to 5 PM in the main quad. There will be food, music, and performances from various student groups. Everyone is welcome to join and celebrate our diverse cultures!",
     "questions": [
       {
-        "q": "Why is the library closing early?",
+        "q": "What event is being announced?",
         "options": [
-          "For a holiday",
-          "For maintenance",
-          "For an event",
-          "For staffing issues"
+          "A sports competition.",
+          "A cultural festival.",
+          "A job fair.",
+          "An art exhibition."
         ],
         "correctIndex": 1,
-        "explain": "圖書館提前關閉是因為維護。"
+        "explain": "公告的是文化節。"
       },
       {
-        "q": "What time will the library close on Friday?",
+        "q": "When will the event take place?",
         "options": [
-          "4 PM",
-          "5 PM",
-          "6 PM",
-          "7 PM"
+          "Next week.",
+          "This Saturday.",
+          "Tomorrow.",
+          "In the evening."
         ],
         "correctIndex": 1,
-        "explain": "圖書館將在星期五下午5點關閉。"
+        "explain": "活動將在本週六舉行。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will explore the concept of renewable energy. Renewable energy sources like solar, wind, and hydroelectric power are crucial in reducing our reliance on fossil fuels. Unlike traditional energy sources, renewable energy is sustainable and can be replenished naturally. For example, solar panels convert sunlight into electricity, while wind turbines harness wind to generate power. The shift towards renewable energy is essential for combating climate change and promoting environmental sustainability. As technology advances, the efficiency and accessibility of these energy sources continue to improve, making them a viable alternative for the future.",
+    "transcript": "Today, we're going to discuss the concept of sustainable development. This approach aims to meet the needs of the present without compromising the ability of future generations to meet their own needs. It encompasses various dimensions, including economic growth, environmental protection, and social equity. For instance, using renewable energy sources reduces reliance on fossil fuels while promoting cleaner air. Moreover, sustainable development emphasizes the importance of involving local communities in decision-making processes, ensuring that their voices and needs are acknowledged. In essence, it's about creating a balanced framework that supports long-term growth and ecological health.",
     "questions": [
       {
-        "q": "What is the main topic of the talk?",
+        "q": "What is sustainable development?",
         "options": [
-          "Fossil fuels",
-          "Renewable energy",
-          "Climate change",
-          "Energy efficiency"
-        ],
-        "correctIndex": 1,
-        "explain": "演講的主要主題是可再生能源。"
-      },
-      {
-        "q": "Which of the following is NOT mentioned as a renewable energy source?",
-        "options": [
-          "Solar",
-          "Wind",
-          "Hydroelectric",
-          "Natural gas"
-        ],
-        "correctIndex": 3,
-        "explain": "天然氣不是提到的可再生能源。"
-      },
-      {
-        "q": "Why is renewable energy important?",
-        "options": [
-          "To increase fossil fuel use",
-          "To combat climate change",
-          "To reduce electricity bills",
-          "To eliminate all energy"
-        ],
-        "correctIndex": 1,
-        "explain": "可再生能源對抗氣候變化至關重要。"
-      },
-      {
-        "q": "What does the speaker suggest about future energy technology?",
-        "options": [
-          "It will become less efficient.",
-          "It will stay the same.",
-          "It will become more efficient and accessible.",
-          "It will be replaced by fossil fuels."
+          "A method for economic growth.",
+          "A way to protect historical sites.",
+          "Meeting current needs without harming future generations.",
+          "A strategy for immediate profits."
         ],
         "correctIndex": 2,
-        "explain": "演講者建議未來的能源技術將變得更高效和更易獲得。"
+        "explain": "可持續發展是滿足當前需求而不損害未來需求的方式。"
+      },
+      {
+        "q": "Which aspect does sustainable development NOT include?",
+        "options": [
+          "Economic growth.",
+          "Environmental protection.",
+          "Social equity.",
+          "Immediate consumerism."
+        ],
+        "correctIndex": 3,
+        "explain": "可持續發展不包括立即的消費主義。"
+      },
+      {
+        "q": "What is an example of sustainable development mentioned?",
+        "options": [
+          "Using fossil fuels.",
+          "Planting more trees.",
+          "Using renewable energy sources.",
+          "Building more factories."
+        ],
+        "correctIndex": 2,
+        "explain": "提到的可持續發展例子是使用可再生能源。"
+      },
+      {
+        "q": "Why is community involvement important in sustainable development?",
+        "options": [
+          "It slows down decision-making.",
+          "It guarantees financial support.",
+          "It ensures local needs are recognized.",
+          "It eliminates all conflicts."
+        ],
+        "correctIndex": 2,
+        "explain": "社區參與確保當地需求被認可。"
       }
     ]
   }
