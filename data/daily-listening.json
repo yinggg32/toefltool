@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What are your plans for the weekend?",
+      "q": "What did you think of the lecture?",
       "options": [
-        "I might go hiking.",
-        "I'm not sure yet.",
-        "I will study all weekend.",
-        "I plan to watch movies."
+        "It was fascinating!",
+        "I didn't understand much.",
+        "It was boring.",
+        "I want to learn more."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you see the new art exhibit at the gallery?\nAdvisor: Yes, I went last weekend! It's amazing how they display the modern pieces.\nStudent: I heard they have some interactive installations too.\nAdvisor: Absolutely! I think they really engage the audience in a unique way.",
+    "transcript": "Student: Hey, did you go to the poetry reading last night?\nProfessor: Yes, I did. It was quite an experience. What did you think of it?\nStudent: I really enjoyed the different styles of poetry.\nProfessor: Me too! Did you have a favorite poet?",
     "questions": [
       {
-        "q": "What does the student mention about the art exhibit?",
+        "q": "What was the main topic of the conversation?",
         "options": [
-          "It has a lot of paintings.",
-          "It includes interactive installations.",
-          "It's very traditional.",
-          "It is closing soon."
+          "Poetry reading",
+          "Class schedule",
+          "Exam preparation",
+          "Book recommendations"
         ],
-        "correctIndex": 1,
-        "explain": "學生提到藝術展覽有互動裝置。"
+        "correctIndex": 0,
+        "explain": "對話的主要話題是詩歌朗讀。"
       },
       {
-        "q": "How does the advisor feel about the exhibit?",
+        "q": "How did the student feel about the poetry reading?",
         "options": [
-          "It's boring.",
-          "It was amazing.",
-          "I don't like modern art.",
-          "It's too crowded."
+          "Disappointed",
+          "Excited",
+          "Indifferent",
+          "Bored"
         ],
         "correctIndex": 1,
-        "explain": "顧問覺得展覽非常棒。"
+        "explain": "學生對詩歌朗讀感到興奮。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The university will host a cultural festival this Saturday from 10 AM to 5 PM in the main quad. There will be food, music, and performances from various student groups. Everyone is welcome to join and celebrate our diverse cultures!",
+    "transcript": "Attention students! The library will close early tomorrow at 4 PM for maintenance. Please plan your visits accordingly. Thank you for your understanding!",
     "questions": [
       {
-        "q": "What event is being announced?",
+        "q": "What is the reason for the library closing early?",
         "options": [
-          "A sports competition.",
-          "A cultural festival.",
-          "A job fair.",
-          "An art exhibition."
+          "Staff training",
+          "New book arrivals",
+          "Maintenance work",
+          "Holiday schedule"
         ],
-        "correctIndex": 1,
-        "explain": "公告的是文化節。"
+        "correctIndex": 2,
+        "explain": "圖書館提早關閉的原因是維護工作。"
       },
       {
-        "q": "When will the event take place?",
+        "q": "What time will the library close tomorrow?",
         "options": [
-          "Next week.",
-          "This Saturday.",
-          "Tomorrow.",
-          "In the evening."
+          "5 PM",
+          "4 PM",
+          "3 PM",
+          "6 PM"
         ],
         "correctIndex": 1,
-        "explain": "活動將在本週六舉行。"
+        "explain": "圖書館明天將於下午4點關閉。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we're going to discuss the concept of sustainable development. This approach aims to meet the needs of the present without compromising the ability of future generations to meet their own needs. It encompasses various dimensions, including economic growth, environmental protection, and social equity. For instance, using renewable energy sources reduces reliance on fossil fuels while promoting cleaner air. Moreover, sustainable development emphasizes the importance of involving local communities in decision-making processes, ensuring that their voices and needs are acknowledged. In essence, it's about creating a balanced framework that supports long-term growth and ecological health.",
+    "transcript": "Today, we are going to discuss the concept of 'cognitive dissonance.' This psychological theory explains the mental discomfort experienced when holding two contradictory beliefs. For example, if you believe in a healthy lifestyle but find yourself eating junk food, you may feel uneasy. This discomfort often leads individuals to change one of their beliefs or attitudes to reduce the dissonance. Cognitive dissonance plays a significant role in decision-making and can affect behavior in various contexts, including marketing and personal relationships.",
     "questions": [
       {
-        "q": "What is sustainable development?",
+        "q": "What does 'cognitive dissonance' describe?",
         "options": [
-          "A method for economic growth.",
-          "A way to protect historical sites.",
-          "Meeting current needs without harming future generations.",
-          "A strategy for immediate profits."
+          "Positive reinforcement",
+          "Mental discomfort from contradictory beliefs",
+          "Emotional stability",
+          "Decision-making strategies"
         ],
-        "correctIndex": 2,
-        "explain": "可持續發展是滿足當前需求而不損害未來需求的方式。"
+        "correctIndex": 1,
+        "explain": "'認知失調'描述的是由於持有矛盾的信念而產生的心理不適。"
       },
       {
-        "q": "Which aspect does sustainable development NOT include?",
+        "q": "What can cognitive dissonance lead individuals to do?",
         "options": [
-          "Economic growth.",
-          "Environmental protection.",
-          "Social equity.",
-          "Immediate consumerism."
+          "Ignore their beliefs",
+          "Change one belief or attitude",
+          "Increase their discomfort",
+          "Seek more information"
         ],
-        "correctIndex": 3,
-        "explain": "可持續發展不包括立即的消費主義。"
+        "correctIndex": 1,
+        "explain": "認知失調可能導致個人改變一個信念或態度。"
       },
       {
-        "q": "What is an example of sustainable development mentioned?",
+        "q": "In which contexts can cognitive dissonance affect behavior?",
         "options": [
-          "Using fossil fuels.",
-          "Planting more trees.",
-          "Using renewable energy sources.",
-          "Building more factories."
+          "Sports",
+          "Travel",
+          "Marketing and relationships",
+          "Cooking"
         ],
         "correctIndex": 2,
-        "explain": "提到的可持續發展例子是使用可再生能源。"
+        "explain": "認知失調可以影響市場營銷和人際關係等多種情境中的行為。"
       },
       {
-        "q": "Why is community involvement important in sustainable development?",
+        "q": "Which example illustrates cognitive dissonance?",
         "options": [
-          "It slows down decision-making.",
-          "It guarantees financial support.",
-          "It ensures local needs are recognized.",
-          "It eliminates all conflicts."
+          "Enjoying a movie",
+          "Buying a new phone",
+          "Eating junk food while believing in healthy living",
+          "Studying late at night"
         ],
         "correctIndex": 2,
-        "explain": "社區參與確保當地需求被認可。"
+        "explain": "吃垃圾食品而相信健康生活的例子說明了認知失調。"
       }
     ]
   }

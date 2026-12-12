@@ -2,101 +2,113 @@
   "cloze": {
     "segments": [
       {
-        "text": "The human brain is an incredibly complex organ, responsible for a vast array of functions. It is composed of approximately 86 billion neurons, which communicate through "
+        "text": "The process of photosynth"
       },
       {
-        "blank": "synap"
+        "blank": "esis"
       },
       {
-        "text": "ses. These connections are essential for processing information and enabling cognitive functions. Cognitive functions such as memory, attention, and problem solving are influenced by "
+        "text": " is crucial for plant growth. During this process, plants convert sunlight into chem"
       },
       {
-        "blank": "neuro"
+        "blank": "ical"
       },
       {
-        "text": "chemical signals. The study of how these signals affect behavior has led to advancements in understanding mental health conditions. Additionally, the brain's plasticity allows it to "
+        "text": " energy, which they use to produce food. In addition, photosynthesis releases ox"
       },
       {
-        "blank": "adap"
+        "blank": "ygen"
       },
       {
-        "text": "t and reorganize itself in response to experience. This adaptability is crucial for learning and recovery from injuries. Overall, the brain's intricate networks make it a fascinating subject of research."
+        "text": ", making it vital for most living organisms. The primary pigments involved in this pro"
+      },
+      {
+        "blank": "cess"
+      },
+      {
+        "text": " are chlorophyll a and b, which absorb light at specific wavelengths. Understanding the na"
+      },
+      {
+        "blank": "ture"
+      },
+      {
+        "text": " of photosynthesis helps scientists improve agricultural practices and combat climate change."
       }
     ]
   },
   "academic": {
-    "passage": "The study of the human brain has revealed its remarkable complexity and adaptability. Comprising around 86 billion neurons, it functions through intricate networks of synapses that facilitate communication. This communication is vital for various cognitive processes, including memory and problem-solving. Neurotransmitters play a key role in how these functions operate, influencing behavior and emotional responses. Moreover, the brain's ability to reorganize itself highlights its plasticity, which is essential for learning and recovery from injuries. Advancements in neuroscience continue to deepen our understanding of this vital organ's capabilities.",
+    "passage": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods with the help of chlorophyll. It primarily occurs in the leaves, where chlorophyll absorbs light energy. This energy allows the conversion of carbon dioxide from the air and water from the soil into glucose, a type of sugar that provides energy for plants. During this process, oxygen is released as a by-product, which is essential for the survival of most life forms on Earth. Additionally, photosynthesis serves as the foundation for food chains, as it provides the primary energy source for nearly all ecosystems.",
     "questions": [
       {
         "q": "What is the main idea of the passage?",
         "options": [
-          "The brain is a complex organ with various functions.",
-          "Neurotransmitters are essential for cognitive functions.",
-          "The brain's plasticity affects learning.",
-          "There are approximately 86 billion neurons in the brain."
+          "Photosynthesis is essential for life.",
+          "Chlorophyll absorbs light energy.",
+          "Plants produce glucose through photosynthesis.",
+          "Oxygen is a by-product of photosynthesis."
         ],
         "correctIndex": 0,
-        "explain": "這段的主要思想是大腦是一個功能複雜的器官。"
+        "explain": "這段文字的主旨是光合作用對生命的重要性。"
       },
       {
-        "q": "How many neurons are mentioned in the passage?",
+        "q": "Where does photosynthesis primarily occur?",
         "options": [
-          "80 billion",
-          "86 billion",
-          "100 billion",
-          "60 billion"
+          "In the roots",
+          "In the stems",
+          "In the leaves",
+          "In the flowers"
         ],
-        "correctIndex": 1,
-        "explain": "文中提到大約有86億個神經元。"
+        "correctIndex": 2,
+        "explain": "光合作用主要發生在植物的葉子中。"
       },
       {
-        "q": "What can be inferred about brain plasticity?",
+        "q": "What can be inferred about the role of photosynthesis in ecosystems?",
         "options": [
-          "It only affects memory.",
-          "It helps in learning and recovery.",
-          "It is not important for cognitive functions.",
-          "It decreases with age."
+          "It disrupts food chains.",
+          "It is unimportant for ecosystems.",
+          "It provides energy for food chains.",
+          "It only benefits plants."
         ],
-        "correctIndex": 1,
-        "explain": "可以推斷大腦的可塑性有助於學習和恢復。"
+        "correctIndex": 2,
+        "explain": "從文中可以推斷，光合作用為食物鏈提供能量，對生態系統至關重要。"
       },
       {
-        "q": "What does the term 'neurons' refer to in the passage?",
+        "q": "What does the term 'glucose' refer to in the context of the passage?",
         "options": [
-          "Chemical signals in the brain.",
-          "Cells that transmit information.",
-          "Structures that store memories.",
-          "Connections between brain areas."
+          "A type of plant",
+          "A pigment",
+          "A sugar that provides energy",
+          "A gas released during photosynthesis"
         ],
-        "correctIndex": 1,
-        "explain": "在這段中，'神經元'指的是傳遞信息的細胞。"
+        "correctIndex": 2,
+        "explain": "在文本中，'葡萄糖'指的是提供能量的糖類。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention all students! The library will be closing early this Friday at 4 PM for maintenance. Please ensure you have all your materials checked out before that time. Thank you for your understanding.",
+    "passage": "Attention students: The university library will be closed for maintenance from 9 AM to 5 PM on Saturday. Please plan your studies accordingly. We apologize for any inconvenience this may cause.",
     "questions": [
       {
-        "q": "What time will the library close on Friday?",
+        "q": "When will the library be closed?",
         "options": [
-          "3 PM",
-          "4 PM",
-          "5 PM",
-          "6 PM"
+          "Friday",
+          "Saturday",
+          "Sunday",
+          "Monday"
         ],
         "correctIndex": 1,
-        "explain": "圖書館將在星期五下午4點關閉。"
+        "explain": "圖書館將於星期六關閉。"
       },
       {
-        "q": "Why is the library closing early?",
+        "q": "What is the reason for the library closure?",
         "options": [
-          "For a special event.",
-          "For staff training.",
-          "For maintenance.",
-          "For inventory checks."
+          "For events",
+          "For maintenance",
+          "For cleaning",
+          "For expansion"
         ],
-        "correctIndex": 2,
-        "explain": "圖書館早關是因為需要進行維護。"
+        "correctIndex": 1,
+        "explain": "圖書館關閉的原因是進行維修。"
       }
     ]
   }

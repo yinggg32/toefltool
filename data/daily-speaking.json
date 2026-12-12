@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I enjoy going for long walks.",
-    "Cooking is one of my favorite hobbies.",
-    "Reading books helps me relax after work.",
-    "Traveling to new places brings me joy.",
-    "I like to listen to music while studying.",
-    "My friends and I often play board games together.",
-    "Gardening is a great way to spend time outdoors.",
-    "Volunteering at local shelters is very rewarding.",
-    "Learning a new language can be quite challenging yet fun.",
-    "Taking up photography has opened my eyes to new perspectives."
+    "The sun is shining brightly today.",
+    "I enjoy reading books in my free time.",
+    "Traveling to new places is always exciting.",
+    "Cooking meals at home can be very rewarding.",
+    "Learning a new language takes time and effort.",
+    "Playing sports helps to improve physical fitness.",
+    "Listening to music can lift my mood instantly.",
+    "Volunteering in the community brings great satisfaction.",
+    "Watching movies is a fun way to relax after work.",
+    "Spending time with friends strengthens our relationships."
   ],
   "interviewScenarios": [
     {
       "topic": "旅行經歷",
       "intro": "You have agreed to take part in a research study about travel experiences.",
       "questions": [
-        "Q1: Can you tell me about a memorable trip you've taken?",
-        "Q2: What challenges did you face during that trip?",
-        "Q3: How do you feel about the impact of travel on personal growth?",
+        "Q1: Can you share a memorable travel experience?",
+        "Q2: What challenges did you face while traveling?",
+        "Q3: How do you feel travel impacts personal growth?",
         "Q4: What advice would you give to someone planning their first trip?"
       ]
     },
     {
-      "topic": "音樂對生活的影響",
-      "intro": "You have agreed to take part in a research study about the impact of music on life.",
+      "topic": "健康飲食",
+      "intro": "You have agreed to take part in a research study about healthy eating habits.",
       "questions": [
-        "Q1: How has music played a role in your daily life?",
-        "Q2: Are there any specific challenges you've faced related to music enjoyment?",
-        "Q3: What is your opinion on music's influence on emotions?",
-        "Q4: What recommendations do you have for someone looking to explore new music?"
+        "Q1: What does a typical healthy meal look like for you?",
+        "Q2: What difficulties do you encounter when trying to eat healthy?",
+        "Q3: In your opinion, why is healthy eating important?",
+        "Q4: What tips can you offer to someone wanting to eat better?"
       ]
     },
     {
-      "topic": "運動習慣",
-      "intro": "You have agreed to take part in a research study about exercise habits.",
+      "topic": "環保行為",
+      "intro": "You have agreed to take part in a research study about environmentally friendly behaviors.",
       "questions": [
-        "Q1: What types of exercise do you enjoy the most?",
-        "Q2: Have you encountered any obstacles in maintaining your exercise routine?",
-        "Q3: How important do you think exercise is for overall well-being?",
-        "Q4: What tips would you offer to someone starting a new fitness journey?"
+        "Q1: What are some eco-friendly habits you practice daily?",
+        "Q2: What challenges do people face in being environmentally conscious?",
+        "Q3: How important do you think it is to protect the environment?",
+        "Q4: What suggestions do you have for others to be more eco-friendly?"
       ]
     }
   ]

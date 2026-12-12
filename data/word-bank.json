@@ -11286,5 +11286,21 @@
     "zh": "星的",
     "ex": "Astral phenomena can include anything from meteors to auroras.",
     "cat": "📰 每日新詞：astronomy and space science"
+  },
+  {
+    "word": "inquiry",
+    "pos": "n.",
+    "root": "inquirere-詢問, -y名詞後綴",
+    "zh": "探究",
+    "ex": "Philosophical inquiry often leads to deeper understanding of complex issues.",
+    "cat": "📰 每日新詞：philosophy"
+  },
+  {
+    "word": "conventionalism",
+    "pos": "n.",
+    "root": "convenire-協定, -ism主義",
+    "zh": "習俗主義",
+    "ex": "Conventionalism asserts that norms and values are based on social conventions.",
+    "cat": "📰 每日新詞：philosophy"
   }
 ]
