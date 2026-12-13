@@ -3,114 +3,114 @@
     {
       "q": "What did you think of the lecture?",
       "options": [
-        "It was fascinating!",
-        "I didn't understand much.",
-        "It was boring.",
-        "I want to learn more."
+        "It was very interesting.",
+        "I didn't understand it.",
+        "It was too long.",
+        "I loved the examples."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you go to the poetry reading last night?\nProfessor: Yes, I did. It was quite an experience. What did you think of it?\nStudent: I really enjoyed the different styles of poetry.\nProfessor: Me too! Did you have a favorite poet?",
+    "transcript": "Student: Hey, did you finish the group project?\nProfessor: Yes, I just submitted it this morning.\nStudent: That's great! Are you confident about our grade?\nProfessor: I think you all did well. Just remember to check the feedback when it's posted.",
     "questions": [
       {
-        "q": "What was the main topic of the conversation?",
+        "q": "What is the student asking about?",
         "options": [
-          "Poetry reading",
-          "Class schedule",
-          "Exam preparation",
-          "Book recommendations"
+          "The project grade",
+          "Group members",
+          "The next assignment",
+          "The lecture notes"
         ],
         "correctIndex": 0,
-        "explain": "對話的主要話題是詩歌朗讀。"
+        "explain": "學生在詢問專案的成績。"
       },
       {
-        "q": "How did the student feel about the poetry reading?",
+        "q": "When did the professor submit the project?",
         "options": [
-          "Disappointed",
-          "Excited",
-          "Indifferent",
-          "Bored"
+          "Last week",
+          "This morning",
+          "Yesterday",
+          "Next week"
         ],
         "correctIndex": 1,
-        "explain": "學生對詩歌朗讀感到興奮。"
+        "explain": "教授在今天早上提交了專案。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The library will close early tomorrow at 4 PM for maintenance. Please plan your visits accordingly. Thank you for your understanding!",
+    "transcript": "Attention students: The library will be closed for maintenance this Saturday from 9 AM to 5 PM. Please plan accordingly and return any books you may need before then. Thank you for your understanding.",
     "questions": [
       {
-        "q": "What is the reason for the library closing early?",
+        "q": "Why will the library be closed?",
         "options": [
-          "Staff training",
-          "New book arrivals",
-          "Maintenance work",
-          "Holiday schedule"
-        ],
-        "correctIndex": 2,
-        "explain": "圖書館提早關閉的原因是維護工作。"
-      },
-      {
-        "q": "What time will the library close tomorrow?",
-        "options": [
-          "5 PM",
-          "4 PM",
-          "3 PM",
-          "6 PM"
+          "For renovations",
+          "For maintenance",
+          "For a book sale",
+          "For cleaning"
         ],
         "correctIndex": 1,
-        "explain": "圖書館明天將於下午4點關閉。"
+        "explain": "圖書館將因維護而關閉。"
+      },
+      {
+        "q": "When should students return their books?",
+        "options": [
+          "Before Friday",
+          "Before Saturday",
+          "Anytime next week",
+          "After the weekend"
+        ],
+        "correctIndex": 1,
+        "explain": "學生應在星期六之前歸還書籍。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we are going to discuss the concept of 'cognitive dissonance.' This psychological theory explains the mental discomfort experienced when holding two contradictory beliefs. For example, if you believe in a healthy lifestyle but find yourself eating junk food, you may feel uneasy. This discomfort often leads individuals to change one of their beliefs or attitudes to reduce the dissonance. Cognitive dissonance plays a significant role in decision-making and can affect behavior in various contexts, including marketing and personal relationships.",
+    "transcript": "Today, we will discuss the concept of biodiversity. Biodiversity refers to the variety of life on Earth, including the different species, genetic variations, and ecosystems. It is crucial for ecosystem health and resilience. High biodiversity allows ecosystems to thrive and adapt to changes. For example, diverse plant species can provide food and shelter for a range of animals, which in turn supports various ecological processes. However, human activities like deforestation and pollution threaten biodiversity, leading to species extinction and ecosystem degradation. Protecting biodiversity is essential for maintaining the balance of our planet's ecosystems and ensuring resources for future generations.",
     "questions": [
       {
-        "q": "What does 'cognitive dissonance' describe?",
+        "q": "What does biodiversity refer to?",
         "options": [
-          "Positive reinforcement",
-          "Mental discomfort from contradictory beliefs",
-          "Emotional stability",
-          "Decision-making strategies"
+          "Only animal species",
+          "Variety of life on Earth",
+          "Genetic engineering",
+          "Plant species only"
         ],
         "correctIndex": 1,
-        "explain": "'認知失調'描述的是由於持有矛盾的信念而產生的心理不適。"
+        "explain": "生物多樣性是指地球上的生命多樣性。"
       },
       {
-        "q": "What can cognitive dissonance lead individuals to do?",
+        "q": "Why is biodiversity important?",
         "options": [
-          "Ignore their beliefs",
-          "Change one belief or attitude",
-          "Increase their discomfort",
-          "Seek more information"
+          "It increases pollution",
+          "It helps ecosystems adapt",
+          "It reduces species",
+          "It promotes deforestation"
         ],
         "correctIndex": 1,
-        "explain": "認知失調可能導致個人改變一個信念或態度。"
+        "explain": "生物多樣性有助於生態系統適應變化。"
       },
       {
-        "q": "In which contexts can cognitive dissonance affect behavior?",
+        "q": "What threatens biodiversity according to the talk?",
         "options": [
-          "Sports",
-          "Travel",
-          "Marketing and relationships",
-          "Cooking"
+          "Climate change",
+          "Urban development",
+          "Human activities",
+          "Natural disasters"
         ],
         "correctIndex": 2,
-        "explain": "認知失調可以影響市場營銷和人際關係等多種情境中的行為。"
+        "explain": "根據講座，人類活動威脅到生物多樣性。"
       },
       {
-        "q": "Which example illustrates cognitive dissonance?",
+        "q": "What can high biodiversity provide for ecosystems?",
         "options": [
-          "Enjoying a movie",
-          "Buying a new phone",
-          "Eating junk food while believing in healthy living",
-          "Studying late at night"
+          "More pollution",
+          "Less food",
+          "Food and shelter for animals",
+          "Fewer species"
         ],
         "correctIndex": 2,
-        "explain": "吃垃圾食品而相信健康生活的例子說明了認知失調。"
+        "explain": "高生物多樣性可以為生態系統提供動物的食物和庇護。"
       }
     ]
   }

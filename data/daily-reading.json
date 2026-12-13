@@ -2,113 +2,110 @@
   "cloze": {
     "segments": [
       {
-        "text": "The process of photosynth"
+        "text": "The theory of evol"
       },
       {
-        "blank": "esis"
+        "blank": "ution"
       },
       {
-        "text": " is crucial for plant growth. During this process, plants convert sunlight into chem"
+        "text": " proposes that species change over time through the process of natural select"
       },
       {
-        "blank": "ical"
+        "blank": "ion"
       },
       {
-        "text": " energy, which they use to produce food. In addition, photosynthesis releases ox"
+        "text": " and genetic drift. Charles Dar"
       },
       {
-        "blank": "ygen"
+        "blank": "win"
       },
       {
-        "text": ", making it vital for most living organisms. The primary pigments involved in this pro"
+        "text": " is often credited with establishing this concept, notably in his work, \"On the Or"
       },
       {
-        "blank": "cess"
+        "blank": "igin"
       },
       {
-        "text": " are chlorophyll a and b, which absorb light at specific wavelengths. Understanding the na"
+        "text": " of Species.\" The evidence for evolution is found in fossil records and the similarity between different species' DNA, which suggests a common ances"
       },
       {
-        "blank": "ture"
-      },
-      {
-        "text": " of photosynthesis helps scientists improve agricultural practices and combat climate change."
+        "blank": "tor"
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods with the help of chlorophyll. It primarily occurs in the leaves, where chlorophyll absorbs light energy. This energy allows the conversion of carbon dioxide from the air and water from the soil into glucose, a type of sugar that provides energy for plants. During this process, oxygen is released as a by-product, which is essential for the survival of most life forms on Earth. Additionally, photosynthesis serves as the foundation for food chains, as it provides the primary energy source for nearly all ecosystems.",
+    "passage": "Evolutionary theory explains how species adapt to their environments over long periods. Natural selection, a key mechanism, suggests that organisms better suited to their environment are more likely to survive and reproduce. This gradual change can lead to the emergence of new species. Fossils provide crucial evidence for this process, showing how species have transformed over millions of years. Additionally, genetic studies reveal the relationships between various organisms, supporting the idea of common ancestry. Understanding evolution is vital for fields such as biology, medicine, and conservation, as it helps us comprehend the complexities of life.",
     "questions": [
       {
         "q": "What is the main idea of the passage?",
         "options": [
-          "Photosynthesis is essential for life.",
-          "Chlorophyll absorbs light energy.",
-          "Plants produce glucose through photosynthesis.",
-          "Oxygen is a by-product of photosynthesis."
+          "Evolution explains species adaptation over time.",
+          "Natural selection is the only mechanism of evolution.",
+          "Fossils provide no evidence for evolution.",
+          "Genetics is unrelated to evolutionary theory."
         ],
         "correctIndex": 0,
-        "explain": "這段文字的主旨是光合作用對生命的重要性。"
+        "explain": "這段文字的主要思想是演化解釋了物種如何隨著時間適應環境。"
       },
       {
-        "q": "Where does photosynthesis primarily occur?",
+        "q": "What role do fossils play in evolutionary theory?",
         "options": [
-          "In the roots",
-          "In the stems",
-          "In the leaves",
-          "In the flowers"
+          "They are not important.",
+          "They show how species have changed over time.",
+          "They contradict the idea of evolution.",
+          "They only provide information about current species."
         ],
-        "correctIndex": 2,
-        "explain": "光合作用主要發生在植物的葉子中。"
+        "correctIndex": 1,
+        "explain": "化石在演化理論中顯示出物種如何隨著時間變化的重要角色。"
       },
       {
-        "q": "What can be inferred about the role of photosynthesis in ecosystems?",
+        "q": "What can be inferred about organisms that are better suited to their environment?",
         "options": [
-          "It disrupts food chains.",
-          "It is unimportant for ecosystems.",
-          "It provides energy for food chains.",
-          "It only benefits plants."
+          "They are less likely to reproduce.",
+          "They have no impact on evolution.",
+          "They are more likely to survive and reproduce.",
+          "They are less related to other species."
         ],
         "correctIndex": 2,
-        "explain": "從文中可以推斷，光合作用為食物鏈提供能量，對生態系統至關重要。"
+        "explain": "更適應環境的生物更有可能存活和繁殖，這是演化中的一個重要觀點。"
       },
       {
-        "q": "What does the term 'glucose' refer to in the context of the passage?",
+        "q": "What does the term 'common ancestry' refer to?",
         "options": [
-          "A type of plant",
-          "A pigment",
-          "A sugar that provides energy",
-          "A gas released during photosynthesis"
+          "The idea of species evolving separately.",
+          "The concept that different species share a common evolutionary background.",
+          "The belief that all organisms are unrelated.",
+          "The view that evolution does not occur."
         ],
-        "correctIndex": 2,
-        "explain": "在文本中，'葡萄糖'指的是提供能量的糖類。"
+        "correctIndex": 1,
+        "explain": "‘共同祖先’的概念是指不同物種之間共享的共同演化背景。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students: The university library will be closed for maintenance from 9 AM to 5 PM on Saturday. Please plan your studies accordingly. We apologize for any inconvenience this may cause.",
+    "passage": "Attention students: The library will be closed for maintenance this weekend. Please plan to return books and utilize online resources. We apologize for the inconvenience and appreciate your understanding.",
     "questions": [
       {
         "q": "When will the library be closed?",
         "options": [
-          "Friday",
-          "Saturday",
-          "Sunday",
-          "Monday"
+          "This weekend.",
+          "Next weekend.",
+          "Today.",
+          "Tomorrow."
         ],
-        "correctIndex": 1,
-        "explain": "圖書館將於星期六關閉。"
+        "correctIndex": 0,
+        "explain": "圖書館將在本週末關閉。"
       },
       {
-        "q": "What is the reason for the library closure?",
+        "q": "What can students do while the library is closed?",
         "options": [
-          "For events",
-          "For maintenance",
-          "For cleaning",
-          "For expansion"
+          "Only return books.",
+          "Use online resources.",
+          "Visit other campuses.",
+          "Attend classes."
         ],
         "correctIndex": 1,
-        "explain": "圖書館關閉的原因是進行維修。"
+        "explain": "學生們可以在圖書館關閉期間使用線上資源。"
       }
     ]
   }

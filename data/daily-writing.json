@@ -3,124 +3,122 @@
     {
       "words": [
         "the",
-        "researcher",
-        "presented",
-        "the",
-        "findings",
-        "of",
-        "the",
-        "study"
+        "scientific",
+        "research",
+        "has",
+        "shown",
+        "significant",
+        "improvements",
+        "in"
       ],
-      "display": "The researcher presented the findings of the study."
+      "display": "The scientific research has shown significant improvements in."
     },
     {
       "words": [
+        "the",
         "students",
-        "should",
-        "participate",
-        "in",
-        "extracurricular",
-        "activities",
-        "to",
-        "enhance"
+        "will",
+        "attend",
+        "the",
+        "conference",
+        "next",
+        "week"
       ],
-      "display": "Students should participate in extracurricular activities to enhance."
+      "display": "The students will attend the conference next week."
+    },
+    {
+      "words": [
+        "technology",
+        "is",
+        "changing",
+        "the",
+        "way",
+        "we",
+        "communicate",
+        "daily"
+      ],
+      "display": "Technology is changing the way we communicate daily."
+    },
+    {
+      "words": [
+        "the",
+        "new",
+        "policy",
+        "will",
+        "benefit",
+        "all",
+        "employees",
+        "in"
+      ],
+      "display": "The new policy will benefit all employees in."
+    },
+    {
+      "words": [
+        "his",
+        "presentation",
+        "focused",
+        "on",
+        "climate",
+        "change",
+        "and",
+        "its"
+      ],
+      "display": "His presentation focused on climate change and its."
     },
     {
       "words": [
         "reading",
         "books",
-        "on",
-        "a",
-        "regular",
-        "basis",
-        "improves",
-        "vocabulary"
-      ],
-      "display": "Reading books on a regular basis improves vocabulary."
-    },
-    {
-      "words": [
-        "the",
-        "library",
-        "offers",
-        "various",
-        "resources",
-        "for",
-        "student",
-        "research"
-      ],
-      "display": "The library offers various resources for student research."
-    },
-    {
-      "words": [
-        "attending",
-        "lectures",
-        "is",
-        "essential",
-        "for",
-        "understanding",
-        "the",
-        "course"
-      ],
-      "display": "Attending lectures is essential for understanding the course."
-    },
-    {
-      "words": [
-        "the",
-        "club",
-        "organized",
-        "a",
-        "workshop",
-        "to",
-        "teach",
-        "new",
-        "skills"
-      ],
-      "display": "The club organized a workshop to teach new skills."
-    },
-    {
-      "words": [
-        "time",
-        "management",
-        "skills",
-        "help",
-        "students",
-        "balance",
-        "academic",
-        "life"
-      ],
-      "display": "Time management skills help students balance academic life."
-    },
-    {
-      "words": [
-        "collaboration",
-        "in",
-        "group",
-        "projects",
         "can",
-        "lead",
-        "to",
-        "better",
-        "results"
+        "enhance",
+        "both",
+        "writing",
+        "skills",
+        "and"
       ],
-      "display": "Collaboration in group projects can lead to better results."
+      "display": "Reading books can enhance both writing skills and."
+    },
+    {
+      "words": [
+        "the",
+        "university",
+        "offers",
+        "numerous",
+        "scholarships",
+        "for",
+        "international",
+        "students"
+      ],
+      "display": "The university offers numerous scholarships for international students."
+    },
+    {
+      "words": [
+        "to",
+        "learn",
+        "a",
+        "new",
+        "language",
+        "requires",
+        "dedication",
+        "and"
+      ],
+      "display": "To learn a new language requires dedication and."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，詢問有關期末報告的指導建議。",
-    "寫信給宿舍辦公室，請求更換房間的可能性。",
-    "寄信給圖書館，反映某本書的缺貨情況並詢問補貨時間。",
-    "寫信給社團負責人，表達對即將舉行的活動的興趣。",
-    "寄信給客戶服務部門，反映產品的問題並尋求解決方案。",
-    "寫信給學校行政部門，詢問申請獎學金的標準和程序。"
+    "寄信給教授，說明因病無法參加期中考，詢問補考事宜。",
+    "寫信給宿舍辦公室，請求延長入住時間的批准。",
+    "給圖書館寫信，詢問某本書的館藏情況。",
+    "寄信給俱樂部成員，邀請他們參加即將舉行的活動。",
+    "寫信給客戶服務部門，反映最近購買產品的問題。",
+    "聯繫學校的招生辦公室，詢問研究生申請的截止日期。"
   ],
   "discussionPrompts": [
-    "教授問：「您認為科技對教育的影響是正面還是負面？」",
-    "教授問：「在當今社會中，文化多樣性有何重要性？」",
-    "教授問：「氣候變化的主要原因是什麼，應該如何應對？」",
-    "教授問：「社交媒體對人際關係的影響是什麼？」",
-    "教授問：「可持續發展的未來挑戰是什麼？」",
-    "教授問：「在全球化背景下，地方文化的保護應如何進行？」"
+    "教授問：「你認為科技對人際關係的影響是正面還是負面？」",
+    "教授問：「如何看待社交媒體在當代社會中的角色？」",
+    "教授問：「在教育中應該如何平衡傳統和現代教學方法？」",
+    "教授問：「環境保護與經濟發展之間的矛盾如何解決？」",
+    "教授問：「文化多樣性對社會整合的重要性是什麼？」",
+    "教授問：「當代藝術是否應該被視為真正的藝術形式？」"
   ]
 }
