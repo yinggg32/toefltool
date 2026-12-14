@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What did you think of the lecture?",
+      "q": "Have you finished the project yet?",
       "options": [
-        "It was very interesting.",
-        "I didn't understand it.",
-        "It was too long.",
-        "I loved the examples."
+        "Yes, I submitted it.",
+        "No, I'm still working on it.",
+        "I forgot about it.",
+        "I need help with it."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you finish the group project?\nProfessor: Yes, I just submitted it this morning.\nStudent: That's great! Are you confident about our grade?\nProfessor: I think you all did well. Just remember to check the feedback when it's posted.",
+    "transcript": "Student: Hey, did you attend the workshop on resume writing?\nAdvisor: Yes, I did. It was quite informative! Did you go?\nStudent: No, I missed it. What did they cover?\nAdvisor: They focused on tailoring resumes for different job applications.",
     "questions": [
       {
-        "q": "What is the student asking about?",
+        "q": "What did the workshop focus on?",
         "options": [
-          "The project grade",
-          "Group members",
-          "The next assignment",
-          "The lecture notes"
-        ],
-        "correctIndex": 0,
-        "explain": "學生在詢問專案的成績。"
-      },
-      {
-        "q": "When did the professor submit the project?",
-        "options": [
-          "Last week",
-          "This morning",
-          "Yesterday",
-          "Next week"
+          "Interview techniques",
+          "Resume tailoring",
+          "Cover letter writing",
+          "Networking strategies"
         ],
         "correctIndex": 1,
-        "explain": "教授在今天早上提交了專案。"
+        "explain": "這個研討會的重點是如何根據不同的工作申請來調整履歷。"
+      },
+      {
+        "q": "Did the student attend the workshop?",
+        "options": [
+          "Yes, they did.",
+          "No, they missed it.",
+          "They were late.",
+          "They didn't want to go."
+        ],
+        "correctIndex": 1,
+        "explain": "學生沒有參加這個研討會，因為他們錯過了。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students: The library will be closed for maintenance this Saturday from 9 AM to 5 PM. Please plan accordingly and return any books you may need before then. Thank you for your understanding.",
+    "transcript": "Attention students! The library will be closing early today at 5 PM due to maintenance work. Please plan your study sessions accordingly. We apologize for any inconvenience this may cause.",
     "questions": [
       {
-        "q": "Why will the library be closed?",
+        "q": "Why is the library closing early?",
         "options": [
-          "For renovations",
-          "For maintenance",
-          "For a book sale",
-          "For cleaning"
+          "For a special event",
+          "Due to maintenance work",
+          "Staff training",
+          "Inventory check"
         ],
         "correctIndex": 1,
-        "explain": "圖書館將因維護而關閉。"
+        "explain": "圖書館因為維護工作而提早關閉。"
       },
       {
-        "q": "When should students return their books?",
+        "q": "When will the library close today?",
         "options": [
-          "Before Friday",
-          "Before Saturday",
-          "Anytime next week",
-          "After the weekend"
+          "At 6 PM",
+          "At 5 PM",
+          "At 4 PM",
+          "At 7 PM"
         ],
         "correctIndex": 1,
-        "explain": "學生應在星期六之前歸還書籍。"
+        "explain": "今天圖書館將在下午5點關閉。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will discuss the concept of biodiversity. Biodiversity refers to the variety of life on Earth, including the different species, genetic variations, and ecosystems. It is crucial for ecosystem health and resilience. High biodiversity allows ecosystems to thrive and adapt to changes. For example, diverse plant species can provide food and shelter for a range of animals, which in turn supports various ecological processes. However, human activities like deforestation and pollution threaten biodiversity, leading to species extinction and ecosystem degradation. Protecting biodiversity is essential for maintaining the balance of our planet's ecosystems and ensuring resources for future generations.",
+    "transcript": "Today, I want to discuss the concept of 'social capital.' Social capital refers to the networks, relationships, and norms that facilitate cooperation and social interactions in a community. It emphasizes the value of social networks and the importance of building trust among individuals. For example, communities with high social capital often have better outcomes in health, education, and economic performance. People are more likely to help each other, share resources, and work together toward common goals. Understanding social capital can help us improve community engagement and foster collaboration.",
     "questions": [
       {
-        "q": "What does biodiversity refer to?",
+        "q": "What is social capital?",
         "options": [
-          "Only animal species",
-          "Variety of life on Earth",
-          "Genetic engineering",
-          "Plant species only"
+          "Personal wealth",
+          "Social networks and relationships",
+          "Political influence",
+          "Cultural heritage"
         ],
         "correctIndex": 1,
-        "explain": "生物多樣性是指地球上的生命多樣性。"
+        "explain": "社會資本指的是社區中促進合作和社交互動的網絡和關係。"
       },
       {
-        "q": "Why is biodiversity important?",
+        "q": "What are some benefits of high social capital?",
         "options": [
-          "It increases pollution",
-          "It helps ecosystems adapt",
-          "It reduces species",
-          "It promotes deforestation"
+          "Better technology",
+          "Higher income",
+          "Improved community outcomes",
+          "More entertainment options"
+        ],
+        "correctIndex": 2,
+        "explain": "擁有高社會資本的社區通常在健康、教育和經濟表現方面有更好的結果。"
+      },
+      {
+        "q": "How does social capital affect community engagement?",
+        "options": [
+          "It reduces participation",
+          "It increases trust",
+          "It hinders collaboration",
+          "It isolates individuals"
         ],
         "correctIndex": 1,
-        "explain": "生物多樣性有助於生態系統適應變化。"
+        "explain": "社會資本能提高信任，進而促進社區參與。"
       },
       {
-        "q": "What threatens biodiversity according to the talk?",
+        "q": "What is one example of social capital in action?",
         "options": [
-          "Climate change",
-          "Urban development",
-          "Human activities",
-          "Natural disasters"
+          "A person saving money",
+          "Group projects in school",
+          "Volunteers helping each other",
+          "A business expanding"
         ],
         "correctIndex": 2,
-        "explain": "根據講座，人類活動威脅到生物多樣性。"
-      },
-      {
-        "q": "What can high biodiversity provide for ecosystems?",
-        "options": [
-          "More pollution",
-          "Less food",
-          "Food and shelter for animals",
-          "Fewer species"
-        ],
-        "correctIndex": 2,
-        "explain": "高生物多樣性可以為生態系統提供動物的食物和庇護。"
+        "explain": "志願者之間互相幫助的行為是社會資本的一個例子。"
       }
     ]
   }

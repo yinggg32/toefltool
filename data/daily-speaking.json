@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I love to read books.",
-    "She plays the piano beautifully.",
-    "They are planning a vacation soon.",
-    "We went to the beach last weekend.",
-    "He enjoys cooking dinner for his friends.",
-    "The weather is perfect for a picnic today.",
-    "I often go hiking in the mountains nearby.",
-    "She is learning how to paint with watercolors.",
-    "They decided to adopt a puppy from the shelter.",
-    "We should explore new restaurants in the city this month."
+    "I love to read books every day.",
+    "My favorite season is autumn every year.",
+    "Cooking at home is a rewarding experience for me.",
+    "Traveling to new places helps me learn about different cultures.",
+    "I enjoy hiking because it connects me with nature.",
+    "Listening to music helps me relax after a long day.",
+    "Meeting new people can be exciting and challenging at the same time.",
+    "Writing down my thoughts improves my clarity of mind and focus.",
+    "Volunteering in my community brings me joy and a sense of purpose.",
+    "Having a balanced diet is crucial for maintaining good health and energy levels."
   ],
   "interviewScenarios": [
     {
-      "topic": "旅行計畫",
-      "intro": "You have agreed to take part in a research study about travel planning.",
+      "topic": "飲食習慣",
+      "intro": "You have agreed to take part in a research study about eating habits.",
       "questions": [
-        "Q1: Can you share a memorable travel experience?",
-        "Q2: What challenges do you face when planning a trip?",
-        "Q3: How important is travel for personal development?",
-        "Q4: What advice would you give to someone planning their first trip?"
+        "Q1: Can you describe your typical meals during the week?",
+        "Q2: What challenges do you face in maintaining a healthy diet?",
+        "Q3: In your opinion, how important is it to eat balanced meals?",
+        "Q4: What advice would you give to someone trying to improve their eating habits?"
       ]
     },
     {
-      "topic": "運動習慣",
+      "topic": "運動愛好",
       "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
         "Q1: What types of exercise do you enjoy the most?",
-        "Q2: What obstacles have you encountered in maintaining a workout routine?",
-        "Q3: Why do you think regular exercise is important?",
-        "Q4: What tips would you give to someone starting to exercise?"
+        "Q2: Have you ever struggled to stay motivated to exercise regularly?",
+        "Q3: How do you think regular exercise affects your mental well-being?",
+        "Q4: What tips would you suggest for someone new to exercising?"
       ]
     },
     {
-      "topic": "科技影響",
-      "intro": "You have agreed to take part in a research study about the impact of technology.",
+      "topic": "家庭活動",
+      "intro": "You have agreed to take part in a research study about family activities.",
       "questions": [
-        "Q1: How has technology changed the way you communicate?",
-        "Q2: What are some negative effects of technology on daily life?",
-        "Q3: Do you think technology improves education? Why or why not?",
-        "Q4: What recommendations would you make for balancing technology use?"
+        "Q1: What activities do you usually do with your family?",
+        "Q2: Are there any challenges you face in spending quality time together?",
+        "Q3: Why do you think family activities are important for relationships?",
+        "Q4: What recommendations do you have for families looking to bond more?"
       ]
     }
   ]

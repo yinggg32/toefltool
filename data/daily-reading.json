@@ -2,110 +2,95 @@
   "cloze": {
     "segments": [
       {
-        "text": "The theory of evol"
+        "text": "The concept of global warming refers to the long-term rise in Earth's average surface te"
       },
       {
-        "blank": "ution"
+        "blank": "mperat"
       },
       {
-        "text": " proposes that species change over time through the process of natural select"
+        "text": "ure, primarily due to human activities such as burning fossil fuels. As greenhouse gases accumulate in the atmosphere, they trap heat and lead to various consequences. One significant impact of global warming is the melting of ice caps, which causes sea levels to rise. This, in turn, can result in coastal flooding and disrupt natural habitats. Moreover, climate change is also linked to more frequent and severe weather events, such as hurricanes and droughts. Addressing global warming requires a collective e"
       },
       {
-        "blank": "ion"
+        "blank": "ffor"
       },
       {
-        "text": " and genetic drift. Charles Dar"
-      },
-      {
-        "blank": "win"
-      },
-      {
-        "text": " is often credited with establishing this concept, notably in his work, \"On the Or"
-      },
-      {
-        "blank": "igin"
-      },
-      {
-        "text": " of Species.\" The evidence for evolution is found in fossil records and the similarity between different species' DNA, which suggests a common ances"
-      },
-      {
-        "blank": "tor"
+        "text": "t from individuals and nations to reduce carbon emissions and promote sustainable practices."
       }
     ]
   },
   "academic": {
-    "passage": "Evolutionary theory explains how species adapt to their environments over long periods. Natural selection, a key mechanism, suggests that organisms better suited to their environment are more likely to survive and reproduce. This gradual change can lead to the emergence of new species. Fossils provide crucial evidence for this process, showing how species have transformed over millions of years. Additionally, genetic studies reveal the relationships between various organisms, supporting the idea of common ancestry. Understanding evolution is vital for fields such as biology, medicine, and conservation, as it helps us comprehend the complexities of life.",
+    "passage": "Global warming is a critical issue that poses significant environmental challenges. It is primarily caused by human activities, especially the combustion of fossil fuels. The increase in greenhouse gas emissions results in elevated temperatures, leading to melting ice caps and rising sea levels. These changes have the potential to disrupt ecosystems and increase the frequency of extreme weather events. Effective measures to combat global warming include transitioning to renewable energy sources, enhancing energy efficiency, and implementing comprehensive climate policies.",
     "questions": [
       {
         "q": "What is the main idea of the passage?",
         "options": [
-          "Evolution explains species adaptation over time.",
-          "Natural selection is the only mechanism of evolution.",
-          "Fossils provide no evidence for evolution.",
-          "Genetics is unrelated to evolutionary theory."
+          "Global warming is caused by human activities",
+          "Ice caps are melting due to climate change",
+          "Measures to combat global warming are necessary",
+          "Extreme weather events are increasing"
         ],
         "correctIndex": 0,
-        "explain": "這段文字的主要思想是演化解釋了物種如何隨著時間適應環境。"
+        "explain": "這段文字的主旨在於強調全球暖化是由人類活動引起的問題。"
       },
       {
-        "q": "What role do fossils play in evolutionary theory?",
+        "q": "What is one effect of global warming mentioned in the passage?",
         "options": [
-          "They are not important.",
-          "They show how species have changed over time.",
-          "They contradict the idea of evolution.",
-          "They only provide information about current species."
+          "Increased energy efficiency",
+          "Melting ice caps",
+          "More renewable energy sources",
+          "Less severe weather"
         ],
         "correctIndex": 1,
-        "explain": "化石在演化理論中顯示出物種如何隨著時間變化的重要角色。"
+        "explain": "文中提到全球暖化的一個影響是冰帽融化。"
       },
       {
-        "q": "What can be inferred about organisms that are better suited to their environment?",
+        "q": "What can be inferred about the urgency of addressing global warming?",
         "options": [
-          "They are less likely to reproduce.",
-          "They have no impact on evolution.",
-          "They are more likely to survive and reproduce.",
-          "They are less related to other species."
-        ],
-        "correctIndex": 2,
-        "explain": "更適應環境的生物更有可能存活和繁殖，這是演化中的一個重要觀點。"
-      },
-      {
-        "q": "What does the term 'common ancestry' refer to?",
-        "options": [
-          "The idea of species evolving separately.",
-          "The concept that different species share a common evolutionary background.",
-          "The belief that all organisms are unrelated.",
-          "The view that evolution does not occur."
+          "It is not an immediate concern",
+          "It requires immediate action from everyone",
+          "It is primarily a governmental issue",
+          "People are already doing enough"
         ],
         "correctIndex": 1,
-        "explain": "‘共同祖先’的概念是指不同物種之間共享的共同演化背景。"
+        "explain": "可以推斷出，應對全球暖化需要每個人立即行動。"
+      },
+      {
+        "q": "What does the term 'greenhouse gases' refer to in the context of the passage?",
+        "options": [
+          "Gases that help plants grow",
+          "Gases that trap heat in the atmosphere",
+          "Gases produced by renewable energy",
+          "Gases released during ice melting"
+        ],
+        "correctIndex": 1,
+        "explain": "在這段文字中，'溫室氣體'指的是那些能夠在大氣中捕熱的氣體。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students: The library will be closed for maintenance this weekend. Please plan to return books and utilize online resources. We apologize for the inconvenience and appreciate your understanding.",
+    "passage": "Attention students: The library will be closed for renovations starting next Monday. We expect to reopen it in three weeks. During this time, please utilize the online resources available on the library website for your research needs.",
     "questions": [
       {
         "q": "When will the library be closed?",
         "options": [
-          "This weekend.",
-          "Next weekend.",
-          "Today.",
-          "Tomorrow."
+          "Starting next Monday",
+          "In three weeks",
+          "For one week",
+          "Today"
         ],
         "correctIndex": 0,
-        "explain": "圖書館將在本週末關閉。"
+        "explain": "圖書館將於下週一關閉。"
       },
       {
-        "q": "What can students do while the library is closed?",
+        "q": "How long is the library expected to be closed?",
         "options": [
-          "Only return books.",
-          "Use online resources.",
-          "Visit other campuses.",
-          "Attend classes."
+          "One week",
+          "Two weeks",
+          "Three weeks",
+          "Four weeks"
         ],
-        "correctIndex": 1,
-        "explain": "學生們可以在圖書館關閉期間使用線上資源。"
+        "correctIndex": 2,
+        "explain": "圖書館預計將關閉三週。"
       }
     ]
   }

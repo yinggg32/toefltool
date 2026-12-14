@@ -11310,5 +11310,37 @@
     "zh": "傳染性的",
     "ex": "Communicable diseases pose a significant threat to public health.",
     "cat": "📰 每日新詞：public health"
+  },
+  {
+    "word": "polling",
+    "pos": "n.",
+    "root": "poll-投票+ing-進行中",
+    "zh": "民意調查",
+    "ex": "Polling data can provide insights into public opinion on key issues.",
+    "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "political culture",
+    "pos": "n.",
+    "root": "political-政治的+culture-文化",
+    "zh": "政治文化",
+    "ex": "Political culture influences how citizens engage with their government.",
+    "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "executive",
+    "pos": "n./adj.",
+    "root": "execut-執行+ive-的",
+    "zh": "行政的",
+    "ex": "The executive branch is responsible for implementing laws and policies.",
+    "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "ideologue",
+    "pos": "n.",
+    "root": "ideo-思想+logue-說話者",
+    "zh": "意識形態者",
+    "ex": "An ideologue often promotes a specific political ideology without considering alternative viewpoints.",
+    "cat": "📰 每日新詞：political science"
   }
 ]
