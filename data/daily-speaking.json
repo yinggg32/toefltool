@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I love to read books every day.",
-    "My favorite season is autumn every year.",
-    "Cooking at home is a rewarding experience for me.",
-    "Traveling to new places helps me learn about different cultures.",
-    "I enjoy hiking because it connects me with nature.",
-    "Listening to music helps me relax after a long day.",
-    "Meeting new people can be exciting and challenging at the same time.",
-    "Writing down my thoughts improves my clarity of mind and focus.",
-    "Volunteering in my community brings me joy and a sense of purpose.",
-    "Having a balanced diet is crucial for maintaining good health and energy levels."
+    "The sun is shining bright today.",
+    "I enjoy reading books in my free time.",
+    "My favorite season is autumn with its colors.",
+    "Cooking new recipes can be both fun and challenging.",
+    "Traveling to new places helps me learn about cultures.",
+    "Listening to music while studying improves my focus.",
+    "Hiking in the mountains is a great way to relax.",
+    "I always try to set achievable goals for myself.",
+    "Photography can capture moments that words cannot express.",
+    "Volunteering in the community gives me a sense of purpose."
   ],
   "interviewScenarios": [
     {
-      "topic": "飲食習慣",
-      "intro": "You have agreed to take part in a research study about eating habits.",
+      "topic": "旅行经历",
+      "intro": "You have agreed to take part in a research study about travel experiences.",
       "questions": [
-        "Q1: Can you describe your typical meals during the week?",
-        "Q2: What challenges do you face in maintaining a healthy diet?",
-        "Q3: In your opinion, how important is it to eat balanced meals?",
-        "Q4: What advice would you give to someone trying to improve their eating habits?"
+        "Q1: Can you share a memorable travel experience you had?",
+        "Q2: What challenges did you face while traveling?",
+        "Q3: How do you feel travel impacts personal growth?",
+        "Q4: What advice would you give someone planning their first trip?"
       ]
     },
     {
-      "topic": "運動愛好",
+      "topic": "阅读习惯",
+      "intro": "You have agreed to take part in a research study about reading habits.",
+      "questions": [
+        "Q1: What types of books do you enjoy reading?",
+        "Q2: Have you ever struggled to find time to read?",
+        "Q3: Why do you think reading is important for everyone?",
+        "Q4: What tips would you give to someone trying to read more?"
+      ]
+    },
+    {
+      "topic": "运动习惯",
       "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
         "Q1: What types of exercise do you enjoy the most?",
-        "Q2: Have you ever struggled to stay motivated to exercise regularly?",
-        "Q3: How do you think regular exercise affects your mental well-being?",
-        "Q4: What tips would you suggest for someone new to exercising?"
-      ]
-    },
-    {
-      "topic": "家庭活動",
-      "intro": "You have agreed to take part in a research study about family activities.",
-      "questions": [
-        "Q1: What activities do you usually do with your family?",
-        "Q2: Are there any challenges you face in spending quality time together?",
-        "Q3: Why do you think family activities are important for relationships?",
-        "Q4: What recommendations do you have for families looking to bond more?"
+        "Q2: Have you encountered any obstacles in maintaining your routine?",
+        "Q3: In your opinion, what are the benefits of regular exercise?",
+        "Q4: What recommendations do you have for staying motivated to exercise?"
       ]
     }
   ]

@@ -2,95 +2,97 @@
   "cloze": {
     "segments": [
       {
-        "text": "The concept of global warming refers to the long-term rise in Earth's average surface te"
+        "text": "The theory of relativity, proposed by Albert Einstein, fundamentally changed our understanding of space and time. It introduces the concept that objects moving at high speeds experience time differently compared to stationary objects. This means that as an object approaches the speed of light, time slows down for it relative to an observer. The famous equation E=mc² indicates that energy and mass are interchangeable; a small amount of mass can be converted into a large amount of energy. This underpins many modern technologies, including nuclear power and GPS, where adjustments must be made for the effects of gravitation and speed on time."
       },
       {
-        "blank": "mperat"
+        "blank": "elati",
+        "text": "...notion of relativity..."
       },
       {
-        "text": "ure, primarily due to human activities such as burning fossil fuels. As greenhouse gases accumulate in the atmosphere, they trap heat and lead to various consequences. One significant impact of global warming is the melting of ice caps, which causes sea levels to rise. This, in turn, can result in coastal flooding and disrupt natural habitats. Moreover, climate change is also linked to more frequent and severe weather events, such as hurricanes and droughts. Addressing global warming requires a collective e"
+        "text": "The consequences of Einstein's theory have been observed in various experiments, such as those involving atomic clocks placed on fast-moving jets. These experiments confirm that time dilation occurs as predicted. Understanding relativity is crucial for advancements in theoretical physics and our comprehension of the universe."
       },
       {
-        "blank": "ffor"
+        "blank": "vity",
+        "text": "...and general relat..."
       },
       {
-        "text": "t from individuals and nations to reduce carbon emissions and promote sustainable practices."
+        "text": "This theory challenges our intuitive perceptions and reveals the complex nature of reality."
       }
     ]
   },
   "academic": {
-    "passage": "Global warming is a critical issue that poses significant environmental challenges. It is primarily caused by human activities, especially the combustion of fossil fuels. The increase in greenhouse gas emissions results in elevated temperatures, leading to melting ice caps and rising sea levels. These changes have the potential to disrupt ecosystems and increase the frequency of extreme weather events. Effective measures to combat global warming include transitioning to renewable energy sources, enhancing energy efficiency, and implementing comprehensive climate policies.",
+    "passage": "The theory of relativity revolutionized physics by merging space and time into a single continuum. Einstein's insights into the behavior of light and gravity have profound implications in various scientific fields, including cosmology and quantum mechanics. The principle of equivalence asserts that gravitational and inertial forces are locally indistinguishable, leading to significant advancements in our understanding of the universe's structure and dynamics. This theory continues to inspire research and technological innovations.",
     "questions": [
       {
         "q": "What is the main idea of the passage?",
         "options": [
-          "Global warming is caused by human activities",
-          "Ice caps are melting due to climate change",
-          "Measures to combat global warming are necessary",
-          "Extreme weather events are increasing"
+          "The theory of relativity has changed our understanding of physics.",
+          "Einstein was a key figure in the development of quantum mechanics.",
+          "Gravity and light behave the same way according to relativity.",
+          "Cosmology relies heavily on classical physics."
         ],
         "correctIndex": 0,
-        "explain": "這段文字的主旨在於強調全球暖化是由人類活動引起的問題。"
+        "explain": "這段文字的主要觀點是相對論如何改變了我們對物理學的理解。"
       },
       {
-        "q": "What is one effect of global warming mentioned in the passage?",
+        "q": "Which field is NOT mentioned as being influenced by relativity?",
         "options": [
-          "Increased energy efficiency",
-          "Melting ice caps",
-          "More renewable energy sources",
-          "Less severe weather"
+          "Cosmology",
+          "Quantum mechanics",
+          "Classical mechanics",
+          "Physics"
         ],
-        "correctIndex": 1,
-        "explain": "文中提到全球暖化的一個影響是冰帽融化。"
+        "correctIndex": 2,
+        "explain": "這段文字中沒有提到古典力學受到相對論的影響。"
       },
       {
-        "q": "What can be inferred about the urgency of addressing global warming?",
+        "q": "What can be inferred about Einstein's theory?",
         "options": [
-          "It is not an immediate concern",
-          "It requires immediate action from everyone",
-          "It is primarily a governmental issue",
-          "People are already doing enough"
+          "It has no practical applications.",
+          "It is primarily historical.",
+          "It challenges common perceptions.",
+          "It is universally accepted without debate."
         ],
-        "correctIndex": 1,
-        "explain": "可以推斷出，應對全球暖化需要每個人立即行動。"
+        "correctIndex": 2,
+        "explain": "這個推論可以從相對論挑戰我們的直觀理解這一點得出。"
       },
       {
-        "q": "What does the term 'greenhouse gases' refer to in the context of the passage?",
+        "q": "What does the term 'equivalence' refer to in the context of the passage?",
         "options": [
-          "Gases that help plants grow",
-          "Gases that trap heat in the atmosphere",
-          "Gases produced by renewable energy",
-          "Gases released during ice melting"
+          "The indistinguishability of gravitational and inertial forces.",
+          "The similarity between classical and modern physics.",
+          "The relationship between mass and energy.",
+          "The concept of time in physics."
         ],
-        "correctIndex": 1,
-        "explain": "在這段文字中，'溫室氣體'指的是那些能夠在大氣中捕熱的氣體。"
+        "correctIndex": 0,
+        "explain": "在這段文字中，'equivalence'指的是引力和慣性力在局部上是無法區分的。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students: The library will be closed for renovations starting next Monday. We expect to reopen it in three weeks. During this time, please utilize the online resources available on the library website for your research needs.",
+    "passage": "Attention students! The university library will be hosting a special event this Friday from 2 PM to 5 PM. Join us for a workshop on effective research strategies. Refreshments will be provided. Don't miss the opportunity to enhance your academic skills!",
     "questions": [
       {
-        "q": "When will the library be closed?",
+        "q": "What is the date and time of the library event?",
         "options": [
-          "Starting next Monday",
-          "In three weeks",
-          "For one week",
-          "Today"
+          "This Thursday from 1 PM to 3 PM.",
+          "This Friday from 2 PM to 5 PM.",
+          "Next Monday from 3 PM to 6 PM.",
+          "This Wednesday from 4 PM to 7 PM."
         ],
-        "correctIndex": 0,
-        "explain": "圖書館將於下週一關閉。"
+        "correctIndex": 1,
+        "explain": "正確的日期和時間是本週五的下午2點到5點。"
       },
       {
-        "q": "How long is the library expected to be closed?",
+        "q": "What will be offered at the event?",
         "options": [
-          "One week",
-          "Two weeks",
-          "Three weeks",
-          "Four weeks"
+          "Free textbooks",
+          "Workshops on academic writing",
+          "A workshop on research strategies",
+          "Online research tools"
         ],
         "correctIndex": 2,
-        "explain": "圖書館預計將關閉三週。"
+        "explain": "這個活動將舉辦一個關於有效研究策略的研討會。"
       }
     ]
   }

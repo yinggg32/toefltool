@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "Have you finished the project yet?",
+      "q": "What time is the meeting today?",
       "options": [
-        "Yes, I submitted it.",
-        "No, I'm still working on it.",
-        "I forgot about it.",
-        "I need help with it."
+        "At 2 PM.",
+        "Yes, I'm ready.",
+        "In the library.",
+        "I'll check my email."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you attend the workshop on resume writing?\nAdvisor: Yes, I did. It was quite informative! Did you go?\nStudent: No, I missed it. What did they cover?\nAdvisor: They focused on tailoring resumes for different job applications.",
+    "transcript": "Student: Hey, have you heard about the new art exhibit opening? \nAdvisor: Yes, I think it's opening this weekend. Are you planning to go? \nStudent: Definitely! I heard it features some local artists. \nAdvisor: That's right. It's a great opportunity to support them.",
     "questions": [
       {
-        "q": "What did the workshop focus on?",
+        "q": "What is the main topic of the conversation?",
         "options": [
-          "Interview techniques",
-          "Resume tailoring",
-          "Cover letter writing",
-          "Networking strategies"
+          "A new exhibit opening",
+          "A local artist",
+          "An art class",
+          "A student project"
         ],
-        "correctIndex": 1,
-        "explain": "這個研討會的重點是如何根據不同的工作申請來調整履歷。"
+        "correctIndex": 0,
+        "explain": "主要話題是新展覽的開幕。"
       },
       {
-        "q": "Did the student attend the workshop?",
+        "q": "What does the advisor think about the exhibit?",
         "options": [
-          "Yes, they did.",
-          "No, they missed it.",
-          "They were late.",
-          "They didn't want to go."
+          "It's not worth attending.",
+          "It's a good opportunity.",
+          "It's too far away.",
+          "It's only for students."
         ],
         "correctIndex": 1,
-        "explain": "學生沒有參加這個研討會，因為他們錯過了。"
+        "explain": "顧問認為這是一個很好的機會。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The library will be closing early today at 5 PM due to maintenance work. Please plan your study sessions accordingly. We apologize for any inconvenience this may cause.",
+    "transcript": "Attention students! The annual science fair will take place this Friday in the main auditorium. All students are encouraged to participate and showcase their projects. Prizes will be awarded for the best projects. Please sign up at the science department office by Thursday evening.",
     "questions": [
       {
-        "q": "Why is the library closing early?",
+        "q": "When is the science fair scheduled?",
         "options": [
-          "For a special event",
-          "Due to maintenance work",
-          "Staff training",
-          "Inventory check"
+          "This Saturday",
+          "This Friday",
+          "Next Friday",
+          "Next Saturday"
         ],
         "correctIndex": 1,
-        "explain": "圖書館因為維護工作而提早關閉。"
+        "explain": "科學展覽定於這個星期五進行。"
       },
       {
-        "q": "When will the library close today?",
+        "q": "Where will the science fair be held?",
         "options": [
-          "At 6 PM",
-          "At 5 PM",
-          "At 4 PM",
-          "At 7 PM"
+          "In the library",
+          "In the main auditorium",
+          "At the gym",
+          "Outside campus"
         ],
         "correctIndex": 1,
-        "explain": "今天圖書館將在下午5點關閉。"
+        "explain": "科學展覽將在主要禮堂舉行。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, I want to discuss the concept of 'social capital.' Social capital refers to the networks, relationships, and norms that facilitate cooperation and social interactions in a community. It emphasizes the value of social networks and the importance of building trust among individuals. For example, communities with high social capital often have better outcomes in health, education, and economic performance. People are more likely to help each other, share resources, and work together toward common goals. Understanding social capital can help us improve community engagement and foster collaboration.",
+    "transcript": "Today, let's discuss the concept of sustainability in urban development. Sustainability refers to meeting the needs of the present without compromising the ability of future generations to meet their own needs. In urban areas, this means creating environmentally friendly buildings, promoting public transportation, and ensuring access to green spaces. Effective sustainability practices not only reduce pollution but also enhance the quality of life. By integrating sustainable practices, cities can thrive economically while being mindful of their ecological footprints. This balance is essential as urban populations continue to grow rapidly.",
     "questions": [
       {
-        "q": "What is social capital?",
+        "q": "What is the main idea of the talk?",
         "options": [
-          "Personal wealth",
-          "Social networks and relationships",
-          "Political influence",
-          "Cultural heritage"
+          "Importance of urban design",
+          "Definition of sustainability",
+          "Impact of pollution",
+          "Growth of urban populations"
         ],
         "correctIndex": 1,
-        "explain": "社會資本指的是社區中促進合作和社交互動的網絡和關係。"
+        "explain": "這次講座的主要思想是可持續性的定義。"
       },
       {
-        "q": "What are some benefits of high social capital?",
+        "q": "Which of the following is NOT discussed as a sustainability practice?",
         "options": [
-          "Better technology",
-          "Higher income",
-          "Improved community outcomes",
-          "More entertainment options"
+          "Public transportation",
+          "Green spaces",
+          "Industrial development",
+          "Eco-friendly buildings"
         ],
         "correctIndex": 2,
-        "explain": "擁有高社會資本的社區通常在健康、教育和經濟表現方面有更好的結果。"
+        "explain": "工業發展並未被討論為可持續性做法。"
       },
       {
-        "q": "How does social capital affect community engagement?",
+        "q": "How does sustainability benefit urban areas?",
         "options": [
-          "It reduces participation",
-          "It increases trust",
-          "It hinders collaboration",
-          "It isolates individuals"
+          "By increasing pollution",
+          "By limiting transportation options",
+          "By improving quality of life",
+          "By reducing green spaces"
+        ],
+        "correctIndex": 2,
+        "explain": "可持續性通過改善生活質量來使城市受益。"
+      },
+      {
+        "q": "What challenge does urban development face?",
+        "options": [
+          "Population decline",
+          "Fast urban population growth",
+          "Decrease in building materials",
+          "Less interest in public transportation"
         ],
         "correctIndex": 1,
-        "explain": "社會資本能提高信任，進而促進社區參與。"
-      },
-      {
-        "q": "What is one example of social capital in action?",
-        "options": [
-          "A person saving money",
-          "Group projects in school",
-          "Volunteers helping each other",
-          "A business expanding"
-        ],
-        "correctIndex": 2,
-        "explain": "志願者之間互相幫助的行為是社會資本的一個例子。"
+        "explain": "城市發展面臨的挑戰是快速增長的城市人口。"
       }
     ]
   }

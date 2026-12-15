@@ -11342,5 +11342,53 @@
     "zh": "意識形態者",
     "ex": "An ideologue often promotes a specific political ideology without considering alternative viewpoints.",
     "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "social hierarchy",
+    "pos": "n.",
+    "root": "social-社會 + hier-等級 + archy-統治",
+    "zh": "社會階層",
+    "ex": "Social hierarchy influences access to resources and power within a community.",
+    "cat": "📰 每日新詞：anthropology"
+  },
+  {
+    "word": "moral framework",
+    "pos": "n.",
+    "root": "moral-道德 + framework-框架",
+    "zh": "道德框架",
+    "ex": "A moral framework guides societal values and norms.",
+    "cat": "📰 每日新詞：anthropology"
+  },
+  {
+    "word": "linguistic anthropology",
+    "pos": "n.",
+    "root": "linguist-語言 + ic-形容詞 + anthropo-人類 + logy-學科",
+    "zh": "語言人類學",
+    "ex": "Linguistic anthropology examines the role of language in shaping social life.",
+    "cat": "📰 每日新詞：anthropology"
+  },
+  {
+    "word": "societal change",
+    "pos": "n.",
+    "root": "societ-社會 + al-形容詞 + change-變化",
+    "zh": "社會變遷",
+    "ex": "Societal change can be driven by various factors including technology and migration.",
+    "cat": "📰 每日新詞：anthropology"
+  },
+  {
+    "word": "cultural artifacts",
+    "pos": "n.",
+    "root": "cultur-文化 + al-形容詞 + artifact-人工製品",
+    "zh": "文化工藝品",
+    "ex": "Cultural artifacts provide valuable insights into the historical practices of a community.",
+    "cat": "📰 每日新詞：anthropology"
+  },
+  {
+    "word": "homo sapiens",
+    "pos": "n.",
+    "root": "homo-人 + sapiens-智者",
+    "zh": "智人",
+    "ex": "Homo sapiens is the species name for modern humans, characterized by advanced cognitive abilities.",
+    "cat": "📰 每日新詞：anthropology"
   }
 ]
