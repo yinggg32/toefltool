@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "The sun is shining bright today.",
+    "The sun is shining brightly today.",
     "I enjoy reading books in my free time.",
-    "My favorite season is autumn with its colors.",
-    "Cooking new recipes can be both fun and challenging.",
-    "Traveling to new places helps me learn about cultures.",
-    "Listening to music while studying improves my focus.",
-    "Hiking in the mountains is a great way to relax.",
-    "I always try to set achievable goals for myself.",
-    "Photography can capture moments that words cannot express.",
-    "Volunteering in the community gives me a sense of purpose."
+    "Cooking is a fun activity for me during weekends.",
+    "Traveling opens up new perspectives and experiences.",
+    "My favorite season is autumn because of the colors.",
+    "I like to listen to music while I work on projects.",
+    "Exercising regularly helps me stay healthy and fit.",
+    "Learning a new language can be challenging but rewarding.",
+    "Spending time with family creates lasting memories and bonds.",
+    "Volunteering in my community has taught me the value of giving back."
   ],
   "interviewScenarios": [
     {
-      "topic": "旅行经历",
+      "topic": "旅行体验",
       "intro": "You have agreed to take part in a research study about travel experiences.",
       "questions": [
-        "Q1: Can you share a memorable travel experience you had?",
-        "Q2: What challenges did you face while traveling?",
+        "Q1: Can you share a memorable travel experience you have had?",
+        "Q2: What challenges did you face while planning that trip?",
         "Q3: How do you feel travel impacts personal growth?",
         "Q4: What advice would you give someone planning their first trip?"
       ]
     },
     {
-      "topic": "阅读习惯",
-      "intro": "You have agreed to take part in a research study about reading habits.",
+      "topic": "文化活动",
+      "intro": "You have agreed to take part in a research study about cultural events.",
       "questions": [
-        "Q1: What types of books do you enjoy reading?",
-        "Q2: Have you ever struggled to find time to read?",
-        "Q3: Why do you think reading is important for everyone?",
-        "Q4: What tips would you give to someone trying to read more?"
+        "Q1: What cultural events do you enjoy attending?",
+        "Q2: Have you faced any difficulties participating in these events?",
+        "Q3: In your opinion, why are cultural events important for communities?",
+        "Q4: What recommendations do you have for someone attending a cultural event for the first time?"
       ]
     },
     {
-      "topic": "运动习惯",
-      "intro": "You have agreed to take part in a research study about exercise habits.",
+      "topic": "健康饮食",
+      "intro": "You have agreed to take part in a research study about healthy eating habits.",
       "questions": [
-        "Q1: What types of exercise do you enjoy the most?",
-        "Q2: Have you encountered any obstacles in maintaining your routine?",
-        "Q3: In your opinion, what are the benefits of regular exercise?",
-        "Q4: What recommendations do you have for staying motivated to exercise?"
+        "Q1: Can you describe your typical eating habits?",
+        "Q2: What challenges do you encounter when trying to eat healthy?",
+        "Q3: How do you think healthy eating affects overall well-being?",
+        "Q4: What tips would you give someone wanting to improve their diet?"
       ]
     }
   ]

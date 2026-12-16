@@ -11390,5 +11390,29 @@
     "zh": "智人",
     "ex": "Homo sapiens is the species name for modern humans, characterized by advanced cognitive abilities.",
     "cat": "📰 每日新詞：anthropology"
+  },
+  {
+    "word": "conservationist",
+    "pos": "n.",
+    "root": "conserve-保護 + -ist人",
+    "zh": "保護主義者",
+    "ex": "A conservationist advocates for the protection of natural resources.",
+    "cat": "📰 每日新詞：environmental science"
+  },
+  {
+    "word": "carbon offset",
+    "pos": "n.",
+    "root": "carbon-碳 + offset抵消",
+    "zh": "碳抵消",
+    "ex": "Purchasing carbon offsets can help mitigate an individual's environmental impact.",
+    "cat": "📰 每日新詞：environmental science"
+  },
+  {
+    "word": "carbon cycle",
+    "pos": "n.",
+    "root": "carbon-碳 + cycle循環",
+    "zh": "碳循環",
+    "ex": "The carbon cycle is essential for regulating Earth's climate.",
+    "cat": "📰 每日新詞：environmental science"
   }
 ]

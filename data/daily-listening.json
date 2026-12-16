@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time is the meeting today?",
+      "q": "What time is the seminar?",
       "options": [
-        "At 2 PM.",
-        "Yes, I'm ready.",
-        "In the library.",
-        "I'll check my email."
+        "At 3 PM",
+        "In the library",
+        "Next week",
+        "I don’t know"
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, have you heard about the new art exhibit opening? \nAdvisor: Yes, I think it's opening this weekend. Are you planning to go? \nStudent: Definitely! I heard it features some local artists. \nAdvisor: That's right. It's a great opportunity to support them.",
+    "transcript": "Student: Have you seen the schedule for the environmental science seminar?\nAdvisor: Yes, it's posted on the department bulletin board.\nStudent: What time is it?\nAdvisor: It's at 3 PM this Friday."
+  },
+  "questions": [
+    {
+      "q": "What is the main topic of the seminar?",
+      "options": [
+        "Environmental science",
+        "Data analysis",
+        "Historical studies",
+        "Literature review"
+      ],
+      "correctIndex": 0,
+      "explain": "這個研討會的主要主題是環境科學。"
+    },
+    {
+      "q": "Where can the schedule be found?",
+      "options": [
+        "Online",
+        "In the library",
+        "Department bulletin board",
+        "Student center"
+      ],
+      "correctIndex": 2,
+      "explain": "時間表可以在系上的公告欄找到。"
+    }
+  ],
+  "announcement": {
+    "transcript": "Attention all students: The campus bookstore will be holding a special sale on textbooks this weekend. Discounts of up to 30% will apply. Make sure to bring your student ID for verification.",
     "questions": [
       {
-        "q": "What is the main topic of the conversation?",
+        "q": "What is the event happening this weekend?",
         "options": [
-          "A new exhibit opening",
-          "A local artist",
-          "An art class",
-          "A student project"
+          "Textbook sale",
+          "Sports event",
+          "Career fair",
+          "Graduation ceremony"
         ],
         "correctIndex": 0,
-        "explain": "主要話題是新展覽的開幕。"
+        "explain": "這個週末正在舉行教科書的特賣會。"
       },
       {
-        "q": "What does the advisor think about the exhibit?",
+        "q": "What do students need to bring?",
         "options": [
-          "It's not worth attending.",
-          "It's a good opportunity.",
-          "It's too far away.",
-          "It's only for students."
+          "Cash",
+          "Student ID",
+          "A friend",
+          "A list of books"
         ],
         "correctIndex": 1,
-        "explain": "顧問認為這是一個很好的機會。"
-      }
-    ]
-  },
-  "announcement": {
-    "transcript": "Attention students! The annual science fair will take place this Friday in the main auditorium. All students are encouraged to participate and showcase their projects. Prizes will be awarded for the best projects. Please sign up at the science department office by Thursday evening.",
-    "questions": [
-      {
-        "q": "When is the science fair scheduled?",
-        "options": [
-          "This Saturday",
-          "This Friday",
-          "Next Friday",
-          "Next Saturday"
-        ],
-        "correctIndex": 1,
-        "explain": "科學展覽定於這個星期五進行。"
-      },
-      {
-        "q": "Where will the science fair be held?",
-        "options": [
-          "In the library",
-          "In the main auditorium",
-          "At the gym",
-          "Outside campus"
-        ],
-        "correctIndex": 1,
-        "explain": "科學展覽將在主要禮堂舉行。"
+        "explain": "學生需要帶學生證來驗證身份。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, let's discuss the concept of sustainability in urban development. Sustainability refers to meeting the needs of the present without compromising the ability of future generations to meet their own needs. In urban areas, this means creating environmentally friendly buildings, promoting public transportation, and ensuring access to green spaces. Effective sustainability practices not only reduce pollution but also enhance the quality of life. By integrating sustainable practices, cities can thrive economically while being mindful of their ecological footprints. This balance is essential as urban populations continue to grow rapidly.",
+    "transcript": "Today, I want to discuss the concept of biodiversity. Biodiversity refers to the variety of life in a particular habitat or ecosystem. It includes the different species of plants, animals, and microorganisms, as well as the genetic diversity within those species. Biodiversity is crucial for the resilience of ecosystems, providing essential services such as pollination, nutrient cycling, and climate regulation. The loss of biodiversity can lead to ecosystem collapse, affecting food security and human health. Therefore, conservation efforts are vital to protect and sustain biodiversity for future generations.",
     "questions": [
       {
-        "q": "What is the main idea of the talk?",
+        "q": "What does biodiversity refer to?",
         "options": [
-          "Importance of urban design",
-          "Definition of sustainability",
-          "Impact of pollution",
-          "Growth of urban populations"
+          "Variety of life",
+          "Types of ecosystems",
+          "Animal behavior",
+          "Plant growth"
         ],
-        "correctIndex": 1,
-        "explain": "這次講座的主要思想是可持續性的定義。"
+        "correctIndex": 0,
+        "explain": "生物多樣性指的是特定棲息地或生態系統中的生命多樣性。"
       },
       {
-        "q": "Which of the following is NOT discussed as a sustainability practice?",
+        "q": "Why is biodiversity important?",
         "options": [
-          "Public transportation",
-          "Green spaces",
-          "Industrial development",
-          "Eco-friendly buildings"
+          "For aesthetic value",
+          "For economic growth",
+          "For ecosystem resilience",
+          "For human entertainment"
         ],
         "correctIndex": 2,
-        "explain": "工業發展並未被討論為可持續性做法。"
+        "explain": "生物多樣性對生態系統的韌性至關重要。"
       },
       {
-        "q": "How does sustainability benefit urban areas?",
+        "q": "What can loss of biodiversity lead to?",
         "options": [
-          "By increasing pollution",
-          "By limiting transportation options",
-          "By improving quality of life",
-          "By reducing green spaces"
-        ],
-        "correctIndex": 2,
-        "explain": "可持續性通過改善生活質量來使城市受益。"
-      },
-      {
-        "q": "What challenge does urban development face?",
-        "options": [
-          "Population decline",
-          "Fast urban population growth",
-          "Decrease in building materials",
-          "Less interest in public transportation"
+          "More species",
+          "Ecosystem collapse",
+          "Increased pollution",
+          "Faster growth"
         ],
         "correctIndex": 1,
-        "explain": "城市發展面臨的挑戰是快速增長的城市人口。"
+        "explain": "生物多樣性的喪失可能導致生態系統崩潰。"
+      },
+      {
+        "q": "What is essential for the protection of biodiversity?",
+        "options": [
+          "Urban development",
+          "Conservation efforts",
+          "Increased farming",
+          "Mining activities"
+        ],
+        "correctIndex": 1,
+        "explain": "保護生物多樣性至關重要的是要進行保護工作。"
       }
     ]
   }

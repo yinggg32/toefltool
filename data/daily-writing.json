@@ -4,129 +4,124 @@
       "words": [
         "the",
         "students",
-        "completed",
-        "their",
-        "assignments",
-        "before",
+        "during",
         "the",
-        "deadline"
+        "presentation",
+        "were",
+        "very",
+        "engaged"
       ],
-      "display": "The students completed their assignments before the deadline."
+      "display": "The students during the presentation were very engaged."
     },
     {
       "words": [
-        "the",
-        "bookstore",
-        "has",
-        "many",
-        "different",
-        "types",
-        "of",
-        "books"
+        "climate",
+        "change",
+        "is",
+        "a",
+        "significant",
+        "issue",
+        "facing",
+        "humanity"
       ],
-      "display": "The bookstore has many different types of books."
-    },
-    {
-      "words": [
-        "she",
-        "decided",
-        "to",
-        "apply",
-        "for",
-        "the",
-        "internship",
-        "position"
-      ],
-      "display": "She decided to apply for the internship position."
+      "display": "Climate change is a significant issue facing humanity."
     },
     {
       "words": [
         "the",
         "research",
         "team",
-        "is",
-        "conducting",
-        "a",
-        "study",
-        "on",
-        "climate",
-        "change"
+        "presented",
+        "their",
+        "findings",
+        "at",
+        "the",
+        "conference"
       ],
-      "display": "The research team is conducting a study on climate change."
+      "display": "The research team presented their findings at the conference."
     },
     {
       "words": [
-        "they",
-        "visited",
-        "the",
-        "museum",
-        "to",
-        "learn",
-        "about",
-        "art",
-        "history"
+        "reading",
+        "is",
+        "a",
+        "valuable",
+        "skill",
+        "that",
+        "enhances",
+        "knowledge"
       ],
-      "display": "They visited the museum to learn about art history."
+      "display": "Reading is a valuable skill that enhances knowledge."
     },
     {
       "words": [
         "the",
         "professor",
-        "gave",
-        "a",
-        "lecture",
-        "on",
-        "the",
-        "importance",
-        "of",
-        "ethics"
-      ],
-      "display": "The professor gave a lecture on the importance of ethics."
-    },
-    {
-      "words": [
+        "encouraged",
         "students",
-        "should",
+        "to",
         "participate",
         "in",
-        "group",
-        "discussions",
-        "to",
-        "enhance",
-        "learning"
+        "discussions"
       ],
-      "display": "Students should participate in group discussions to enhance learning."
+      "display": "The professor encouraged students to participate in discussions."
+    },
+    {
+      "words": [
+        "technology",
+        "has",
+        "revolutionized",
+        "the",
+        "way",
+        "we",
+        "communicate",
+        "today"
+      ],
+      "display": "Technology has revolutionized the way we communicate today."
     },
     {
       "words": [
         "the",
-        "university",
+        "library",
         "offers",
         "a",
         "variety",
         "of",
-        "courses",
-        "in",
-        "different",
-        "fields"
+        "resources",
+        "for",
+        "students"
       ],
-      "display": "The university offers a variety of courses in different fields."
+      "display": "The library offers a variety of resources for students."
+    },
+    {
+      "words": [
+        "volunteering",
+        "can",
+        "provide",
+        "valuable",
+        "experience",
+        "and",
+        "help",
+        "the",
+        "community"
+      ],
+      "display": "Volunteering can provide valuable experience and help the community."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，請求延長論文提交的截止日期。",
-    "寄信給宿舍管理，詢問搬入的具體日期和流程。",
-    "寄信給圖書館，反映書籍損壞的情況並請求修復。",
-    "寄信給社團負責人，請求參加即將舉行的會議。",
-    "寄信給客服，詢問有關退款的進度。",
-    "寄信給學校輔導員，尋求學業上的建議。"
+    "寄信給教授，請假因病無法參加課程，詢問補課事宜。",
+    "寄信給宿舍辦公室，請求更換房間的原因。",
+    "寄信給圖書館，詢問書籍的借閱期限和續借政策。",
+    "寄信給社團，報名參加即將舉行的活動。",
+    "寄信給客服，反映購買產品的質量問題，請求退款。",
+    "寄信給學校行政，詢問申請獎學金的條件與流程。"
   ],
   "discussionPrompts": [
-    "教授問：「你認為科技對社會的影響是正面還是負面？」",
-    "教授問：「環境保護與經濟發展之間的衝突應如何解決？」",
-    "教授問：「在全球化的背景下，文化多樣性是否仍然重要？」",
-    "教授問：「社會媒體對人際關係的影響是好是壞？」",
-    "教授問：「學生應該如何平衡學業與個人生活？」",
-    "教授問：「現代教育應該如何應對快速變化的就業市場？」"
+    "教授問：「你認為科技對教育的影響是正面還是負面？」",
+    "教授問：「社交媒體是否促進了人際關係的發展？」",
+    "教授問：「氣候變遷的主要責任應該由誰承擔？」",
+    "教授問：「多元文化在當今社會中有何重要性？」",
+    "教授問：「全球化對本地文化的影響有多大？」",
+    "教授問：「怎樣才能有效解決貧困問題？」"
   ]
 }

@@ -2,97 +2,95 @@
   "cloze": {
     "segments": [
       {
-        "text": "The theory of relativity, proposed by Albert Einstein, fundamentally changed our understanding of space and time. It introduces the concept that objects moving at high speeds experience time differently compared to stationary objects. This means that as an object approaches the speed of light, time slows down for it relative to an observer. The famous equation E=mc² indicates that energy and mass are interchangeable; a small amount of mass can be converted into a large amount of energy. This underpins many modern technologies, including nuclear power and GPS, where adjustments must be made for the effects of gravitation and speed on time."
+        "text": "The phenomenon of photosynthesis is crucial for life on Earth. It occurs in ",
+        "blank": "plant"
       },
       {
-        "blank": "elati",
-        "text": "...notion of relativity..."
+        "text": " cells and is responsible for converting sunlight into chemical energy. During this process, carbon dioxide and water are transformed into glucose and oxygen. The basic equation for photosynthesis can be summarized as follows: carbon dioxide plus water, in the presence of sunlight, yields glucose and oxygen. This not only provides energy for the plants themselves but also serves as a fundamental ",
+        "blank": "source"
       },
       {
-        "text": "The consequences of Einstein's theory have been observed in various experiments, such as those involving atomic clocks placed on fast-moving jets. These experiments confirm that time dilation occurs as predicted. Understanding relativity is crucial for advancements in theoretical physics and our comprehension of the universe."
+        "text": " of food for other living organisms. Through photosynthesis, plants also play a significant role in maintaining atmospheric oxygen levels. Furthermore, various environmental factors, such as light intensity and temperature, can affect the efficiency of the photosynthetic process. Understanding photosynthesis is essential for ",
+        "blank": "address"
       },
       {
-        "blank": "vity",
-        "text": "...and general relat..."
-      },
-      {
-        "text": "This theory challenges our intuitive perceptions and reveals the complex nature of reality."
+        "text": "ing global challenges such as food security and climate change."
       }
     ]
   },
   "academic": {
-    "passage": "The theory of relativity revolutionized physics by merging space and time into a single continuum. Einstein's insights into the behavior of light and gravity have profound implications in various scientific fields, including cosmology and quantum mechanics. The principle of equivalence asserts that gravitational and inertial forces are locally indistinguishable, leading to significant advancements in our understanding of the universe's structure and dynamics. This theory continues to inspire research and technological innovations.",
+    "passage": "Photosynthesis is a vital process that allows plants to convert sunlight into energy. This transformation takes place in chloroplasts, where carbon dioxide and water are used to produce glucose and oxygen. The process not only sustains plant life but also supports the entire food web, as many organisms depend on plants for nourishment. Additionally, photosynthesis contributes to the regulation of atmospheric gases, playing a key role in climate balance.",
     "questions": [
       {
         "q": "What is the main idea of the passage?",
         "options": [
-          "The theory of relativity has changed our understanding of physics.",
-          "Einstein was a key figure in the development of quantum mechanics.",
-          "Gravity and light behave the same way according to relativity.",
-          "Cosmology relies heavily on classical physics."
+          "Photosynthesis is essential for life on Earth.",
+          "Plants are primarily responsible for carbon dioxide production.",
+          "Chloroplasts are the main site of energy consumption.",
+          "Oxygen levels are unaffected by photosynthesis."
         ],
         "correctIndex": 0,
-        "explain": "這段文字的主要觀點是相對論如何改變了我們對物理學的理解。"
+        "explain": "這段文字的主旨在於強調光合作用對地球生命的重要性。"
       },
       {
-        "q": "Which field is NOT mentioned as being influenced by relativity?",
+        "q": "Which product is a result of photosynthesis?",
         "options": [
-          "Cosmology",
-          "Quantum mechanics",
-          "Classical mechanics",
-          "Physics"
+          "Carbon dioxide",
+          "Glucose",
+          "Nitrogen",
+          "Water"
         ],
-        "correctIndex": 2,
-        "explain": "這段文字中沒有提到古典力學受到相對論的影響。"
+        "correctIndex": 1,
+        "explain": "光合作用的產物之一是葡萄糖。"
       },
       {
-        "q": "What can be inferred about Einstein's theory?",
+        "q": "What can be inferred about the role of photosynthesis in food webs?",
         "options": [
-          "It has no practical applications.",
-          "It is primarily historical.",
-          "It challenges common perceptions.",
-          "It is universally accepted without debate."
+          "It limits plant growth.",
+          "It is the foundation for other organisms' diets.",
+          "It has no impact on food webs.",
+          "It only benefits herbivores."
         ],
-        "correctIndex": 2,
-        "explain": "這個推論可以從相對論挑戰我們的直觀理解這一點得出。"
+        "correctIndex": 1,
+        "explain": "可以推測光合作用對食物網的影響是正面的，因為許多生物依賴植物作為食物來源。"
       },
       {
-        "q": "What does the term 'equivalence' refer to in the context of the passage?",
+        "q": "What does the term 'chloroplasts' refer to in the context of the passage?",
         "options": [
-          "The indistinguishability of gravitational and inertial forces.",
-          "The similarity between classical and modern physics.",
-          "The relationship between mass and energy.",
-          "The concept of time in physics."
+          "A type of plant",
+          "Cell parts responsible for photosynthesis",
+          "A process of energy release",
+          "An atmospheric gas"
         ],
-        "correctIndex": 0,
-        "explain": "在這段文字中，'equivalence'指的是引力和慣性力在局部上是無法區分的。"
+        "correctIndex": 1,
+        "explain": "在這段文字中，'葉綠體'指的是負責進行光合作用的細胞部分。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The university library will be hosting a special event this Friday from 2 PM to 5 PM. Join us for a workshop on effective research strategies. Refreshments will be provided. Don't miss the opportunity to enhance your academic skills!",
+    "passage": "Attention all students! The library will be closed for maintenance on Saturday from 10 AM to 4 PM. Please plan your visits accordingly and make sure to return any books before the closure. We apologize for any inconvenience this may cause.",
     "questions": [
       {
-        "q": "What is the date and time of the library event?",
+        "q": "When will the library be closed?",
         "options": [
-          "This Thursday from 1 PM to 3 PM.",
-          "This Friday from 2 PM to 5 PM.",
-          "Next Monday from 3 PM to 6 PM.",
-          "This Wednesday from 4 PM to 7 PM."
-        ],
-        "correctIndex": 1,
-        "explain": "正確的日期和時間是本週五的下午2點到5點。"
-      },
-      {
-        "q": "What will be offered at the event?",
-        "options": [
-          "Free textbooks",
-          "Workshops on academic writing",
-          "A workshop on research strategies",
-          "Online research tools"
+          "Friday evening",
+          "Saturday morning",
+          "Saturday afternoon",
+          "Sunday all day"
         ],
         "correctIndex": 2,
-        "explain": "這個活動將舉辦一個關於有效研究策略的研討會。"
+        "explain": "圖書館將於星期六下午四點關閉，因此選擇三是正確的。"
+      },
+      {
+        "q": "What should students do before the library closure?",
+        "options": [
+          "Borrow new books",
+          "Return any books",
+          "Study in the library",
+          "Attend a workshop"
+        ],
+        "correctIndex": 1,
+        "explain": "在圖書館關閉之前，學生應該歸還書籍。"
       }
     ]
   }
