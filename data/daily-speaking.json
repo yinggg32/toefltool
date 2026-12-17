@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "The sun is shining brightly today.",
-    "I enjoy reading books in my free time.",
-    "Cooking is a fun activity for me during weekends.",
-    "Traveling opens up new perspectives and experiences.",
+    "I love to read books every night.",
     "My favorite season is autumn because of the colors.",
-    "I like to listen to music while I work on projects.",
-    "Exercising regularly helps me stay healthy and fit.",
+    "I enjoy cooking new recipes on the weekends.",
+    "Traveling to different countries is always exciting for me.",
+    "I usually go for a walk in the evening to relax.",
     "Learning a new language can be challenging but rewarding.",
-    "Spending time with family creates lasting memories and bonds.",
-    "Volunteering in my community has taught me the value of giving back."
+    "I often listen to music while studying to stay focused.",
+    "Volunteering at local shelters has taught me a lot about compassion.",
+    "I prefer to spend my weekends outdoors, hiking or biking with friends.",
+    "Finding a balance between work and personal life is essential for happiness."
   ],
   "interviewScenarios": [
     {
-      "topic": "旅行体验",
-      "intro": "You have agreed to take part in a research study about travel experiences.",
+      "topic": "環境保護",
+      "intro": "You have agreed to take part in a research study about environmental protection.",
       "questions": [
-        "Q1: Can you share a memorable travel experience you have had?",
-        "Q2: What challenges did you face while planning that trip?",
-        "Q3: How do you feel travel impacts personal growth?",
-        "Q4: What advice would you give someone planning their first trip?"
+        "Q1: Can you share a personal experience related to environmental protection?",
+        "Q2: What challenges have you faced in trying to protect the environment?",
+        "Q3: What is your opinion on the importance of individual actions in environmental conservation?",
+        "Q4: What advice would you give others to help them contribute to environmental protection?"
       ]
     },
     {
-      "topic": "文化活动",
-      "intro": "You have agreed to take part in a research study about cultural events.",
+      "topic": "運動習慣",
+      "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
-        "Q1: What cultural events do you enjoy attending?",
-        "Q2: Have you faced any difficulties participating in these events?",
-        "Q3: In your opinion, why are cultural events important for communities?",
-        "Q4: What recommendations do you have for someone attending a cultural event for the first time?"
+        "Q1: Can you describe your personal routine for exercising?",
+        "Q2: What obstacles do you encounter when trying to maintain your exercise routine?",
+        "Q3: How important do you think regular exercise is for overall health?",
+        "Q4: What tips would you offer someone who wants to start exercising more regularly?"
       ]
     },
     {
-      "topic": "健康饮食",
-      "intro": "You have agreed to take part in a research study about healthy eating habits.",
+      "topic": "職業目標",
+      "intro": "You have agreed to take part in a research study about career goals.",
       "questions": [
-        "Q1: Can you describe your typical eating habits?",
-        "Q2: What challenges do you encounter when trying to eat healthy?",
-        "Q3: How do you think healthy eating affects overall well-being?",
-        "Q4: What tips would you give someone wanting to improve their diet?"
+        "Q1: What are some personal experiences that shaped your career goals?",
+        "Q2: What challenges have you faced in pursuing your career aspirations?",
+        "Q3: How do you feel about the importance of setting clear career goals?",
+        "Q4: What advice would you give to someone who is unsure about their career path?"
       ]
     }
   ]

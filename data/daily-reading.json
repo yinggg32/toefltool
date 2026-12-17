@@ -2,95 +2,107 @@
   "cloze": {
     "segments": [
       {
-        "text": "The phenomenon of photosynthesis is crucial for life on Earth. It occurs in ",
-        "blank": "plant"
+        "text": "The phenomenon of e"
       },
       {
-        "text": " cells and is responsible for converting sunlight into chemical energy. During this process, carbon dioxide and water are transformed into glucose and oxygen. The basic equation for photosynthesis can be summarized as follows: carbon dioxide plus water, in the presence of sunlight, yields glucose and oxygen. This not only provides energy for the plants themselves but also serves as a fundamental ",
-        "blank": "source"
+        "blank": "co"
       },
       {
-        "text": " of food for other living organisms. Through photosynthesis, plants also play a significant role in maintaining atmospheric oxygen levels. Furthermore, various environmental factors, such as light intensity and temperature, can affect the efficiency of the photosynthetic process. Understanding photosynthesis is essential for ",
-        "blank": "address"
+        "text": "systems plays a crucial role in maintaining the balance of natural ecosystems. An e"
       },
       {
-        "text": "ing global challenges such as food security and climate change."
+        "blank": "colog"
+      },
+      {
+        "text": "ical study focuses on the interactions between organisms and their environment. Understanding these relationships can help scientists address issues such as habitat loss and environmental degradation. The concept of b"
+      },
+      {
+        "blank": "iodivers"
+      },
+      {
+        "text": "ity is foundational in ecology, reflecting the variety of life forms within a given ecosystem. An increase in biodiversity often leads to a more resilient system, capable of withstanding changes and disturbances. Moreover, it is essential to investigate the impact of human activities on the e"
+      },
+      {
+        "blank": "nviro"
+      },
+      {
+        "text": "nment to devise sustainable practices that protect our natural resources."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is a vital process that allows plants to convert sunlight into energy. This transformation takes place in chloroplasts, where carbon dioxide and water are used to produce glucose and oxygen. The process not only sustains plant life but also supports the entire food web, as many organisms depend on plants for nourishment. Additionally, photosynthesis contributes to the regulation of atmospheric gases, playing a key role in climate balance.",
+    "passage": "Ecology is the branch of biology that studies interactions among organisms and their environment. This field emphasizes the importance of biodiversity, which refers to the variety of species within a habitat. High biodiversity enhances ecosystem productivity and stability. Ecologists investigate relationships between species and their environments to understand how ecosystems function. The findings can inform conservation efforts and guide sustainable practices, ensuring that natural resources are preserved for future generations.",
     "questions": [
       {
-        "q": "What is the main idea of the passage?",
+        "q": "What is the main focus of ecology according to the passage?",
         "options": [
-          "Photosynthesis is essential for life on Earth.",
-          "Plants are primarily responsible for carbon dioxide production.",
-          "Chloroplasts are the main site of energy consumption.",
-          "Oxygen levels are unaffected by photosynthesis."
+          "Interactions among organisms and their environment",
+          "Study of genetic variations",
+          "Effects of climate change on species",
+          "Evolution of species over time"
         ],
         "correctIndex": 0,
-        "explain": "這段文字的主旨在於強調光合作用對地球生命的重要性。"
+        "explain": "生態學的主要焦點是研究有機體與其環境之間的互動。"
       },
       {
-        "q": "Which product is a result of photosynthesis?",
+        "q": "What does biodiversity refer to?",
         "options": [
-          "Carbon dioxide",
-          "Glucose",
-          "Nitrogen",
-          "Water"
+          "The number of ecosystems",
+          "The variety of species within a habitat",
+          "The abundance of individual organisms",
+          "The genetic differences within a species"
         ],
         "correctIndex": 1,
-        "explain": "光合作用的產物之一是葡萄糖。"
+        "explain": "生物多樣性是指一個棲息地內物種的多樣性。"
       },
       {
-        "q": "What can be inferred about the role of photosynthesis in food webs?",
+        "q": "What can high biodiversity contribute to, as mentioned in the passage?",
         "options": [
-          "It limits plant growth.",
-          "It is the foundation for other organisms' diets.",
-          "It has no impact on food webs.",
-          "It only benefits herbivores."
+          "Higher competition among species",
+          "Decreased ecosystem stability",
+          "Increased ecosystem productivity",
+          "Lower genetic variation"
         ],
-        "correctIndex": 1,
-        "explain": "可以推測光合作用對食物網的影響是正面的，因為許多生物依賴植物作為食物來源。"
+        "correctIndex": 2,
+        "explain": "生物多樣性高可提升生態系統的生產力。"
       },
       {
-        "q": "What does the term 'chloroplasts' refer to in the context of the passage?",
+        "q": "What does the term 'conservation efforts' most likely refer to?",
         "options": [
-          "A type of plant",
-          "Cell parts responsible for photosynthesis",
-          "A process of energy release",
-          "An atmospheric gas"
+          "Protecting natural resources",
+          "Studying genetic variations",
+          "Reducing technological impacts",
+          "Increasing species diversity"
         ],
-        "correctIndex": 1,
-        "explain": "在這段文字中，'葉綠體'指的是負責進行光合作用的細胞部分。"
+        "correctIndex": 0,
+        "explain": "保護自然資源的努力被稱為保護工作。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention all students! The library will be closed for maintenance on Saturday from 10 AM to 4 PM. Please plan your visits accordingly and make sure to return any books before the closure. We apologize for any inconvenience this may cause.",
+    "passage": "Attention students: The campus library will be closed for maintenance this weekend. Please plan your study time accordingly and ensure that all materials are returned by Friday. We apologize for any inconvenience caused.",
     "questions": [
       {
-        "q": "When will the library be closed?",
+        "q": "When will the campus library be closed?",
         "options": [
-          "Friday evening",
-          "Saturday morning",
-          "Saturday afternoon",
-          "Sunday all day"
+          "This weekend",
+          "Next weekend",
+          "Friday",
+          "Tomorrow"
         ],
-        "correctIndex": 2,
-        "explain": "圖書館將於星期六下午四點關閉，因此選擇三是正確的。"
+        "correctIndex": 0,
+        "explain": "校園圖書館將在本週末關閉。"
       },
       {
-        "q": "What should students do before the library closure?",
+        "q": "What should students do with their materials?",
         "options": [
-          "Borrow new books",
-          "Return any books",
-          "Study in the library",
-          "Attend a workshop"
+          "Take them home",
+          "Return them by Friday",
+          "Donate them",
+          "Leave them in the library"
         ],
         "correctIndex": 1,
-        "explain": "在圖書館關閉之前，學生應該歸還書籍。"
+        "explain": "學生應在星期五之前歸還他們的材料。"
       }
     ]
   }

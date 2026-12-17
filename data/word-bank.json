@@ -11414,5 +11414,21 @@
     "zh": "碳循環",
     "ex": "The carbon cycle is essential for regulating Earth's climate.",
     "cat": "📰 每日新詞：environmental science"
+  },
+  {
+    "word": "relationship",
+    "pos": "n.",
+    "root": "re- (again) + lation (to carry)",
+    "zh": "關係",
+    "ex": "The relationship between inflation and unemployment is a key focus in macroeconomics.",
+    "cat": "📰 每日新詞：economics"
+  },
+  {
+    "word": "cycle",
+    "pos": "n.",
+    "root": "cyclus (circle)",
+    "zh": "循環",
+    "ex": "Economic cycles include periods of expansion and contraction.",
+    "cat": "📰 每日新詞：economics"
   }
 ]

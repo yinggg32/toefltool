@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time is the seminar?",
+      "q": "How did your exam go?",
       "options": [
-        "At 3 PM",
-        "In the library",
-        "Next week",
-        "I don’t know"
+        "It went really well!",
+        "I forgot to study.",
+        "I don't want to talk about it.",
+        "It was harder than I expected."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Have you seen the schedule for the environmental science seminar?\nAdvisor: Yes, it's posted on the department bulletin board.\nStudent: What time is it?\nAdvisor: It's at 3 PM this Friday."
-  },
-  "questions": [
-    {
-      "q": "What is the main topic of the seminar?",
-      "options": [
-        "Environmental science",
-        "Data analysis",
-        "Historical studies",
-        "Literature review"
-      ],
-      "correctIndex": 0,
-      "explain": "這個研討會的主要主題是環境科學。"
-    },
-    {
-      "q": "Where can the schedule be found?",
-      "options": [
-        "Online",
-        "In the library",
-        "Department bulletin board",
-        "Student center"
-      ],
-      "correctIndex": 2,
-      "explain": "時間表可以在系上的公告欄找到。"
-    }
-  ],
-  "announcement": {
-    "transcript": "Attention all students: The campus bookstore will be holding a special sale on textbooks this weekend. Discounts of up to 30% will apply. Make sure to bring your student ID for verification.",
+    "transcript": "Student: Hey, did you get the results for the biology exam?\nAdvisor: Yes, I did. How do you feel about it?\nStudent: I think I did okay, but I’m not sure about a couple of questions.\nAdvisor: That’s understandable. Do you need any help with the material?",
     "questions": [
       {
-        "q": "What is the event happening this weekend?",
+        "q": "What does the student think about their exam results?",
         "options": [
-          "Textbook sale",
-          "Sports event",
-          "Career fair",
-          "Graduation ceremony"
-        ],
-        "correctIndex": 0,
-        "explain": "這個週末正在舉行教科書的特賣會。"
-      },
-      {
-        "q": "What do students need to bring?",
-        "options": [
-          "Cash",
-          "Student ID",
-          "A friend",
-          "A list of books"
+          "They did poorly.",
+          "They are uncertain.",
+          "They did very well.",
+          "They are not worried."
         ],
         "correctIndex": 1,
-        "explain": "學生需要帶學生證來驗證身份。"
+        "explain": "學生對考試結果感到不確定。"
+      },
+      {
+        "q": "What does the advisor offer to do?",
+        "options": [
+          "Help with exam preparation.",
+          "Review exam questions.",
+          "Discuss biology concepts.",
+          "Provide study materials."
+        ],
+        "correctIndex": 0,
+        "explain": "顧問提供幫助準備考試。"
+      }
+    ]
+  },
+  "announcement": {
+    "transcript": "Attention students! There will be a guest speaker series this Thursday at 5 PM in the main auditorium. Our guest will be an environmental scientist discussing sustainability practices. Don’t miss this opportunity to learn more about how we can help the planet!",
+    "questions": [
+      {
+        "q": "What is the topic of the guest speaker's talk?",
+        "options": [
+          "Climate change impacts.",
+          "Sustainability practices.",
+          "Renewable energy sources.",
+          "Wildlife conservation."
+        ],
+        "correctIndex": 1,
+        "explain": "嘉賓演講的主題是可持續實踐。"
+      },
+      {
+        "q": "When will the guest speaker series take place?",
+        "options": [
+          "This Wednesday at noon.",
+          "Next Friday at 4 PM.",
+          "This Thursday at 5 PM.",
+          "Next Thursday at 6 PM."
+        ],
+        "correctIndex": 2,
+        "explain": "嘉賓演講系列將在本週四下午五點舉行。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, I want to discuss the concept of biodiversity. Biodiversity refers to the variety of life in a particular habitat or ecosystem. It includes the different species of plants, animals, and microorganisms, as well as the genetic diversity within those species. Biodiversity is crucial for the resilience of ecosystems, providing essential services such as pollination, nutrient cycling, and climate regulation. The loss of biodiversity can lead to ecosystem collapse, affecting food security and human health. Therefore, conservation efforts are vital to protect and sustain biodiversity for future generations.",
+    "transcript": "Today, we will discuss the concept of cultural relativism. Cultural relativism is the idea that a person's beliefs and activities should be understood based on that person's own culture, rather than be judged against the criteria of another culture. This perspective encourages us to appreciate diversity and recognize that what might seem unusual to one culture may be perfectly normal in another. For example, certain eating habits or family structures can vary significantly between cultures. By understanding cultural relativism, we can foster better communication and reduce ethnocentric attitudes, which often lead to misunderstandings in a multicultural world.",
     "questions": [
       {
-        "q": "What does biodiversity refer to?",
+        "q": "What is cultural relativism?",
         "options": [
-          "Variety of life",
-          "Types of ecosystems",
-          "Animal behavior",
-          "Plant growth"
+          "Judging cultures by one's own standards.",
+          "Understanding beliefs within their cultural context.",
+          "Promoting a single culture over others.",
+          "Comparing different cultures side by side."
         ],
-        "correctIndex": 0,
-        "explain": "生物多樣性指的是特定棲息地或生態系統中的生命多樣性。"
+        "correctIndex": 1,
+        "explain": "文化相對主義是根據文化背景理解信仰的概念。"
       },
       {
-        "q": "Why is biodiversity important?",
+        "q": "What is one benefit of cultural relativism?",
         "options": [
-          "For aesthetic value",
-          "For economic growth",
-          "For ecosystem resilience",
-          "For human entertainment"
+          "It promotes ethnocentrism.",
+          "It helps in understanding diverse practices.",
+          "It encourages cultural uniformity.",
+          "It simplifies cultural studies."
+        ],
+        "correctIndex": 1,
+        "explain": "文化相對主義有助於理解多樣的文化實踐。"
+      },
+      {
+        "q": "What does the speaker suggest about communication?",
+        "options": [
+          "It's not important in multicultural settings.",
+          "It often leads to conflicts.",
+          "It can be improved with cultural understanding.",
+          "It should focus on commonalities."
         ],
         "correctIndex": 2,
-        "explain": "生物多樣性對生態系統的韌性至關重要。"
+        "explain": "演講者建議文化理解可以改善交流。"
       },
       {
-        "q": "What can loss of biodiversity lead to?",
+        "q": "Which example illustrates cultural relativism?",
         "options": [
-          "More species",
-          "Ecosystem collapse",
-          "Increased pollution",
-          "Faster growth"
+          "Eating with utensils in all cultures.",
+          "Family structures differing across cultures.",
+          "Language as a universal communication tool.",
+          "Fashion trends being the same worldwide."
         ],
         "correctIndex": 1,
-        "explain": "生物多樣性的喪失可能導致生態系統崩潰。"
-      },
-      {
-        "q": "What is essential for the protection of biodiversity?",
-        "options": [
-          "Urban development",
-          "Conservation efforts",
-          "Increased farming",
-          "Mining activities"
-        ],
-        "correctIndex": 1,
-        "explain": "保護生物多樣性至關重要的是要進行保護工作。"
+        "explain": "家庭結構在不同文化中存在差異，這是文化相對主義的例子。"
       }
     ]
   }
