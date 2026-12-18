@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "How did your exam go?",
+      "q": "What time is the meeting today?",
       "options": [
-        "It went really well!",
-        "I forgot to study.",
-        "I don't want to talk about it.",
-        "It was harder than I expected."
+        "At 3 PM",
+        "In the library",
+        "With Professor Smith",
+        "On Thursday"
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you get the results for the biology exam?\nAdvisor: Yes, I did. How do you feel about it?\nStudent: I think I did okay, but I’m not sure about a couple of questions.\nAdvisor: That’s understandable. Do you need any help with the material?",
+    "transcript": "Student: Hi, do you know where the art exhibit is happening?\nAdvisor: Yes, it's in the student union.\nStudent: Thanks! Is it open to everyone?\nAdvisor: Yes, all students and faculty can attend.",
     "questions": [
       {
-        "q": "What does the student think about their exam results?",
+        "q": "Where is the art exhibit?",
         "options": [
-          "They did poorly.",
-          "They are uncertain.",
-          "They did very well.",
-          "They are not worried."
+          "In the library",
+          "In the student union",
+          "At the gym",
+          "In the science hall"
         ],
         "correctIndex": 1,
-        "explain": "學生對考試結果感到不確定。"
+        "explain": "藝術展覽在學生聯合會舉行。"
       },
       {
-        "q": "What does the advisor offer to do?",
+        "q": "Who can attend the exhibit?",
         "options": [
-          "Help with exam preparation.",
-          "Review exam questions.",
-          "Discuss biology concepts.",
-          "Provide study materials."
+          "Only students",
+          "Only faculty",
+          "Everyone",
+          "Only staff"
         ],
-        "correctIndex": 0,
-        "explain": "顧問提供幫助準備考試。"
+        "correctIndex": 2,
+        "explain": "所有學生和教職員都可以參加。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! There will be a guest speaker series this Thursday at 5 PM in the main auditorium. Our guest will be an environmental scientist discussing sustainability practices. Don’t miss this opportunity to learn more about how we can help the planet!",
+    "transcript": "Attention students: The annual Career Fair will be held this Friday from 10 AM to 4 PM in the main hall. Don’t miss the chance to meet potential employers and learn about job opportunities. Bring your resumes and dress professionally!",
     "questions": [
       {
-        "q": "What is the topic of the guest speaker's talk?",
+        "q": "When is the Career Fair?",
         "options": [
-          "Climate change impacts.",
-          "Sustainability practices.",
-          "Renewable energy sources.",
-          "Wildlife conservation."
-        ],
-        "correctIndex": 1,
-        "explain": "嘉賓演講的主題是可持續實踐。"
-      },
-      {
-        "q": "When will the guest speaker series take place?",
-        "options": [
-          "This Wednesday at noon.",
-          "Next Friday at 4 PM.",
-          "This Thursday at 5 PM.",
-          "Next Thursday at 6 PM."
+          "This Monday",
+          "Next Friday",
+          "This Friday",
+          "Tomorrow"
         ],
         "correctIndex": 2,
-        "explain": "嘉賓演講系列將在本週四下午五點舉行。"
+        "explain": "職業博覽會在本週五舉行。"
+      },
+      {
+        "q": "What should students bring?",
+        "options": [
+          "Textbooks",
+          "Resumes",
+          "Lunch",
+          "Cameras"
+        ],
+        "correctIndex": 1,
+        "explain": "學生應該帶上簡歷。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will discuss the concept of cultural relativism. Cultural relativism is the idea that a person's beliefs and activities should be understood based on that person's own culture, rather than be judged against the criteria of another culture. This perspective encourages us to appreciate diversity and recognize that what might seem unusual to one culture may be perfectly normal in another. For example, certain eating habits or family structures can vary significantly between cultures. By understanding cultural relativism, we can foster better communication and reduce ethnocentric attitudes, which often lead to misunderstandings in a multicultural world.",
+    "transcript": "Today, I want to introduce you to the concept of ecological succession. This is the process by which ecosystems change and develop over time. It usually begins with pioneer species, like lichens, that can survive in harsh conditions. As these organisms die, they enrich the soil, allowing more complex plants to grow, which in turn supports a wider variety of wildlife. This gradual process can take hundreds or thousands of years, leading to a mature ecosystem, such as a forest. Understanding this concept is crucial for conservation efforts, as it helps us appreciate the importance of preserving natural habitats.",
     "questions": [
       {
-        "q": "What is cultural relativism?",
+        "q": "What is ecological succession?",
         "options": [
-          "Judging cultures by one's own standards.",
-          "Understanding beliefs within their cultural context.",
-          "Promoting a single culture over others.",
-          "Comparing different cultures side by side."
+          "A type of plant",
+          "The development of ecosystems",
+          "A conservation method",
+          "A weather pattern"
         ],
         "correctIndex": 1,
-        "explain": "文化相對主義是根據文化背景理解信仰的概念。"
+        "explain": "生態演替是生態系統隨著時間變化和發展的過程。"
       },
       {
-        "q": "What is one benefit of cultural relativism?",
+        "q": "What starts the process of succession?",
         "options": [
-          "It promotes ethnocentrism.",
-          "It helps in understanding diverse practices.",
-          "It encourages cultural uniformity.",
-          "It simplifies cultural studies."
+          "Animals",
+          "Pioneer species",
+          "Weather changes",
+          "Human activities"
         ],
         "correctIndex": 1,
-        "explain": "文化相對主義有助於理解多樣的文化實踐。"
+        "explain": "開創物種，像地衣，開始生態演替過程。"
       },
       {
-        "q": "What does the speaker suggest about communication?",
+        "q": "What do pioneer species do?",
         "options": [
-          "It's not important in multicultural settings.",
-          "It often leads to conflicts.",
-          "It can be improved with cultural understanding.",
-          "It should focus on commonalities."
+          "Provide food",
+          "Enrich the soil",
+          "Create shelter",
+          "Control pests"
+        ],
+        "correctIndex": 1,
+        "explain": "開創物種能改善土壤，使其他植物得以生長。"
+      },
+      {
+        "q": "Why is understanding succession important?",
+        "options": [
+          "For studying animals",
+          "For agriculture",
+          "For conservation efforts",
+          "For climate change"
         ],
         "correctIndex": 2,
-        "explain": "演講者建議文化理解可以改善交流。"
-      },
-      {
-        "q": "Which example illustrates cultural relativism?",
-        "options": [
-          "Eating with utensils in all cultures.",
-          "Family structures differing across cultures.",
-          "Language as a universal communication tool.",
-          "Fashion trends being the same worldwide."
-        ],
-        "correctIndex": 1,
-        "explain": "家庭結構在不同文化中存在差異，這是文化相對主義的例子。"
+        "explain": "理解生態演替對保護自然棲息地非常重要。"
       }
     ]
   }

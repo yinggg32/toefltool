@@ -2,107 +2,107 @@
   "cloze": {
     "segments": [
       {
-        "text": "The phenomenon of e"
+        "text": "The concept of an eco"
       },
       {
-        "blank": "co"
+        "blank": "system"
       },
       {
-        "text": "systems plays a crucial role in maintaining the balance of natural ecosystems. An e"
+        "text": "is central to understanding how living organisms interact with their environment. An ecosystem includes biotic factors, such as plants and animals, and abiotic factors like w"
       },
       {
-        "blank": "colog"
+        "blank": "ater"
       },
       {
-        "text": "ical study focuses on the interactions between organisms and their environment. Understanding these relationships can help scientists address issues such as habitat loss and environmental degradation. The concept of b"
+        "text": ". These interactions create complex food webs that illustrate energy flow and nutrient cycling. For example, in a forest ecosystem, trees provide s"
       },
       {
-        "blank": "iodivers"
+        "blank": "helter"
       },
       {
-        "text": "ity is foundational in ecology, reflecting the variety of life forms within a given ecosystem. An increase in biodiversity often leads to a more resilient system, capable of withstanding changes and disturbances. Moreover, it is essential to investigate the impact of human activities on the e"
+        "text": "and food for various species. Moreover, the balance within an ecosystem can be disrupted by external factors such as climate c"
       },
       {
-        "blank": "nviro"
+        "blank": "hange"
       },
       {
-        "text": "nment to devise sustainable practices that protect our natural resources."
+        "text": ", which can lead to habitat loss or species extinction."
       }
     ]
   },
   "academic": {
-    "passage": "Ecology is the branch of biology that studies interactions among organisms and their environment. This field emphasizes the importance of biodiversity, which refers to the variety of species within a habitat. High biodiversity enhances ecosystem productivity and stability. Ecologists investigate relationships between species and their environments to understand how ecosystems function. The findings can inform conservation efforts and guide sustainable practices, ensuring that natural resources are preserved for future generations.",
+    "passage": "Ecosystems are vital structures in our environment, showcasing the intricate relationships between organisms and their surroundings. They encompass both living (biotic) and non-living (abiotic) components, creating a web of interactions. The health and stability of these systems can be affected by various factors, including natural events and human activity. Understanding ecosystems helps scientists address ecological challenges and promote conservation efforts.",
     "questions": [
       {
-        "q": "What is the main focus of ecology according to the passage?",
+        "q": "What is the main idea of the passage?",
         "options": [
-          "Interactions among organisms and their environment",
-          "Study of genetic variations",
-          "Effects of climate change on species",
-          "Evolution of species over time"
+          "Ecosystems are crucial for environmental understanding.",
+          "Human activity has no effect on ecosystems.",
+          "Ecosystems only consist of biotic factors.",
+          "Climate change negatively impacts all living organisms."
         ],
         "correctIndex": 0,
-        "explain": "生態學的主要焦點是研究有機體與其環境之間的互動。"
+        "explain": "本文的主要觀點是生態系統對環境理解至關重要。"
       },
       {
-        "q": "What does biodiversity refer to?",
+        "q": "What are the two components of ecosystems mentioned?",
         "options": [
-          "The number of ecosystems",
-          "The variety of species within a habitat",
-          "The abundance of individual organisms",
-          "The genetic differences within a species"
-        ],
-        "correctIndex": 1,
-        "explain": "生物多樣性是指一個棲息地內物種的多樣性。"
-      },
-      {
-        "q": "What can high biodiversity contribute to, as mentioned in the passage?",
-        "options": [
-          "Higher competition among species",
-          "Decreased ecosystem stability",
-          "Increased ecosystem productivity",
-          "Lower genetic variation"
-        ],
-        "correctIndex": 2,
-        "explain": "生物多樣性高可提升生態系統的生產力。"
-      },
-      {
-        "q": "What does the term 'conservation efforts' most likely refer to?",
-        "options": [
-          "Protecting natural resources",
-          "Studying genetic variations",
-          "Reducing technological impacts",
-          "Increasing species diversity"
+          "Biotic and abiotic factors",
+          "Plants and animals",
+          "Water and soil",
+          "Climate and weather"
         ],
         "correctIndex": 0,
-        "explain": "保護自然資源的努力被稱為保護工作。"
+        "explain": "文中提到生態系統的兩個組成部分是生物因子和非生物因子。"
+      },
+      {
+        "q": "What can disrupt the balance within an ecosystem?",
+        "options": [
+          "External factors such as climate change",
+          "The presence of more species",
+          "Increased biodiversity",
+          "Reduced human intervention"
+        ],
+        "correctIndex": 0,
+        "explain": "生態系統的平衡可能因外部因素（如氣候變化）而受到破壞。"
+      },
+      {
+        "q": "What does 'biotic' mean in the context of the passage?",
+        "options": [
+          "Living components of an ecosystem",
+          "Non-living components of an ecosystem",
+          "Human-made structures",
+          "Climate conditions"
+        ],
+        "correctIndex": 0,
+        "explain": "在文中，'生物的'指的是生態系統中的生物組成部分。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students: The campus library will be closed for maintenance this weekend. Please plan your study time accordingly and ensure that all materials are returned by Friday. We apologize for any inconvenience caused.",
+    "passage": "Attention students! The library will be closed for renovations starting next Monday and reopening on the following Thursday. During this time, please return books to the drop box located at the main entrance. Thank you for your understanding.",
     "questions": [
       {
-        "q": "When will the campus library be closed?",
+        "q": "When will the library close for renovations?",
         "options": [
-          "This weekend",
-          "Next weekend",
-          "Friday",
-          "Tomorrow"
+          "Next Monday",
+          "This Friday",
+          "Tomorrow",
+          "Next Thursday"
         ],
         "correctIndex": 0,
-        "explain": "校園圖書館將在本週末關閉。"
+        "explain": "圖書館將於下週一關閉進行整修。"
       },
       {
-        "q": "What should students do with their materials?",
+        "q": "Where should students return their books during the closure?",
         "options": [
-          "Take them home",
-          "Return them by Friday",
-          "Donate them",
-          "Leave them in the library"
+          "To the main entrance drop box",
+          "To their classrooms",
+          "At the local bookstore",
+          "In the cafeteria"
         ],
-        "correctIndex": 1,
-        "explain": "學生應在星期五之前歸還他們的材料。"
+        "correctIndex": 0,
+        "explain": "學生在關閉期間應將書籍歸還至主要入口的投遞箱。"
       }
     ]
   }
