@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time is the meeting today?",
+      "q": "What time is the study group meeting?",
       "options": [
-        "At 3 PM",
-        "In the library",
-        "With Professor Smith",
-        "On Thursday"
+        "At 5 PM.",
+        "In the cafeteria.",
+        "On campus.",
+        "It’s cancelled."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hi, do you know where the art exhibit is happening?\nAdvisor: Yes, it's in the student union.\nStudent: Thanks! Is it open to everyone?\nAdvisor: Yes, all students and faculty can attend.",
+    "transcript": "Student: Hey, do you know when the study group for biology is meeting?\nAdvisor: Yes, it's scheduled for Thursday at 5 PM in the library.\nStudent: Great! How many people are coming?\nAdvisor: I think about eight students signed up so far.",
     "questions": [
       {
-        "q": "Where is the art exhibit?",
+        "q": "Where will the study group meet?",
         "options": [
-          "In the library",
-          "In the student union",
-          "At the gym",
-          "In the science hall"
+          "In the library.",
+          "In the classroom.",
+          "At the student center.",
+          "In the cafeteria."
         ],
-        "correctIndex": 1,
-        "explain": "藝術展覽在學生聯合會舉行。"
+        "correctIndex": 0,
+        "explain": "學習小組將在圖書館舉行。"
       },
       {
-        "q": "Who can attend the exhibit?",
+        "q": "How many students have signed up?",
         "options": [
-          "Only students",
-          "Only faculty",
-          "Everyone",
-          "Only staff"
+          "Five students.",
+          "Eight students.",
+          "Ten students.",
+          "Twelve students."
         ],
-        "correctIndex": 2,
-        "explain": "所有學生和教職員都可以參加。"
+        "correctIndex": 1,
+        "explain": "目前有八名學生報名。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students: The annual Career Fair will be held this Friday from 10 AM to 4 PM in the main hall. Don’t miss the chance to meet potential employers and learn about job opportunities. Bring your resumes and dress professionally!",
+    "transcript": "Attention students: The campus bookstore will have a sale on textbooks this Friday from 10 AM to 4 PM. Don’t miss the chance to save up to 20% on your required readings.",
     "questions": [
       {
-        "q": "When is the Career Fair?",
+        "q": "When is the textbook sale?",
         "options": [
-          "This Monday",
-          "Next Friday",
-          "This Friday",
-          "Tomorrow"
+          "This Friday.",
+          "Next Monday.",
+          "This Wednesday.",
+          "Tomorrow."
         ],
-        "correctIndex": 2,
-        "explain": "職業博覽會在本週五舉行。"
+        "correctIndex": 0,
+        "explain": "課本特賣會在本週五舉行。"
       },
       {
-        "q": "What should students bring?",
+        "q": "What discount is offered?",
         "options": [
-          "Textbooks",
-          "Resumes",
-          "Lunch",
-          "Cameras"
+          "15% off.",
+          "10% off.",
+          "5% off.",
+          "20% off."
         ],
-        "correctIndex": 1,
-        "explain": "學生應該帶上簡歷。"
+        "correctIndex": 3,
+        "explain": "特賣會提供高達20%的折扣。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, I want to introduce you to the concept of ecological succession. This is the process by which ecosystems change and develop over time. It usually begins with pioneer species, like lichens, that can survive in harsh conditions. As these organisms die, they enrich the soil, allowing more complex plants to grow, which in turn supports a wider variety of wildlife. This gradual process can take hundreds or thousands of years, leading to a mature ecosystem, such as a forest. Understanding this concept is crucial for conservation efforts, as it helps us appreciate the importance of preserving natural habitats.",
+    "transcript": "Today, we will discuss photosynthesis, the process by which green plants convert sunlight into energy. This process takes place in the chloroplasts of plant cells, where chlorophyll captures sunlight. Water and carbon dioxide, absorbed from the environment, are transformed into glucose and oxygen. Glucose serves as food for the plant, while oxygen is released as a by-product. This process is essential for life on Earth, as it provides energy for nearly all living organisms and is a crucial part of the carbon cycle.",
     "questions": [
       {
-        "q": "What is ecological succession?",
+        "q": "What is photosynthesis?",
         "options": [
-          "A type of plant",
-          "The development of ecosystems",
-          "A conservation method",
-          "A weather pattern"
+          "A process that plants use to grow.",
+          "A type of plant species.",
+          "A method of soil cultivation.",
+          "An animal feeding habit."
         ],
-        "correctIndex": 1,
-        "explain": "生態演替是生態系統隨著時間變化和發展的過程。"
+        "correctIndex": 0,
+        "explain": "光合作用是植物用來生長的過程。"
       },
       {
-        "q": "What starts the process of succession?",
+        "q": "Where does photosynthesis take place?",
         "options": [
-          "Animals",
-          "Pioneer species",
-          "Weather changes",
-          "Human activities"
+          "In the roots.",
+          "In the leaves.",
+          "In the flowers.",
+          "In the fruits."
         ],
         "correctIndex": 1,
-        "explain": "開創物種，像地衣，開始生態演替過程。"
+        "explain": "光合作用發生在植物的葉子中。"
       },
       {
-        "q": "What do pioneer species do?",
+        "q": "What do plants produce during photosynthesis?",
         "options": [
-          "Provide food",
-          "Enrich the soil",
-          "Create shelter",
-          "Control pests"
+          "Carbon dioxide.",
+          "Glucose and oxygen.",
+          "Water and minerals.",
+          "Nitrogen and hydrogen."
         ],
         "correctIndex": 1,
-        "explain": "開創物種能改善土壤，使其他植物得以生長。"
+        "explain": "植物在光合作用中產生葡萄糖和氧氣。"
       },
       {
-        "q": "Why is understanding succession important?",
+        "q": "Why is photosynthesis important?",
         "options": [
-          "For studying animals",
-          "For agriculture",
-          "For conservation efforts",
-          "For climate change"
+          "It helps plants absorb water.",
+          "It provides energy for living organisms.",
+          "It protects plants from disease.",
+          "It helps in reproduction."
         ],
-        "correctIndex": 2,
-        "explain": "理解生態演替對保護自然棲息地非常重要。"
+        "correctIndex": 1,
+        "explain": "光合作用為生物提供能量，對生命至關重要。"
       }
     ]
   }

@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I enjoy reading books in my free time.",
-    "The weather is nice for a picnic today.",
-    "My favorite hobby is painting landscapes.",
-    "I like to try new foods from different cultures.",
-    "Traveling can be a great way to learn new things.",
-    "Playing sports helps me stay active and healthy.",
-    "I often listen to music while studying for exams.",
-    "Volunteering at local shelters gives me a sense of purpose.",
-    "Cooking meals at home saves money and is healthier.",
-    "Spending time outdoors can improve your mood and well-being."
+    "I enjoy reading books on weekends.",
+    "My favorite season is autumn, not summer.",
+    "I often cook dinner for my family at home.",
+    "Traveling to new places broadens my perspective.",
+    "I believe that volunteering helps communities grow.",
+    "Learning a new language can be both fun and challenging.",
+    "Exercising regularly contributes to better physical health.",
+    "Music can influence our mood and inspire creativity.",
+    "Hiking in nature helps me relax and recharge my mind.",
+    "Building strong relationships takes time and effort, but it is rewarding."
   ],
   "interviewScenarios": [
     {
-      "topic": "烹飪技巧",
-      "intro": "You have agreed to take part in a research study about cooking skills.",
+      "topic": "旅行計畫",
+      "intro": "You have agreed to take part in a research study about travel planning.",
       "questions": [
-        "Q1: What is your favorite dish to cook and why?",
-        "Q2: Have you faced any challenges while learning to cook?",
-        "Q3: In your opinion, how important are cooking skills in daily life?",
-        "Q4: What advice would you give to someone who wants to improve their cooking?"
+        "Q1: What is your most memorable travel experience?",
+        "Q2: What challenges do you face when planning a trip?",
+        "Q3: How important do you think travel is for personal growth?",
+        "Q4: What advice would you give someone planning their first trip?"
       ]
     },
     {
-      "topic": "環保生活",
-      "intro": "You have agreed to take part in a research study about eco-friendly living.",
+      "topic": "環保習慣",
+      "intro": "You have agreed to take part in a research study about eco-friendly habits.",
       "questions": [
-        "Q1: Can you share an experience where you made an eco-friendly choice?",
-        "Q2: What challenges do people face when trying to live sustainably?",
-        "Q3: How do you feel about the importance of protecting the environment?",
-        "Q4: What tips would you give to someone looking to adopt a greener lifestyle?"
+        "Q1: What eco-friendly habits do you practice in your daily life?",
+        "Q2: What difficulties have you encountered while trying to be more sustainable?",
+        "Q3: Why do you think it's important for people to adopt eco-friendly practices?",
+        "Q4: What tips would you recommend for someone wanting to live more sustainably?"
       ]
     },
     {
-      "topic": "運動習慣",
-      "intro": "You have agreed to take part in a research study about exercise habits.",
+      "topic": "興趣與愛好",
+      "intro": "You have agreed to take part in a research study about hobbies.",
       "questions": [
-        "Q1: What type of exercise do you enjoy the most?",
-        "Q2: Have you ever struggled to maintain a regular workout routine?",
-        "Q3: Why do you think exercise is important for overall health?",
-        "Q4: What recommendations do you have for someone starting to exercise?"
+        "Q1: What hobbies do you enjoy in your free time?",
+        "Q2: What challenges do you face when pursuing your hobbies?",
+        "Q3: How do your hobbies impact your overall well-being?",
+        "Q4: What advice would you give to someone looking to start a new hobby?"
       ]
     }
   ]

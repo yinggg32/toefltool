@@ -2,107 +2,119 @@
   "cloze": {
     "segments": [
       {
-        "text": "The concept of an eco"
+        "text": "The process of human"
       },
       {
-        "blank": "system"
+        "blank": "gen"
       },
       {
-        "text": "is central to understanding how living organisms interact with their environment. An ecosystem includes biotic factors, such as plants and animals, and abiotic factors like w"
+        "text": "etics has significantly advanced in recent years. One major area of study is the"
       },
       {
-        "blank": "ater"
+        "blank": "lution"
       },
       {
-        "text": ". These interactions create complex food webs that illustrate energy flow and nutrient cycling. For example, in a forest ecosystem, trees provide s"
+        "text": " of genetic variation within populations. This research helps us understand how"
       },
       {
-        "blank": "helter"
+        "blank": "adapt"
       },
       {
-        "text": "and food for various species. Moreover, the balance within an ecosystem can be disrupted by external factors such as climate c"
+        "text": "ions occur in response to environmental pressures. For example, certain traits may"
       },
       {
-        "blank": "hange"
+        "blank": "prove"
       },
       {
-        "text": ", which can lead to habitat loss or species extinction."
+        "text": " beneficial for survival and reproduction, thus becoming more prevalent over generations."
+      },
+      {
+        "blank": "spli"
+      },
+      {
+        "text": "t in gene frequency can also be observed in isolated populations, leading to unique"
+      },
+      {
+        "blank": "ypes"
+      },
+      {
+        "text": " of species."
       }
     ]
   },
   "academic": {
-    "passage": "Ecosystems are vital structures in our environment, showcasing the intricate relationships between organisms and their surroundings. They encompass both living (biotic) and non-living (abiotic) components, creating a web of interactions. The health and stability of these systems can be affected by various factors, including natural events and human activity. Understanding ecosystems helps scientists address ecological challenges and promote conservation efforts.",
+    "passage": "Human genetics is a rapidly evolving field that investigates the inheritance of traits and the variation of genes among different populations. This area of study not only provides insights into human evolution but also aids in the understanding of genetic disorders. Recent advancements, especially in genomic sequencing technologies, have paved the way for breakthroughs in personalized medicine. By examining genetic data, researchers can identify how specific genes contribute to health, disease, and even responses to treatment, enhancing the efficacy of healthcare.",
     "questions": [
       {
-        "q": "What is the main idea of the passage?",
+        "q": "What is the main focus of human genetics?",
         "options": [
-          "Ecosystems are crucial for environmental understanding.",
-          "Human activity has no effect on ecosystems.",
-          "Ecosystems only consist of biotic factors.",
-          "Climate change negatively impacts all living organisms."
+          "Inheritance of traits and gene variation",
+          "Study of animal genetics",
+          "Research on environmental impacts",
+          "Analysis of historical population migrations"
         ],
         "correctIndex": 0,
-        "explain": "本文的主要觀點是生態系統對環境理解至關重要。"
+        "explain": "這是因為人類遺傳學專注於研究性狀的遺傳和基因變異。"
       },
       {
-        "q": "What are the two components of ecosystems mentioned?",
+        "q": "How have genomic sequencing technologies influenced human genetics?",
         "options": [
-          "Biotic and abiotic factors",
-          "Plants and animals",
-          "Water and soil",
-          "Climate and weather"
+          "They have slowed down research.",
+          "They have made understanding genetic disorders more complex.",
+          "They have facilitated breakthroughs in personalized medicine.",
+          "They are no longer used in research."
         ],
-        "correctIndex": 0,
-        "explain": "文中提到生態系統的兩個組成部分是生物因子和非生物因子。"
+        "correctIndex": 2,
+        "explain": "這是因為基因組測序技術的進步促進了個性化醫療的突破。"
       },
       {
-        "q": "What can disrupt the balance within an ecosystem?",
+        "q": "What can be inferred about the importance of genetic data in healthcare?",
         "options": [
-          "External factors such as climate change",
-          "The presence of more species",
-          "Increased biodiversity",
-          "Reduced human intervention"
+          "It is not necessary for treatment.",
+          "It can enhance treatment effectiveness.",
+          "It is only useful for genetic disorders.",
+          "It is too complex to analyze."
         ],
-        "correctIndex": 0,
-        "explain": "生態系統的平衡可能因外部因素（如氣候變化）而受到破壞。"
+        "correctIndex": 1,
+        "explain": "這表示基因數據對於醫療保健的效果是有提升作用的。"
       },
       {
-        "q": "What does 'biotic' mean in the context of the passage?",
+        "q": "What does 'genomic sequencing' likely refer to?",
         "options": [
-          "Living components of an ecosystem",
-          "Non-living components of an ecosystem",
-          "Human-made structures",
-          "Climate conditions"
+          "A method of analyzing protein structures.",
+          "A technique for examining DNA sequences.",
+          "A process of creating genetic mutations.",
+          "An approach to studying evolution."
         ],
-        "correctIndex": 0,
-        "explain": "在文中，'生物的'指的是生態系統中的生物組成部分。"
+        "correctIndex": 1,
+        "explain": "因為基因組測序涉及對DNA序列的檢查。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The library will be closed for renovations starting next Monday and reopening on the following Thursday. During this time, please return books to the drop box located at the main entrance. Thank you for your understanding.",
+    "passage": "The campus library will be hosting a workshop on effective study techniques this Friday at 3 PM. All students are encouraged to attend and learn strategies to improve their academic performance. Refreshments will be provided. Please RSVP by Thursday.",
     "questions": [
       {
-        "q": "When will the library close for renovations?",
+        "q": "When will the workshop on study techniques take place?",
         "options": [
-          "Next Monday",
+          "This Thursday",
+          "This Monday",
           "This Friday",
-          "Tomorrow",
-          "Next Thursday"
+          "Next Friday"
         ],
-        "correctIndex": 0,
-        "explain": "圖書館將於下週一關閉進行整修。"
+        "correctIndex": 2,
+        "explain": "因為通告中提到工作坊將在本週五舉行。"
       },
       {
-        "q": "Where should students return their books during the closure?",
+        "q": "What will be offered at the workshop?",
         "options": [
-          "To the main entrance drop box",
-          "To their classrooms",
-          "At the local bookstore",
-          "In the cafeteria"
+          "Free books",
+          "Refreshments",
+          "Online resources",
+          "Tutoring sessions"
         ],
-        "correctIndex": 0,
-        "explain": "學生在關閉期間應將書籍歸還至主要入口的投遞箱。"
+        "correctIndex": 1,
+        "explain": "因為通告中提到工作坊將提供茶點。"
       }
     ]
   }

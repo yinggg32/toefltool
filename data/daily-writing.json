@@ -2,127 +2,129 @@
   "buildSentences": [
     {
       "words": [
-        "students",
-        "should",
-        "always",
-        "be",
-        "prepared",
-        "for",
-        "unexpected",
-        "assignments"
+        "the",
+        "research",
+        "study",
+        "demonstrates",
+        "significant",
+        "findings",
+        "in",
+        "this",
+        "field"
       ],
-      "display": "Students should always be prepared for unexpected assignments."
+      "display": "The research study demonstrates significant findings in this field."
     },
     {
       "words": [
         "the",
-        "government",
-        "needs",
-        "to",
-        "address",
-        "climate",
-        "change",
-        "urgently"
+        "results",
+        "of",
+        "the",
+        "experiment",
+        "show",
+        "a",
+        "clear",
+        "relationship"
       ],
-      "display": "The government needs to address climate change urgently."
+      "display": "The results of the experiment show a clear relationship."
+    },
+    {
+      "words": [
+        "students",
+        "should",
+        "complete",
+        "all",
+        "assignments",
+        "to",
+        "achieve",
+        "success"
+      ],
+      "display": "Students should complete all assignments to achieve success."
+    },
+    {
+      "words": [
+        "the",
+        "professor",
+        "encouraged",
+        "students",
+        "to",
+        "participate",
+        "in",
+        "class",
+        "discussions"
+      ],
+      "display": "The professor encouraged students to participate in class discussions."
+    },
+    {
+      "words": [
+        "this",
+        "course",
+        "offers",
+        "insights",
+        "into",
+        "current",
+        "issues",
+        "in",
+        "society"
+      ],
+      "display": "This course offers insights into current issues in society."
+    },
+    {
+      "words": [
+        "effective",
+        "communication",
+        "skills",
+        "are",
+        "essential",
+        "for",
+        "professional",
+        "development"
+      ],
+      "display": "Effective communication skills are essential for professional development."
+    },
+    {
+      "words": [
+        "the",
+        "presentation",
+        "was",
+        "well",
+        "received",
+        "by",
+        "the",
+        "audience",
+        "members"
+      ],
+      "display": "The presentation was well received by the audience members."
     },
     {
       "words": [
         "reading",
-        "books",
-        "improves",
-        "vocabulary",
-        "and",
-        "language",
-        "skills",
-        "significantly"
+        "diverse",
+        "literature",
+        "helps",
+        "expand",
+        "one's",
+        "perspective",
+        "on",
+        "life"
       ],
-      "display": "Reading books improves vocabulary and language skills significantly."
-    },
-    {
-      "words": [
-        "technology",
-        "has",
-        "changed",
-        "the",
-        "way",
-        "we",
-        "communicate",
-        "forever"
-      ],
-      "display": "Technology has changed the way we communicate forever."
-    },
-    {
-      "words": [
-        "taking",
-        "breaks",
-        "during",
-        "study",
-        "sessions",
-        "can",
-        "increase",
-        "productivity"
-      ],
-      "display": "Taking breaks during study sessions can increase productivity."
-    },
-    {
-      "words": [
-        "many",
-        "people",
-        "prefer",
-        "to",
-        "work",
-        "in",
-        "teams",
-        "rather",
-        "than",
-        "individually"
-      ],
-      "display": "Many people prefer to work in teams rather than individually."
-    },
-    {
-      "words": [
-        "learning",
-        "a",
-        "new",
-        "language",
-        "can",
-        "open",
-        "up",
-        "many",
-        "opportunities"
-      ],
-      "display": "Learning a new language can open up many opportunities."
-    },
-    {
-      "words": [
-        "students",
-        "should",
-        "consider",
-        "joining",
-        "clubs",
-        "to",
-        "develop",
-        "new",
-        "skills"
-      ],
-      "display": "Students should consider joining clubs to develop new skills."
+      "display": "Reading diverse literature helps expand one's perspective on life."
     }
   ],
   "emailPrompts": [
-    "寄信給宿舍辦公室，詢問關於更換房間的流程和可用房間。",
-    "寄信給圖書館，請求延長書籍的借閱期限。",
-    "寄信給社團主席，表達想要參加社團活動的興趣。",
-    "寄信給客服，反映最近購買產品的問題並請求退款。",
-    "寄信給教授，詢問能否在課堂上分享研究成果的機會。",
-    "寄信給同學，邀請他們參加即將舉行的學術研討會。"
+    "寄信給教授，請教有關期末報告的主題選擇問題。",
+    "寄信給宿舍辦公室，詢問有關房租支付的截止日期。",
+    "寄信給圖書館，反映最近借書時遇到的問題。",
+    "寄信給學生會，建議舉辦一場文化交流活動。",
+    "寄信給客服部門，詢問訂單的配送進度。",
+    "寄信給輔導老師，尋求課業上的支持與建議。"
   ],
   "discussionPrompts": [
-    "教授問：「如何看待科技對社會互動的影響？」",
-    "教授問：「文化多樣性在現代社會中有何重要性？」",
-    "教授問：「全球化對本地經濟的影響是正面還是負面？」",
-    "教授問：「環境保護與經濟發展之間的平衡該如何達成？」",
-    "教授問：「教育系統應該如何應對未來職場的需求？」",
-    "教授問：「社交媒體對青少年心理健康的影響如何？」"
+    "教授問：「你認為科技對人際關係的影響是正面還是負面？」",
+    "教授問：「應該如何評估社會媒體對青少年的影響？」",
+    "教授問：「環境保護與經濟發展之間的衝突該如何解決？」",
+    "教授問：「當代文學是否能夠反映社會現實？」",
+    "教授問：「教育體制是否需要改革以適應未來的需求？」",
+    "教授問：「國際合作對於解決全球性問題的重要性是什麼？」"
   ]
 }
