@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time is the study group meeting?",
+      "q": "Did you see the new library hours?",
       "options": [
-        "At 5 PM.",
-        "In the cafeteria.",
-        "On campus.",
-        "It’s cancelled."
+        "Yes, I think they changed.",
+        "No, I haven't checked.",
+        "I heard they are longer.",
+        "What's the reason for the change?"
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, do you know when the study group for biology is meeting?\nAdvisor: Yes, it's scheduled for Thursday at 5 PM in the library.\nStudent: Great! How many people are coming?\nAdvisor: I think about eight students signed up so far.",
+    "transcript": "Student: Hi, did you hear about the new library hours?\nAdvisor: Yes, they extended them for finals week. It's great news.\nStudent: Really? What are the new hours?\nAdvisor: They're open 24 hours starting next week until finals end.",
     "questions": [
       {
-        "q": "Where will the study group meet?",
+        "q": "What change was made to the library?",
         "options": [
-          "In the library.",
-          "In the classroom.",
-          "At the student center.",
-          "In the cafeteria."
+          "It will be open 24 hours.",
+          "It will close earlier.",
+          "It has more study rooms.",
+          "It has fewer computers."
         ],
         "correctIndex": 0,
-        "explain": "學習小組將在圖書館舉行。"
+        "explain": "圖書館的開放時間變成24小時。"
       },
       {
-        "q": "How many students have signed up?",
+        "q": "When do the new hours start?",
         "options": [
-          "Five students.",
-          "Eight students.",
-          "Ten students.",
-          "Twelve students."
+          "Next week.",
+          "This weekend.",
+          "After finals.",
+          "In two weeks."
         ],
-        "correctIndex": 1,
-        "explain": "目前有八名學生報名。"
+        "correctIndex": 0,
+        "explain": "新開放時間從下週開始。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students: The campus bookstore will have a sale on textbooks this Friday from 10 AM to 4 PM. Don’t miss the chance to save up to 20% on your required readings.",
+    "transcript": "Attention students: Starting next week, the library will operate 24 hours a day through the end of finals. Be sure to take advantage of this extended access to study resources. Thank you.",
     "questions": [
       {
-        "q": "When is the textbook sale?",
+        "q": "What is the main purpose of the announcement?",
         "options": [
-          "This Friday.",
-          "Next Monday.",
-          "This Wednesday.",
-          "Tomorrow."
+          "To inform about library hours.",
+          "To discuss finals schedule.",
+          "To encourage library usage.",
+          "To announce a new study program."
         ],
         "correctIndex": 0,
-        "explain": "課本特賣會在本週五舉行。"
+        "explain": "公告的主要目的是告訴學生圖書館的開放時間。"
       },
       {
-        "q": "What discount is offered?",
+        "q": "How long will the library be open 24 hours?",
         "options": [
-          "15% off.",
-          "10% off.",
-          "5% off.",
-          "20% off."
+          "Until midterms.",
+          "Through finals week.",
+          "For a month.",
+          "Only weekends."
         ],
-        "correctIndex": 3,
-        "explain": "特賣會提供高達20%的折扣。"
+        "correctIndex": 1,
+        "explain": "圖書館將在期末考試期間開放24小時。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will discuss photosynthesis, the process by which green plants convert sunlight into energy. This process takes place in the chloroplasts of plant cells, where chlorophyll captures sunlight. Water and carbon dioxide, absorbed from the environment, are transformed into glucose and oxygen. Glucose serves as food for the plant, while oxygen is released as a by-product. This process is essential for life on Earth, as it provides energy for nearly all living organisms and is a crucial part of the carbon cycle.",
+    "transcript": "Today, I want to discuss the concept of ecosystem services. Ecosystem services are the benefits that humans receive from natural environments. These include provisioning services like food and water, regulating services such as climate regulation, cultural services that provide recreational opportunities, and supporting services like nutrient cycling. Understanding these services is crucial for environmental conservation efforts. By recognizing the value of ecosystems, we can make informed decisions to protect our natural resources and ensure sustainability for future generations.",
     "questions": [
       {
-        "q": "What is photosynthesis?",
+        "q": "What are provisioning services?",
         "options": [
-          "A process that plants use to grow.",
-          "A type of plant species.",
-          "A method of soil cultivation.",
-          "An animal feeding habit."
-        ],
-        "correctIndex": 0,
-        "explain": "光合作用是植物用來生長的過程。"
-      },
-      {
-        "q": "Where does photosynthesis take place?",
-        "options": [
-          "In the roots.",
-          "In the leaves.",
-          "In the flowers.",
-          "In the fruits."
+          "Services that regulate climate.",
+          "Services that provide food and water.",
+          "Services that offer recreational opportunities.",
+          "Services that cycle nutrients."
         ],
         "correctIndex": 1,
-        "explain": "光合作用發生在植物的葉子中。"
+        "explain": "提供服務是指提供食物和水的服務。"
       },
       {
-        "q": "What do plants produce during photosynthesis?",
+        "q": "Why is understanding ecosystem services important?",
         "options": [
-          "Carbon dioxide.",
-          "Glucose and oxygen.",
-          "Water and minerals.",
-          "Nitrogen and hydrogen."
+          "To understand local wildlife.",
+          "To improve agricultural practices.",
+          "To protect natural resources.",
+          "To build more buildings."
         ],
-        "correctIndex": 1,
-        "explain": "植物在光合作用中產生葡萄糖和氧氣。"
+        "correctIndex": 2,
+        "explain": "了解生態系統服務對保護自然資源很重要。"
       },
       {
-        "q": "Why is photosynthesis important?",
+        "q": "Which of the following is not an ecosystem service?",
         "options": [
-          "It helps plants absorb water.",
-          "It provides energy for living organisms.",
-          "It protects plants from disease.",
-          "It helps in reproduction."
+          "Nutrient cycling.",
+          "Food production.",
+          "Air pollution control.",
+          "Recreational opportunities."
         ],
-        "correctIndex": 1,
-        "explain": "光合作用為生物提供能量，對生命至關重要。"
+        "correctIndex": 2,
+        "explain": "空氣污染控制不是生態系統服務的一部分。"
+      },
+      {
+        "q": "What is an example of a cultural service?",
+        "options": [
+          "Water supply.",
+          "Climate regulation.",
+          "Recreational activities.",
+          "Soil fertility."
+        ],
+        "correctIndex": 2,
+        "explain": "休閒活動是文化服務的例子。"
       }
     ]
   }

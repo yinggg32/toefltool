@@ -2,119 +2,95 @@
   "cloze": {
     "segments": [
       {
-        "text": "The process of human"
+        "text": "The process of photosynthesis is essential for supporting life on Earth. Plants utilize sunlight to convert carbon dioxide and water into glucose and oxygen. This biochemical reaction occurs primarily in the chloroplasts, where chlorophyll absorbs light energy. The overall equation for photosynthesis can be summarized as CO2 + H2O + light energy → "
       },
       {
-        "blank": "gen"
+        "blank": "gluco"
       },
       {
-        "text": "etics has significantly advanced in recent years. One major area of study is the"
+        "text": "se + O2. This conversion not only provides energy for plants, but also releases oxygen into the atmosphere, which is crucial for the survival of most living organisms. Furthermore, photosynthesis plays a significant role in the carbon cycle. It helps mitigate climate change by absorbing atmospheric CO2, thereby reducing the greenhouse effect. Scientists continue to study photosynthesis to understand its "
       },
       {
-        "blank": "lution"
+        "blank": "mecha"
       },
       {
-        "text": " of genetic variation within populations. This research helps us understand how"
-      },
-      {
-        "blank": "adapt"
-      },
-      {
-        "text": "ions occur in response to environmental pressures. For example, certain traits may"
-      },
-      {
-        "blank": "prove"
-      },
-      {
-        "text": " beneficial for survival and reproduction, thus becoming more prevalent over generations."
-      },
-      {
-        "blank": "spli"
-      },
-      {
-        "text": "t in gene frequency can also be observed in isolated populations, leading to unique"
-      },
-      {
-        "blank": "ypes"
-      },
-      {
-        "text": " of species."
+        "text": "nisms and improve agricultural practices. Innovations in this field could lead to enhanced crop yields and more efficient energy production, addressing food security and energy demands globally."
       }
     ]
   },
   "academic": {
-    "passage": "Human genetics is a rapidly evolving field that investigates the inheritance of traits and the variation of genes among different populations. This area of study not only provides insights into human evolution but also aids in the understanding of genetic disorders. Recent advancements, especially in genomic sequencing technologies, have paved the way for breakthroughs in personalized medicine. By examining genetic data, researchers can identify how specific genes contribute to health, disease, and even responses to treatment, enhancing the efficacy of healthcare.",
+    "passage": "Photosynthesis is a crucial process that sustains life by converting sunlight into chemical energy. It occurs in plants and some algae, allowing them to produce glucose while releasing oxygen as a by-product. This process not only supports the plant's metabolism but also plays a significant role in regulating atmospheric gases. Understanding photosynthesis can lead to advancements in agriculture and renewable energy.",
     "questions": [
       {
-        "q": "What is the main focus of human genetics?",
+        "q": "What is the main idea of the passage?",
         "options": [
-          "Inheritance of traits and gene variation",
-          "Study of animal genetics",
-          "Research on environmental impacts",
-          "Analysis of historical population migrations"
+          "Photosynthesis is important for life.",
+          "Plants only produce glucose.",
+          "Oxygen is not essential for life.",
+          "Photosynthesis occurs only in algae."
         ],
         "correctIndex": 0,
-        "explain": "這是因為人類遺傳學專注於研究性狀的遺傳和基因變異。"
+        "explain": "這段文字主要說明光合作用對生命的重要性。"
       },
       {
-        "q": "How have genomic sequencing technologies influenced human genetics?",
+        "q": "What do plants release as a by-product of photosynthesis?",
         "options": [
-          "They have slowed down research.",
-          "They have made understanding genetic disorders more complex.",
-          "They have facilitated breakthroughs in personalized medicine.",
-          "They are no longer used in research."
+          "Glucose",
+          "Carbon dioxide",
+          "Oxygen",
+          "Nitrogen"
         ],
         "correctIndex": 2,
-        "explain": "這是因為基因組測序技術的進步促進了個性化醫療的突破。"
+        "explain": "植物在光合作用過程中釋放氧氣作為副產品。"
       },
       {
-        "q": "What can be inferred about the importance of genetic data in healthcare?",
+        "q": "What can be inferred about the relationship between photosynthesis and climate change?",
         "options": [
-          "It is not necessary for treatment.",
-          "It can enhance treatment effectiveness.",
-          "It is only useful for genetic disorders.",
-          "It is too complex to analyze."
+          "Photosynthesis increases greenhouse gases.",
+          "Photosynthesis has no effect on climate change.",
+          "Photosynthesis can help reduce carbon dioxide levels.",
+          "Climate change does not affect photosynthesis."
         ],
-        "correctIndex": 1,
-        "explain": "這表示基因數據對於醫療保健的效果是有提升作用的。"
+        "correctIndex": 2,
+        "explain": "可以推斷光合作用可以幫助降低二氧化碳水平，從而減少氣候變化。"
       },
       {
-        "q": "What does 'genomic sequencing' likely refer to?",
+        "q": "What does the term 'biochemical reaction' refer to in the passage?",
         "options": [
-          "A method of analyzing protein structures.",
-          "A technique for examining DNA sequences.",
-          "A process of creating genetic mutations.",
-          "An approach to studying evolution."
+          "A process involving mechanical devices.",
+          "A reaction involving living organisms.",
+          "A chemical reaction in a laboratory setting.",
+          "A reaction that occurs without energy."
         ],
         "correctIndex": 1,
-        "explain": "因為基因組測序涉及對DNA序列的檢查。"
+        "explain": "生化反應指的是涉及生物體的反應。"
       }
     ]
   },
   "daily": {
-    "passage": "The campus library will be hosting a workshop on effective study techniques this Friday at 3 PM. All students are encouraged to attend and learn strategies to improve their academic performance. Refreshments will be provided. Please RSVP by Thursday.",
+    "passage": "Attention students! The library will be closed for maintenance this Saturday from 8 AM to 4 PM. Please plan accordingly and return any overdue books before this date. We apologize for the inconvenience!",
     "questions": [
       {
-        "q": "When will the workshop on study techniques take place?",
+        "q": "When will the library be closed?",
         "options": [
-          "This Thursday",
-          "This Monday",
-          "This Friday",
-          "Next Friday"
+          "This Saturday",
+          "Next Monday",
+          "Today",
+          "Next weekend"
         ],
-        "correctIndex": 2,
-        "explain": "因為通告中提到工作坊將在本週五舉行。"
+        "correctIndex": 0,
+        "explain": "圖書館將在本周六關閉。"
       },
       {
-        "q": "What will be offered at the workshop?",
+        "q": "What should students do before the library closure?",
         "options": [
-          "Free books",
-          "Refreshments",
-          "Online resources",
-          "Tutoring sessions"
+          "Borrow more books",
+          "Return overdue books",
+          "Study in the library",
+          "Attend a meeting"
         ],
         "correctIndex": 1,
-        "explain": "因為通告中提到工作坊將提供茶點。"
+        "explain": "學生應在圖書館關閉之前歸還任何逾期的書籍。"
       }
     ]
   }

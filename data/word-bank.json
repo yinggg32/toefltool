@@ -11494,5 +11494,45 @@
     "zh": "適應性",
     "ex": "Adaptability to new technologies is crucial for career advancement in today's job market.",
     "cat": "📰 每日新詞：technology and innovation"
+  },
+  {
+    "word": "forensic",
+    "pos": "adj.",
+    "root": "法医的 (related to legal evidence)",
+    "zh": "法医的",
+    "ex": "Forensic analysis of historical artifacts helps determine their authenticity.",
+    "cat": "📰 每日新詞：history"
+  },
+  {
+    "word": "chronometrical",
+    "pos": "adj.",
+    "root": "时间测定的 (relating to time measurement)",
+    "zh": "时间测量的",
+    "ex": "Chronometrical studies help establish timelines for ancient events.",
+    "cat": "📰 每日新詞：history"
+  },
+  {
+    "word": "extrapolate",
+    "pos": "v.",
+    "root": "推断 (to infer)",
+    "zh": "推断，推测",
+    "ex": "Historians often extrapolate from available data to understand past societies.",
+    "cat": "📰 每日新詞：history"
+  },
+  {
+    "word": "chronicles",
+    "pos": "n.",
+    "root": "编年史 (detailed records)",
+    "zh": "编年史",
+    "ex": "The chronicles of the time provide a rich narrative of historical events.",
+    "cat": "📰 每日新詞：history"
+  },
+  {
+    "word": "antiquity",
+    "pos": "n.",
+    "root": "古代 (ancient times)",
+    "zh": "古代",
+    "ex": "Antiquity offers a wealth of knowledge about early human societies.",
+    "cat": "📰 每日新詞：history"
   }
 ]

@@ -4,42 +4,103 @@
       "words": [
         "the",
         "research",
-        "study",
-        "demonstrates",
-        "significant",
-        "findings",
-        "in",
-        "this",
-        "field"
-      ],
-      "display": "The research study demonstrates significant findings in this field."
-    },
-    {
-      "words": [
+        "project",
+        "was",
+        "completed",
+        "successfully",
+        "by",
         "the",
-        "results",
-        "of",
-        "the",
-        "experiment",
-        "show",
-        "a",
-        "clear",
-        "relationship"
+        "team"
       ],
-      "display": "The results of the experiment show a clear relationship."
+      "display": "The research project was completed successfully by the team."
     },
     {
       "words": [
         "students",
-        "should",
-        "complete",
-        "all",
-        "assignments",
-        "to",
-        "achieve",
-        "success"
+        "must",
+        "submit",
+        "the",
+        "assignment",
+        "by",
+        "friday",
+        "at",
+        "noon"
       ],
-      "display": "Students should complete all assignments to achieve success."
+      "display": "Students must submit the assignment by Friday at noon."
+    },
+    {
+      "words": [
+        "the",
+        "library",
+        "will",
+        "be",
+        "closed",
+        "for",
+        "renovation",
+        "next",
+        "month"
+      ],
+      "display": "The library will be closed for renovation next month."
+    },
+    {
+      "words": [
+        "i",
+        "would",
+        "like",
+        "to",
+        "discuss",
+        "my",
+        "research",
+        "findings",
+        "with",
+        "you"
+      ],
+      "display": "I would like to discuss my research findings with you."
+    },
+    {
+      "words": [
+        "the",
+        "club",
+        "meeting",
+        "is",
+        "scheduled",
+        "for",
+        "next",
+        "thursday",
+        "at",
+        "five"
+      ],
+      "display": "The club meeting is scheduled for next Thursday at five."
+    },
+    {
+      "words": [
+        "please",
+        "send",
+        "me",
+        "the",
+        "details",
+        "about",
+        "the",
+        "upcoming",
+        "workshop"
+      ],
+      "display": "Please send me the details about the upcoming workshop."
+    },
+    {
+      "words": [
+        "she",
+        "decided",
+        "to",
+        "take",
+        "a",
+        "year",
+        "off",
+        "to",
+        "travel",
+        "and",
+        "volunteer"
+      ],
+      "display": "She decided to take a year off to travel and volunteer."
     },
     {
       "words": [
@@ -50,81 +111,26 @@
         "to",
         "participate",
         "in",
-        "class",
-        "discussions"
-      ],
-      "display": "The professor encouraged students to participate in class discussions."
-    },
-    {
-      "words": [
-        "this",
-        "course",
-        "offers",
-        "insights",
-        "into",
-        "current",
-        "issues",
-        "in",
-        "society"
-      ],
-      "display": "This course offers insights into current issues in society."
-    },
-    {
-      "words": [
-        "effective",
-        "communication",
-        "skills",
-        "are",
-        "essential",
-        "for",
-        "professional",
-        "development"
-      ],
-      "display": "Effective communication skills are essential for professional development."
-    },
-    {
-      "words": [
         "the",
-        "presentation",
-        "was",
-        "well",
-        "received",
-        "by",
-        "the",
-        "audience",
-        "members"
+        "conference"
       ],
-      "display": "The presentation was well received by the audience members."
-    },
-    {
-      "words": [
-        "reading",
-        "diverse",
-        "literature",
-        "helps",
-        "expand",
-        "one's",
-        "perspective",
-        "on",
-        "life"
-      ],
-      "display": "Reading diverse literature helps expand one's perspective on life."
+      "display": "The professor encouraged students to participate in the conference."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，請教有關期末報告的主題選擇問題。",
-    "寄信給宿舍辦公室，詢問有關房租支付的截止日期。",
-    "寄信給圖書館，反映最近借書時遇到的問題。",
-    "寄信給學生會，建議舉辦一場文化交流活動。",
-    "寄信給客服部門，詢問訂單的配送進度。",
-    "寄信給輔導老師，尋求課業上的支持與建議。"
+    "寄信給教授，詢問期末考的範圍與準備建議。",
+    "寄信給宿舍管理處，請求修理損壞的水管。",
+    "寄信給圖書館，詢問書籍的借閱規則。",
+    "寄信給社團負責人，表達參加下一次活動的興趣。",
+    "寄信給客服，反映產品的問題並要求更換。",
+    "寄信給導師，請求指導個人學習計畫。"
   ],
   "discussionPrompts": [
-    "教授問：「你認為科技對人際關係的影響是正面還是負面？」",
-    "教授問：「應該如何評估社會媒體對青少年的影響？」",
-    "教授問：「環境保護與經濟發展之間的衝突該如何解決？」",
-    "教授問：「當代文學是否能夠反映社會現實？」",
-    "教授問：「教育體制是否需要改革以適應未來的需求？」",
-    "教授問：「國際合作對於解決全球性問題的重要性是什麼？」"
+    "教授問：「學生的學習方式應該如何因材施教？」",
+    "教授問：「科技對教育的影響是正面還是負面？」",
+    "教授問：「大學應該如何平衡學術與實習的機會？」",
+    "教授問：「社會媒體對社會運動的影響有多大？」",
+    "教授問：「在當今社會，個人隱私的界限應該如何界定？」",
+    "教授問：「如何看待全球化對地方文化的影響？」"
   ]
 }

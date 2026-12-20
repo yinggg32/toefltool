@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I enjoy reading books on weekends.",
-    "My favorite season is autumn, not summer.",
-    "I often cook dinner for my family at home.",
-    "Traveling to new places broadens my perspective.",
-    "I believe that volunteering helps communities grow.",
-    "Learning a new language can be both fun and challenging.",
-    "Exercising regularly contributes to better physical health.",
-    "Music can influence our mood and inspire creativity.",
-    "Hiking in nature helps me relax and recharge my mind.",
-    "Building strong relationships takes time and effort, but it is rewarding."
+    "I love reading books in my free time.",
+    "My favorite season is autumn because of the colors.",
+    "Traveling to new countries is always an adventure.",
+    "I enjoy cooking different types of cuisine at home.",
+    "Listening to music helps me relax after a long day.",
+    "Gardening is a rewarding hobby that brings me joy.",
+    "Volunteering at the local shelter makes me feel fulfilled.",
+    "Learning a new language can be challenging but fun.",
+    "Spending time with friends is important for my happiness.",
+    "Exploring nature trails allows me to disconnect from technology."
   ],
   "interviewScenarios": [
     {
-      "topic": "旅行計畫",
-      "intro": "You have agreed to take part in a research study about travel planning.",
+      "topic": "旅行經驗",
+      "intro": "You have agreed to take part in a research study about travel experiences.",
       "questions": [
-        "Q1: What is your most memorable travel experience?",
-        "Q2: What challenges do you face when planning a trip?",
-        "Q3: How important do you think travel is for personal growth?",
-        "Q4: What advice would you give someone planning their first trip?"
+        "Q1: Can you share a memorable travel experience you had?",
+        "Q2: What challenges did you face during your travels?",
+        "Q3: How do you feel travel impacts personal growth?",
+        "Q4: What advice would you give someone who wants to travel more?"
       ]
     },
     {
-      "topic": "環保習慣",
-      "intro": "You have agreed to take part in a research study about eco-friendly habits.",
+      "topic": "健康飲食",
+      "intro": "You have agreed to take part in a research study about healthy eating.",
       "questions": [
-        "Q1: What eco-friendly habits do you practice in your daily life?",
-        "Q2: What difficulties have you encountered while trying to be more sustainable?",
-        "Q3: Why do you think it's important for people to adopt eco-friendly practices?",
-        "Q4: What tips would you recommend for someone wanting to live more sustainably?"
+        "Q1: What does a typical healthy meal look like for you?",
+        "Q2: Have you ever struggled to maintain a healthy diet? Why?",
+        "Q3: In your opinion, why is healthy eating important?",
+        "Q4: What tips would you share for someone trying to eat healthier?"
       ]
     },
     {
-      "topic": "興趣與愛好",
-      "intro": "You have agreed to take part in a research study about hobbies.",
+      "topic": "運動習慣",
+      "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
-        "Q1: What hobbies do you enjoy in your free time?",
-        "Q2: What challenges do you face when pursuing your hobbies?",
-        "Q3: How do your hobbies impact your overall well-being?",
-        "Q4: What advice would you give to someone looking to start a new hobby?"
+        "Q1: What type of exercise do you enjoy the most?",
+        "Q2: Have you faced any obstacles in keeping a regular exercise routine?",
+        "Q3: How do you think exercise affects mental health?",
+        "Q4: What suggestions would you give to someone starting an exercise program?"
       ]
     }
   ]
