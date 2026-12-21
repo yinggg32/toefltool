@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "Did you see the new library hours?",
+      "q": "What time does the event start?",
       "options": [
-        "Yes, I think they changed.",
-        "No, I haven't checked.",
-        "I heard they are longer.",
-        "What's the reason for the change?"
+        "At 3 PM",
+        "In ten minutes",
+        "Right after lunch",
+        "Not sure yet"
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hi, did you hear about the new library hours?\nAdvisor: Yes, they extended them for finals week. It's great news.\nStudent: Really? What are the new hours?\nAdvisor: They're open 24 hours starting next week until finals end.",
+    "transcript": "Student: Hi, I heard there's a guest speaker today. \nAdvisor: Yes, the lecture starts at 3 PM in the auditorium. \nStudent: What’s the topic? \nAdvisor: It’s about renewable energy solutions.",
     "questions": [
       {
-        "q": "What change was made to the library?",
+        "q": "What is the topic of the lecture?",
         "options": [
-          "It will be open 24 hours.",
-          "It will close earlier.",
-          "It has more study rooms.",
-          "It has fewer computers."
+          "Renewable energy solutions",
+          "Climate change policies",
+          "Fossil fuels advantages",
+          "Nuclear energy risks"
         ],
         "correctIndex": 0,
-        "explain": "圖書館的開放時間變成24小時。"
+        "explain": "這次講座的主題是可再生能源解決方案。"
       },
       {
-        "q": "When do the new hours start?",
+        "q": "Where will the lecture take place?",
         "options": [
-          "Next week.",
-          "This weekend.",
-          "After finals.",
-          "In two weeks."
+          "In the library",
+          "In the auditorium",
+          "In the science building",
+          "In the cafeteria"
         ],
-        "correctIndex": 0,
-        "explain": "新開放時間從下週開始。"
+        "correctIndex": 1,
+        "explain": "講座將在禮堂舉行。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students: Starting next week, the library will operate 24 hours a day through the end of finals. Be sure to take advantage of this extended access to study resources. Thank you.",
+    "transcript": "Attention students, please be reminded that the annual science fair will be held this Friday in the main hall. Participants must submit their projects by Thursday evening. We look forward to seeing your innovative ideas!",
     "questions": [
       {
-        "q": "What is the main purpose of the announcement?",
+        "q": "When is the science fair?",
         "options": [
-          "To inform about library hours.",
-          "To discuss finals schedule.",
-          "To encourage library usage.",
-          "To announce a new study program."
+          "This Friday",
+          "Next Monday",
+          "Tomorrow",
+          "Last Friday"
         ],
         "correctIndex": 0,
-        "explain": "公告的主要目的是告訴學生圖書館的開放時間。"
+        "explain": "科學展將在本週五舉行。"
       },
       {
-        "q": "How long will the library be open 24 hours?",
+        "q": "When must projects be submitted?",
         "options": [
-          "Until midterms.",
-          "Through finals week.",
-          "For a month.",
-          "Only weekends."
+          "By Thursday evening",
+          "By Friday morning",
+          "By Wednesday noon",
+          "By Tuesday night"
         ],
-        "correctIndex": 1,
-        "explain": "圖書館將在期末考試期間開放24小時。"
+        "correctIndex": 0,
+        "explain": "項目必須在週四晚上提交。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, I want to discuss the concept of ecosystem services. Ecosystem services are the benefits that humans receive from natural environments. These include provisioning services like food and water, regulating services such as climate regulation, cultural services that provide recreational opportunities, and supporting services like nutrient cycling. Understanding these services is crucial for environmental conservation efforts. By recognizing the value of ecosystems, we can make informed decisions to protect our natural resources and ensure sustainability for future generations.",
+    "transcript": "Today, I will discuss the importance of biodiversity in ecosystems. Biodiversity refers to the variety of life forms on Earth, encompassing different species, genetic variations, and ecosystems. Higher biodiversity leads to greater resilience against environmental changes, ensuring that ecosystems can adapt and survive. For example, a diverse ecosystem can recover from disturbances like wildfires or floods more effectively than a less diverse one. Moreover, biodiversity also supports ecosystem services such as pollination, nutrient cycling, and climate regulation, which are vital for human survival. Protecting biodiversity is essential for maintaining the balance of our planet.",
     "questions": [
       {
-        "q": "What are provisioning services?",
+        "q": "What is biodiversity?",
         "options": [
-          "Services that regulate climate.",
-          "Services that provide food and water.",
-          "Services that offer recreational opportunities.",
-          "Services that cycle nutrients."
+          "Variety of life forms",
+          "Only plant species",
+          "Animal population density",
+          "Ecosystem size"
+        ],
+        "correctIndex": 0,
+        "explain": "生物多樣性是指地球上各種生命形式的多樣性。"
+      },
+      {
+        "q": "Why is higher biodiversity important?",
+        "options": [
+          "Increases pollution",
+          "Enhances ecosystem resilience",
+          "Reduces species competition",
+          "Limits habitat availability"
         ],
         "correctIndex": 1,
-        "explain": "提供服務是指提供食物和水的服務。"
+        "explain": "更高的生物多樣性增強生態系統的恢復力。"
       },
       {
-        "q": "Why is understanding ecosystem services important?",
+        "q": "What can a diverse ecosystem do better than a less diverse one?",
         "options": [
-          "To understand local wildlife.",
-          "To improve agricultural practices.",
-          "To protect natural resources.",
-          "To build more buildings."
+          "Support more wildlife",
+          "Recover from disturbances",
+          "Grow larger plants",
+          "Provide more food"
         ],
-        "correctIndex": 2,
-        "explain": "了解生態系統服務對保護自然資源很重要。"
+        "correctIndex": 1,
+        "explain": "多樣的生態系統能更有效地從干擾中恢復過來。"
       },
       {
-        "q": "Which of the following is not an ecosystem service?",
+        "q": "What are some ecosystem services mentioned?",
         "options": [
-          "Nutrient cycling.",
-          "Food production.",
-          "Air pollution control.",
-          "Recreational opportunities."
+          "Water purification",
+          "Soil erosion",
+          "Flood prevention",
+          "Pollination"
         ],
-        "correctIndex": 2,
-        "explain": "空氣污染控制不是生態系統服務的一部分。"
-      },
-      {
-        "q": "What is an example of a cultural service?",
-        "options": [
-          "Water supply.",
-          "Climate regulation.",
-          "Recreational activities.",
-          "Soil fertility."
-        ],
-        "correctIndex": 2,
-        "explain": "休閒活動是文化服務的例子。"
+        "correctIndex": 3,
+        "explain": "講座中提到的生態系統服務包括授粉。"
       }
     ]
   }

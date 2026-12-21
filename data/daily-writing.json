@@ -2,17 +2,81 @@
   "buildSentences": [
     {
       "words": [
+        "students",
+        "engage",
+        "in",
+        "active",
+        "learning",
+        "to",
+        "improve",
+        "skills"
+      ],
+      "display": "Students engage in active learning to improve skills."
+    },
+    {
+      "words": [
         "the",
         "research",
-        "project",
-        "was",
-        "completed",
-        "successfully",
-        "by",
-        "the",
-        "team"
+        "team",
+        "analyze",
+        "data",
+        "to",
+        "find",
+        "solutions"
       ],
-      "display": "The research project was completed successfully by the team."
+      "display": "The research team analyzes data to find solutions."
+    },
+    {
+      "words": [
+        "books",
+        "are",
+        "available",
+        "in",
+        "the",
+        "library",
+        "for",
+        "students"
+      ],
+      "display": "Books are available in the library for students."
+    },
+    {
+      "words": [
+        "the",
+        "professor",
+        "explained",
+        "complex",
+        "concepts",
+        "with",
+        "great",
+        "clarity"
+      ],
+      "display": "The professor explained complex concepts with great clarity."
+    },
+    {
+      "words": [
+        "participating",
+        "in",
+        "extracurricular",
+        "activities",
+        "helps",
+        "students",
+        "develop",
+        "skills"
+      ],
+      "display": "Participating in extracurricular activities helps students develop skills."
+    },
+    {
+      "words": [
+        "the",
+        "conference",
+        "will",
+        "focus",
+        "on",
+        "sustainability",
+        "and",
+        "innovation"
+      ],
+      "display": "The conference will focus on sustainability and innovation."
     },
     {
       "words": [
@@ -22,115 +86,40 @@
         "the",
         "assignment",
         "by",
-        "friday",
-        "at",
-        "noon"
+        "the",
+        "deadline"
       ],
-      "display": "Students must submit the assignment by Friday at noon."
+      "display": "Students must submit the assignment by the deadline."
     },
     {
       "words": [
         "the",
-        "library",
+        "debate",
         "will",
-        "be",
-        "closed",
-        "for",
-        "renovation",
-        "next",
-        "month"
-      ],
-      "display": "The library will be closed for renovation next month."
-    },
-    {
-      "words": [
-        "i",
-        "would",
-        "like",
-        "to",
-        "discuss",
-        "my",
-        "research",
-        "findings",
-        "with",
-        "you"
-      ],
-      "display": "I would like to discuss my research findings with you."
-    },
-    {
-      "words": [
-        "the",
-        "club",
-        "meeting",
-        "is",
-        "scheduled",
-        "for",
-        "next",
-        "thursday",
-        "at",
-        "five"
-      ],
-      "display": "The club meeting is scheduled for next Thursday at five."
-    },
-    {
-      "words": [
-        "please",
-        "send",
-        "me",
-        "the",
-        "details",
-        "about",
-        "the",
-        "upcoming",
-        "workshop"
-      ],
-      "display": "Please send me the details about the upcoming workshop."
-    },
-    {
-      "words": [
-        "she",
-        "decided",
-        "to",
-        "take",
-        "a",
-        "year",
-        "off",
-        "to",
-        "travel",
+        "address",
+        "climate",
+        "change",
         "and",
-        "volunteer"
+        "its",
+        "impact"
       ],
-      "display": "She decided to take a year off to travel and volunteer."
-    },
-    {
-      "words": [
-        "the",
-        "professor",
-        "encouraged",
-        "students",
-        "to",
-        "participate",
-        "in",
-        "the",
-        "conference"
-      ],
-      "display": "The professor encouraged students to participate in the conference."
+      "display": "The debate will address climate change and its impact."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，詢問期末考的範圍與準備建議。",
-    "寄信給宿舍管理處，請求修理損壞的水管。",
-    "寄信給圖書館，詢問書籍的借閱規則。",
-    "寄信給社團負責人，表達參加下一次活動的興趣。",
-    "寄信給客服，反映產品的問題並要求更換。",
-    "寄信給導師，請求指導個人學習計畫。"
+    "寄信給教授，詢問關於期末報告的指導意見。",
+    "寄信給宿舍辦公室，請求更換房間的手續。",
+    "寄信給圖書館，詢問延遲歸還書籍的罰款問題。",
+    "寄信給學校社團，報名參加即將舉行的活動。",
+    "寄信給客服，反映產品的問題並要求退款。",
+    "寄信給班主任，請求請假參加家庭緊急事件。"
   ],
   "discussionPrompts": [
-    "教授問：「學生的學習方式應該如何因材施教？」",
-    "教授問：「科技對教育的影響是正面還是負面？」",
-    "教授問：「大學應該如何平衡學術與實習的機會？」",
-    "教授問：「社會媒體對社會運動的影響有多大？」",
-    "教授問：「在當今社會，個人隱私的界限應該如何界定？」",
-    "教授問：「如何看待全球化對地方文化的影響？」"
+    "教授問：「社交媒體對青少年心理健康有何影響？」",
+    "教授問：「科技進步是否使人類生活更好？」",
+    "教授問：「全球化對文化多樣性有何影響？」",
+    "教授問：「應該如何有效解決氣候變化問題？」",
+    "教授問：「教育制度需要改革嗎？如果需要，該如何進行？」",
+    "教授問：「人類應該如何看待人工智慧的發展？」"
   ]
 }

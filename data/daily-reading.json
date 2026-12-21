@@ -2,95 +2,101 @@
   "cloze": {
     "segments": [
       {
-        "text": "The process of photosynthesis is essential for supporting life on Earth. Plants utilize sunlight to convert carbon dioxide and water into glucose and oxygen. This biochemical reaction occurs primarily in the chloroplasts, where chlorophyll absorbs light energy. The overall equation for photosynthesis can be summarized as CO2 + H2O + light energy → "
+        "text": "The process of photosynthesis is essential for life on Earth, as it converts solar energy into chemical energy. Plants absorb sunlight through chlorophyll, which is primarily found in the lea"
       },
       {
-        "blank": "gluco"
+        "blank": "ves"
       },
       {
-        "text": "se + O2. This conversion not only provides energy for plants, but also releases oxygen into the atmosphere, which is crucial for the survival of most living organisms. Furthermore, photosynthesis plays a significant role in the carbon cycle. It helps mitigate climate change by absorbing atmospheric CO2, thereby reducing the greenhouse effect. Scientists continue to study photosynthesis to understand its "
+        "text": ", and use this energy to transform carbon dioxide from the atmosphere and water from the soil into glucose and oxygen. This glucose serves as food for the plant, while oxygen is released back into the atm"
       },
       {
-        "blank": "mecha"
+        "blank": "osphere"
       },
       {
-        "text": "nisms and improve agricultural practices. Innovations in this field could lead to enhanced crop yields and more efficient energy production, addressing food security and energy demands globally."
+        "text": ". The significance of photosynthesis extends beyond mere plant life; it also supports nearly all ecosystems. Herbivores rely on plants for nourishment, and in turn, carnivores depend on herbivores for sustenance. Thus, photosynthesis is a fundamental process that sustains life by maintaining the energy flow within an ecosys"
+      },
+      {
+        "blank": "tem."
+      },
+      {
+        "text": " In summary, the intricate balance created by photosynthesis is vital not only for plants but for all organisms on our planet."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is a crucial process that sustains life by converting sunlight into chemical energy. It occurs in plants and some algae, allowing them to produce glucose while releasing oxygen as a by-product. This process not only supports the plant's metabolism but also plays a significant role in regulating atmospheric gases. Understanding photosynthesis can lead to advancements in agriculture and renewable energy.",
+    "passage": "Photosynthesis is a process where green plants, algae, and some bacteria convert light energy into chemical energy. This process occurs mainly in the leaves, where chlorophyll captures sunlight. Through photosynthesis, plants take in carbon dioxide and release oxygen, playing a crucial role in the carbon cycle. The glucose produced is vital for plant growth and serves as a primary energy source for many living organisms, making it foundational to food webs. Understanding this process is key in fields such as agriculture and environmental science.",
     "questions": [
       {
         "q": "What is the main idea of the passage?",
         "options": [
-          "Photosynthesis is important for life.",
+          "Photosynthesis is essential for life.",
           "Plants only produce glucose.",
-          "Oxygen is not essential for life.",
-          "Photosynthesis occurs only in algae."
+          "Only some bacteria can photosynthesize.",
+          "Photosynthesis occurs in roots."
         ],
         "correctIndex": 0,
-        "explain": "這段文字主要說明光合作用對生命的重要性。"
+        "explain": "這段文字的主要思想是光合作用對生命至關重要。"
       },
       {
-        "q": "What do plants release as a by-product of photosynthesis?",
+        "q": "Where does photosynthesis primarily take place?",
         "options": [
-          "Glucose",
-          "Carbon dioxide",
-          "Oxygen",
-          "Nitrogen"
+          "In the roots.",
+          "In the stems.",
+          "In the leaves.",
+          "In the flowers."
         ],
         "correctIndex": 2,
-        "explain": "植物在光合作用過程中釋放氧氣作為副產品。"
+        "explain": "光合作用主要發生在植物的葉子中。"
       },
       {
-        "q": "What can be inferred about the relationship between photosynthesis and climate change?",
+        "q": "What can be inferred about the relationship between herbivores and plants?",
         "options": [
-          "Photosynthesis increases greenhouse gases.",
-          "Photosynthesis has no effect on climate change.",
-          "Photosynthesis can help reduce carbon dioxide levels.",
-          "Climate change does not affect photosynthesis."
-        ],
-        "correctIndex": 2,
-        "explain": "可以推斷光合作用可以幫助降低二氧化碳水平，從而減少氣候變化。"
-      },
-      {
-        "q": "What does the term 'biochemical reaction' refer to in the passage?",
-        "options": [
-          "A process involving mechanical devices.",
-          "A reaction involving living organisms.",
-          "A chemical reaction in a laboratory setting.",
-          "A reaction that occurs without energy."
+          "Herbivores do not need plants.",
+          "Herbivores depend on plants for food.",
+          "Plants are harmful to herbivores.",
+          "Herbivores can survive without plants."
         ],
         "correctIndex": 1,
-        "explain": "生化反應指的是涉及生物體的反應。"
+        "explain": "可以推斷草食動物依賴植物作為食物。"
+      },
+      {
+        "q": "What does 'sustenance' in the passage most likely mean?",
+        "options": [
+          "Food.",
+          "Energy source.",
+          "Water supply.",
+          "Oxygen."
+        ],
+        "correctIndex": 0,
+        "explain": "'Sustenance' 在這段文字中最可能的意思是食物。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The library will be closed for maintenance this Saturday from 8 AM to 4 PM. Please plan accordingly and return any overdue books before this date. We apologize for the inconvenience!",
+    "passage": "Attention students: The library will be closed for maintenance on Friday from 9 AM to 5 PM. We apologize for any inconvenience this may cause. Please plan accordingly and return any borrowed materials before this time.",
     "questions": [
       {
         "q": "When will the library be closed?",
         "options": [
-          "This Saturday",
-          "Next Monday",
-          "Today",
-          "Next weekend"
-        ],
-        "correctIndex": 0,
-        "explain": "圖書館將在本周六關閉。"
-      },
-      {
-        "q": "What should students do before the library closure?",
-        "options": [
-          "Borrow more books",
-          "Return overdue books",
-          "Study in the library",
-          "Attend a meeting"
+          "On Thursday.",
+          "On Friday.",
+          "On Saturday.",
+          "On Sunday."
         ],
         "correctIndex": 1,
-        "explain": "學生應在圖書館關閉之前歸還任何逾期的書籍。"
+        "explain": "圖書館將於星期五關閉。"
+      },
+      {
+        "q": "What should students do before the library closes?",
+        "options": [
+          "Borrow new books.",
+          "Return borrowed materials.",
+          "Study for exams.",
+          "Attend a seminar."
+        ],
+        "correctIndex": 1,
+        "explain": "學生應在圖書館關閉前歸還借用的材料。"
       }
     ]
   }
