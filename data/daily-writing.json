@@ -2,124 +2,126 @@
   "buildSentences": [
     {
       "words": [
+        "the",
         "students",
-        "engage",
-        "in",
-        "active",
-        "learning",
-        "to",
-        "improve",
-        "skills"
+        "have",
+        "submitted",
+        "their",
+        "assignments",
+        "on",
+        "time"
       ],
-      "display": "Students engage in active learning to improve skills."
+      "display": "The students have submitted their assignments on time."
+    },
+    {
+      "words": [
+        "i",
+        "would",
+        "like",
+        "to",
+        "discuss",
+        "the",
+        "upcoming",
+        "project"
+      ],
+      "display": "I would like to discuss the upcoming project."
     },
     {
       "words": [
         "the",
-        "research",
-        "team",
-        "analyze",
-        "data",
-        "to",
-        "find",
-        "solutions"
+        "researchers",
+        "found",
+        "significant",
+        "results",
+        "from",
+        "the",
+        "experiment"
       ],
-      "display": "The research team analyzes data to find solutions."
+      "display": "The researchers found significant results from the experiment."
     },
     {
       "words": [
-        "books",
-        "are",
-        "available",
-        "in",
+        "she",
+        "plans",
+        "to",
+        "attend",
         "the",
-        "library",
-        "for",
-        "students"
+        "conference",
+        "next",
+        "month"
       ],
-      "display": "Books are available in the library for students."
+      "display": "She plans to attend the conference next month."
     },
     {
       "words": [
         "the",
         "professor",
-        "explained",
-        "complex",
-        "concepts",
-        "with",
-        "great",
-        "clarity"
-      ],
-      "display": "The professor explained complex concepts with great clarity."
-    },
-    {
-      "words": [
-        "participating",
+        "encouraged",
+        "students",
+        "to",
+        "participate",
         "in",
-        "extracurricular",
-        "activities",
-        "helps",
-        "students",
-        "develop",
-        "skills"
+        "the",
+        "workshop"
       ],
-      "display": "Participating in extracurricular activities helps students develop skills."
+      "display": "The professor encouraged students to participate in the workshop."
+    },
+    {
+      "words": [
+        "they",
+        "need",
+        "to",
+        "prepare",
+        "for",
+        "the",
+        "final",
+        "examinations"
+      ],
+      "display": "They need to prepare for the final examinations."
     },
     {
       "words": [
         "the",
-        "conference",
+        "team",
         "will",
-        "focus",
-        "on",
-        "sustainability",
-        "and",
-        "innovation"
+        "present",
+        "their",
+        "findings",
+        "at",
+        "the",
+        "meeting"
       ],
-      "display": "The conference will focus on sustainability and innovation."
+      "display": "The team will present their findings at the meeting."
     },
     {
       "words": [
-        "students",
-        "must",
-        "submit",
+        "he",
+        "is",
+        "interested",
+        "in",
+        "learning",
+        "more",
+        "about",
         "the",
-        "assignment",
-        "by",
-        "the",
-        "deadline"
+        "subject"
       ],
-      "display": "Students must submit the assignment by the deadline."
-    },
-    {
-      "words": [
-        "the",
-        "debate",
-        "will",
-        "address",
-        "climate",
-        "change",
-        "and",
-        "its",
-        "impact"
-      ],
-      "display": "The debate will address climate change and its impact."
+      "display": "He is interested in learning more about the subject."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，詢問關於期末報告的指導意見。",
-    "寄信給宿舍辦公室，請求更換房間的手續。",
-    "寄信給圖書館，詢問延遲歸還書籍的罰款問題。",
-    "寄信給學校社團，報名參加即將舉行的活動。",
-    "寄信給客服，反映產品的問題並要求退款。",
-    "寄信給班主任，請求請假參加家庭緊急事件。"
+    "寄信給教授，請求延遲提交期末報告的截止日期。",
+    "寄信給宿舍辦公室，詢問租約延長的程序。",
+    "寄信給圖書館，詢問如何借閱電子書。",
+    "寄信給社團主席，表達對加入社團的興趣。",
+    "寄信給客服，請求退款並解釋原因。",
+    "寄信給導師，請求指導如何選擇下一學期的課程。"
   ],
   "discussionPrompts": [
-    "教授問：「社交媒體對青少年心理健康有何影響？」",
-    "教授問：「科技進步是否使人類生活更好？」",
-    "教授問：「全球化對文化多樣性有何影響？」",
-    "教授問：「應該如何有效解決氣候變化問題？」",
-    "教授問：「教育制度需要改革嗎？如果需要，該如何進行？」",
-    "教授問：「人類應該如何看待人工智慧的發展？」"
+    "教授問：「學生應該如何平衡學業和社交活動？」",
+    "教授問：「科技的發展對教育有何影響？」",
+    "教授問：「環保政策是否應該優先於經濟增長？」",
+    "教授問：「大學教育的目的應該是什麼？」",
+    "教授問：「文化多樣性在社會中的重要性為何？」",
+    "教授問：「藝術在現代社會中扮演什麼角色？」"
   ]
 }

@@ -11542,5 +11542,53 @@
     "zh": "模仿",
     "ex": "Mimicry in language can enhance interpersonal communication by reflecting the speech patterns of others.",
     "cat": "📰 每日新詞：linguistics"
+  },
+  {
+    "word": "elevation",
+    "pos": "n.",
+    "root": "高度 elevation",
+    "zh": "高度",
+    "ex": "The elevation of the structure was designed to maximize natural light.",
+    "cat": "📰 每日新詞：art and architecture"
+  },
+  {
+    "word": "formality",
+    "pos": "n.",
+    "root": "正式 formal + -ity",
+    "zh": "正式性",
+    "ex": "The formality of the architecture reflects the historical significance of the institution.",
+    "cat": "📰 每日新詞：art and architecture"
+  },
+  {
+    "word": "juxtapose",
+    "pos": "v.",
+    "root": "并列 juxtapose",
+    "zh": "并列",
+    "ex": "To juxtapose different artistic styles can create unexpected interpretations.",
+    "cat": "📰 每日新詞：art and architecture"
+  },
+  {
+    "word": "kinetic",
+    "pos": "adj.",
+    "root": "运动 kinetic",
+    "zh": "运动的",
+    "ex": "Kinetic sculptures engage viewers by incorporating movement into their design.",
+    "cat": "📰 每日新詞：art and architecture"
+  },
+  {
+    "word": "niche",
+    "pos": "n.",
+    "root": "利基 niche",
+    "zh": "合适的领域",
+    "ex": "The artist found her niche in creating large-scale public installations.",
+    "cat": "📰 每日新詞：art and architecture"
+  },
+  {
+    "word": "overlay",
+    "pos": "n./v.",
+    "root": "覆盖 overlay",
+    "zh": "覆盖",
+    "ex": "The overlay of colors in the painting creates a dynamic visual effect.",
+    "cat": "📰 每日新詞：art and architecture"
   }
 ]

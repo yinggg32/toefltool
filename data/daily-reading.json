@@ -2,101 +2,113 @@
   "cloze": {
     "segments": [
       {
-        "text": "The process of photosynthesis is essential for life on Earth, as it converts solar energy into chemical energy. Plants absorb sunlight through chlorophyll, which is primarily found in the lea"
+        "text": "The concept of "
       },
       {
-        "blank": "ves"
+        "blank": "neuro"
       },
       {
-        "text": ", and use this energy to transform carbon dioxide from the atmosphere and water from the soil into glucose and oxygen. This glucose serves as food for the plant, while oxygen is released back into the atm"
+        "text": "plasticity refers to the brain's ability to adapt and "
       },
       {
-        "blank": "osphere"
+        "blank": "reorgan"
       },
       {
-        "text": ". The significance of photosynthesis extends beyond mere plant life; it also supports nearly all ecosystems. Herbivores rely on plants for nourishment, and in turn, carnivores depend on herbivores for sustenance. Thus, photosynthesis is a fundamental process that sustains life by maintaining the energy flow within an ecosys"
+        "text": "ize itself throughout an individual's life. This phenomenon is crucial for learning, memory, and recovery from injury. Research indicates that neuronal connections can strengthen or weaken based on experiences and environmental "
       },
       {
-        "blank": "tem."
+        "blank": "stimuli"
       },
       {
-        "text": " In summary, the intricate balance created by photosynthesis is vital not only for plants but for all organisms on our planet."
+        "text": ". For instance, practicing a skill repeatedly can lead to changes in the brain's structure, enhancing performance. Conversely, lack of activity can result in a decline in these neural "
+      },
+      {
+        "blank": "connec"
+      },
+      {
+        "text": "tions. Understanding neuroplasticity offers insights into rehabilitation strategies for those suffering from brain injuries or cognitive "
+      },
+      {
+        "blank": "disord"
+      },
+      {
+        "text": "ers, emphasizing the importance of engaging in cognitive and physical activities to promote brain health."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is a process where green plants, algae, and some bacteria convert light energy into chemical energy. This process occurs mainly in the leaves, where chlorophyll captures sunlight. Through photosynthesis, plants take in carbon dioxide and release oxygen, playing a crucial role in the carbon cycle. The glucose produced is vital for plant growth and serves as a primary energy source for many living organisms, making it foundational to food webs. Understanding this process is key in fields such as agriculture and environmental science.",
+    "passage": "Neuroplasticity is a significant area of study in neuroscience. It describes the brain's capacity to change and adapt in response to new experiences or injuries. This adaptability is essential for learning and memory formation. Researchers are exploring how neuroplasticity can aid in recovery from traumatic brain injuries and the effects of aging on cognitive functions. By harnessing this knowledge, new therapies are being developed to enhance brain recovery processes in individuals facing cognitive challenges.",
     "questions": [
       {
         "q": "What is the main idea of the passage?",
         "options": [
-          "Photosynthesis is essential for life.",
-          "Plants only produce glucose.",
-          "Only some bacteria can photosynthesize.",
-          "Photosynthesis occurs in roots."
+          "Neuroplasticity helps in learning and recovery",
+          "Neuroplasticity is only important for young brains",
+          "Neuroplasticity has no effect on memory",
+          "Neuroplasticity is a new concept"
         ],
         "correctIndex": 0,
-        "explain": "這段文字的主要思想是光合作用對生命至關重要。"
+        "explain": "這段文字的主要思想是神經可塑性在學習和恢復中的重要性。"
       },
       {
-        "q": "Where does photosynthesis primarily take place?",
+        "q": "What does the passage suggest about practicing a skill?",
         "options": [
-          "In the roots.",
-          "In the stems.",
-          "In the leaves.",
-          "In the flowers."
-        ],
-        "correctIndex": 2,
-        "explain": "光合作用主要發生在植物的葉子中。"
-      },
-      {
-        "q": "What can be inferred about the relationship between herbivores and plants?",
-        "options": [
-          "Herbivores do not need plants.",
-          "Herbivores depend on plants for food.",
-          "Plants are harmful to herbivores.",
-          "Herbivores can survive without plants."
+          "It has no effect on the brain",
+          "It can strengthen neural connections",
+          "It can weaken neural connections",
+          "It is detrimental to brain health"
         ],
         "correctIndex": 1,
-        "explain": "可以推斷草食動物依賴植物作為食物。"
+        "explain": "這段文字表明反复練習技能可以增強神經連接。"
       },
       {
-        "q": "What does 'sustenance' in the passage most likely mean?",
+        "q": "What can be inferred about aging and neuroplasticity?",
         "options": [
-          "Food.",
-          "Energy source.",
-          "Water supply.",
-          "Oxygen."
+          "Aging has no impact on neuroplasticity",
+          "Neuroplasticity declines with age",
+          "Neuroplasticity improves with age",
+          "Aging enhances neuroplasticity"
         ],
-        "correctIndex": 0,
-        "explain": "'Sustenance' 在這段文字中最可能的意思是食物。"
+        "correctIndex": 1,
+        "explain": "可以推斷的是，隨著年齡的增長，神經可塑性會下降。"
+      },
+      {
+        "q": "What does the term 'rehabilitation' most likely mean in this context?",
+        "options": [
+          "Process of learning",
+          "Process of recovery",
+          "Process of observation",
+          "Process of teaching"
+        ],
+        "correctIndex": 1,
+        "explain": "在這裡，'康復'指的是從傷害或疾病中恢復的過程。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students: The library will be closed for maintenance on Friday from 9 AM to 5 PM. We apologize for any inconvenience this may cause. Please plan accordingly and return any borrowed materials before this time.",
+    "passage": "Attention students! The campus library will be closed for maintenance this Saturday from 9 AM to 5 PM. Please plan accordingly and ensure you check out any needed materials before the closure. Thank you for your understanding!",
     "questions": [
       {
-        "q": "When will the library be closed?",
+        "q": "When will the campus library be closed?",
         "options": [
-          "On Thursday.",
-          "On Friday.",
-          "On Saturday.",
-          "On Sunday."
+          "This Saturday",
+          "Next Monday",
+          "This Friday",
+          "Next Saturday"
         ],
-        "correctIndex": 1,
-        "explain": "圖書館將於星期五關閉。"
+        "correctIndex": 0,
+        "explain": "這個問題的答案是本週六，因為公告中提到會在這一天關閉。"
       },
       {
-        "q": "What should students do before the library closes?",
+        "q": "What should students do before the library closure?",
         "options": [
-          "Borrow new books.",
-          "Return borrowed materials.",
-          "Study for exams.",
-          "Attend a seminar."
+          "Return all books",
+          "Check out needed materials",
+          "Study in the library",
+          "Attend a maintenance meeting"
         ],
         "correctIndex": 1,
-        "explain": "學生應在圖書館關閉前歸還借用的材料。"
+        "explain": "學生應該在圖書館關閉之前檢查並借用所需的材料。"
       }
     ]
   }

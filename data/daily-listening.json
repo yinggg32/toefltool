@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time does the event start?",
+      "q": "What time is the meeting?",
       "options": [
-        "At 3 PM",
-        "In ten minutes",
-        "Right after lunch",
-        "Not sure yet"
+        "At 3 PM.",
+        "It’s tomorrow.",
+        "In the main hall.",
+        "I forgot."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hi, I heard there's a guest speaker today. \nAdvisor: Yes, the lecture starts at 3 PM in the auditorium. \nStudent: What’s the topic? \nAdvisor: It’s about renewable energy solutions.",
+    "transcript": "Student: Hi, Professor! I wanted to ask about the upcoming exam.\nProfessor: Sure! What would you like to know?\nStudent: I’m curious about the topics we should focus on.\nProfessor: The exam will cover everything from the last three chapters.",
     "questions": [
       {
-        "q": "What is the topic of the lecture?",
+        "q": "What is the purpose of the conversation?",
         "options": [
-          "Renewable energy solutions",
-          "Climate change policies",
-          "Fossil fuels advantages",
-          "Nuclear energy risks"
+          "To discuss an exam.",
+          "To schedule a meeting.",
+          "To talk about grades.",
+          "To change a course."
         ],
         "correctIndex": 0,
-        "explain": "這次講座的主題是可再生能源解決方案。"
+        "explain": "這段對話是關於即將到來的考試。"
       },
       {
-        "q": "Where will the lecture take place?",
+        "q": "Which chapters will be on the exam?",
         "options": [
-          "In the library",
-          "In the auditorium",
-          "In the science building",
-          "In the cafeteria"
+          "First two chapters.",
+          "Last three chapters.",
+          "Only the first chapter.",
+          "All chapters."
         ],
         "correctIndex": 1,
-        "explain": "講座將在禮堂舉行。"
+        "explain": "考試將涵蓋最後三個章節。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students, please be reminded that the annual science fair will be held this Friday in the main hall. Participants must submit their projects by Thursday evening. We look forward to seeing your innovative ideas!",
+    "transcript": "Attention students! The library will be closed this Friday for maintenance. Please plan accordingly and make sure to return any borrowed materials before then. We apologize for any inconvenience.",
     "questions": [
       {
-        "q": "When is the science fair?",
+        "q": "Why will the library be closed?",
         "options": [
-          "This Friday",
-          "Next Monday",
-          "Tomorrow",
-          "Last Friday"
+          "For a holiday.",
+          "For maintenance.",
+          "For an event.",
+          "For staff training."
         ],
-        "correctIndex": 0,
-        "explain": "科學展將在本週五舉行。"
+        "correctIndex": 1,
+        "explain": "圖書館本週五因維修而關閉。"
       },
       {
-        "q": "When must projects be submitted?",
+        "q": "What should students do before Friday?",
         "options": [
-          "By Thursday evening",
-          "By Friday morning",
-          "By Wednesday noon",
-          "By Tuesday night"
+          "Take a study break.",
+          "Return borrowed materials.",
+          "Reserve a study room.",
+          "Check out new books."
         ],
-        "correctIndex": 0,
-        "explain": "項目必須在週四晚上提交。"
+        "correctIndex": 1,
+        "explain": "學生應在星期五之前歸還借出的材料。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, I will discuss the importance of biodiversity in ecosystems. Biodiversity refers to the variety of life forms on Earth, encompassing different species, genetic variations, and ecosystems. Higher biodiversity leads to greater resilience against environmental changes, ensuring that ecosystems can adapt and survive. For example, a diverse ecosystem can recover from disturbances like wildfires or floods more effectively than a less diverse one. Moreover, biodiversity also supports ecosystem services such as pollination, nutrient cycling, and climate regulation, which are vital for human survival. Protecting biodiversity is essential for maintaining the balance of our planet.",
+    "transcript": "Today, I want to discuss the concept of biodiversity. Biodiversity refers to the variety of life found on Earth, including the different species of plants, animals, and microorganisms. It plays a crucial role in maintaining ecosystem health, providing resources such as food, clean water, and medicines. Biodiversity also contributes to ecological stability, enabling ecosystems to recover from disturbances. As human activities continue to threaten biodiversity, it’s essential to understand its importance and promote conservation efforts to protect our planet’s natural heritage.",
     "questions": [
       {
         "q": "What is biodiversity?",
         "options": [
-          "Variety of life forms",
-          "Only plant species",
-          "Animal population density",
-          "Ecosystem size"
+          "Variety of life on Earth.",
+          "A type of ecosystem.",
+          "A conservation method.",
+          "A scientific study."
         ],
         "correctIndex": 0,
-        "explain": "生物多樣性是指地球上各種生命形式的多樣性。"
+        "explain": "生物多樣性是地球上生命的多樣性。"
       },
       {
-        "q": "Why is higher biodiversity important?",
+        "q": "Why is biodiversity important?",
         "options": [
-          "Increases pollution",
-          "Enhances ecosystem resilience",
-          "Reduces species competition",
-          "Limits habitat availability"
+          "It increases pollution.",
+          "It supports ecosystem health.",
+          "It reduces species variety.",
+          "It makes ecosystems weaker."
         ],
         "correctIndex": 1,
-        "explain": "更高的生物多樣性增強生態系統的恢復力。"
+        "explain": "生物多樣性對維持生態系統健康至關重要。"
       },
       {
-        "q": "What can a diverse ecosystem do better than a less diverse one?",
+        "q": "What role does biodiversity play in food supply?",
         "options": [
-          "Support more wildlife",
-          "Recover from disturbances",
-          "Grow larger plants",
-          "Provide more food"
+          "It decreases food options.",
+          "It provides food resources.",
+          "It complicates agriculture.",
+          "It creates food shortages."
         ],
         "correctIndex": 1,
-        "explain": "多樣的生態系統能更有效地從干擾中恢復過來。"
+        "explain": "生物多樣性提供食物資源。"
       },
       {
-        "q": "What are some ecosystem services mentioned?",
+        "q": "What threats does biodiversity face?",
         "options": [
-          "Water purification",
-          "Soil erosion",
-          "Flood prevention",
-          "Pollination"
+          "Natural disasters.",
+          "Human activities.",
+          "Weather changes.",
+          "Animal migrations."
         ],
-        "correctIndex": 3,
-        "explain": "講座中提到的生態系統服務包括授粉。"
+        "correctIndex": 1,
+        "explain": "人類活動持續威脅生物多樣性。"
       }
     ]
   }
