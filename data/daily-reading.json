@@ -2,113 +2,113 @@
   "cloze": {
     "segments": [
       {
-        "text": "The concept of "
+        "text": "Photosynthesis is the process by which plants use sunlight to convert carbon dioxide and water into glucose and oxygen. This process is essential for life on Earth, as it provides the primary energy source for nearly all organisms. During photosynthesis, light energy is captured by chlorophyll, a green pigment found in the leaves. The overall equation can be simplified to show that carbon dioxide and water are transformed into glucose, while oxygen is released as a byproduct. This transformation occurs in two main stages: the light-dependent reactions and the light-independent reactions. The former involves the absorption of light, while the latter is concerned with the synthesis of sugars. Thus, photosynthesis plays a vital role in maintaining the balance of ecosystems."
       },
       {
-        "blank": "neuro"
+        "blank": "proce"
       },
       {
-        "text": "plasticity refers to the brain's ability to adapt and "
+        "text": "ss..."
       },
       {
-        "blank": "reorgan"
+        "blank": "gluc"
       },
       {
-        "text": "ize itself throughout an individual's life. This phenomenon is crucial for learning, memory, and recovery from injury. Research indicates that neuronal connections can strengthen or weaken based on experiences and environmental "
+        "text": "...ose and oxygen."
       },
       {
-        "blank": "stimuli"
+        "blank": "chlo"
       },
       {
-        "text": ". For instance, practicing a skill repeatedly can lead to changes in the brain's structure, enhancing performance. Conversely, lack of activity can result in a decline in these neural "
+        "text": "...rophyll."
       },
       {
-        "blank": "connec"
+        "blank": "synth"
       },
       {
-        "text": "tions. Understanding neuroplasticity offers insights into rehabilitation strategies for those suffering from brain injuries or cognitive "
+        "text": "...esis."
       },
       {
-        "blank": "disord"
+        "blank": "bala"
       },
       {
-        "text": "ers, emphasizing the importance of engaging in cognitive and physical activities to promote brain health."
+        "text": "...nce of ecosystems."
       }
     ]
   },
   "academic": {
-    "passage": "Neuroplasticity is a significant area of study in neuroscience. It describes the brain's capacity to change and adapt in response to new experiences or injuries. This adaptability is essential for learning and memory formation. Researchers are exploring how neuroplasticity can aid in recovery from traumatic brain injuries and the effects of aging on cognitive functions. By harnessing this knowledge, new therapies are being developed to enhance brain recovery processes in individuals facing cognitive challenges.",
+    "passage": "Photosynthesis is a crucial biological process that allows plants to produce energy. Through a series of chemical reactions, plants convert light energy into chemical energy stored in glucose, a sugar that serves as food. This process not only sustains the plants themselves but also supports life on Earth, providing oxygen and food for other organisms. The rate of photosynthesis can be influenced by several factors, including light intensity, temperature, and carbon dioxide concentration. Understanding photosynthesis helps scientists develop better agricultural practices and address issues related to climate change and food security.",
     "questions": [
       {
-        "q": "What is the main idea of the passage?",
+        "q": "What is the main purpose of photosynthesis?",
         "options": [
-          "Neuroplasticity helps in learning and recovery",
-          "Neuroplasticity is only important for young brains",
-          "Neuroplasticity has no effect on memory",
-          "Neuroplasticity is a new concept"
+          "To produce glucose and oxygen",
+          "To absorb carbon dioxide",
+          "To release energy",
+          "To store sunlight"
         ],
         "correctIndex": 0,
-        "explain": "這段文字的主要思想是神經可塑性在學習和恢復中的重要性。"
+        "explain": "光合作用的主要目的是生產葡萄糖和氧氣，這是植物的食物來源。"
       },
       {
-        "q": "What does the passage suggest about practicing a skill?",
+        "q": "Which factor can influence the rate of photosynthesis?",
         "options": [
-          "It has no effect on the brain",
-          "It can strengthen neural connections",
-          "It can weaken neural connections",
-          "It is detrimental to brain health"
+          "Soil pH",
+          "Light intensity",
+          "Plant height",
+          "Root depth"
         ],
         "correctIndex": 1,
-        "explain": "這段文字表明反复練習技能可以增強神經連接。"
+        "explain": "光強度是影響光合作用速率的主要因素之一。"
       },
       {
-        "q": "What can be inferred about aging and neuroplasticity?",
+        "q": "What can be inferred about the importance of photosynthesis?",
         "options": [
-          "Aging has no impact on neuroplasticity",
-          "Neuroplasticity declines with age",
-          "Neuroplasticity improves with age",
-          "Aging enhances neuroplasticity"
+          "It is only important for plants",
+          "It helps in food security",
+          "It requires no external factors",
+          "It is detrimental to ecosystems"
         ],
         "correctIndex": 1,
-        "explain": "可以推斷的是，隨著年齡的增長，神經可塑性會下降。"
+        "explain": "光合作用對於食物安全至關重要，因為它提供了所有生物所需的食物和氧氣。"
       },
       {
-        "q": "What does the term 'rehabilitation' most likely mean in this context?",
+        "q": "What does the term 'chemical energy' refer to in the context of photosynthesis?",
         "options": [
-          "Process of learning",
-          "Process of recovery",
-          "Process of observation",
-          "Process of teaching"
+          "Energy from sunlight",
+          "Energy stored in glucose",
+          "Energy released during respiration",
+          "Energy from carbon dioxide"
         ],
         "correctIndex": 1,
-        "explain": "在這裡，'康復'指的是從傷害或疾病中恢復的過程。"
+        "explain": "在光合作用中，'化學能'指的是儲存在葡萄糖中的能量。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The campus library will be closed for maintenance this Saturday from 9 AM to 5 PM. Please plan accordingly and ensure you check out any needed materials before the closure. Thank you for your understanding!",
+    "passage": "Attention students! The university library will be closing early this Friday at 3 PM for maintenance. Please plan your visits accordingly. We apologize for any inconvenience caused and appreciate your understanding.",
     "questions": [
       {
-        "q": "When will the campus library be closed?",
+        "q": "What time will the library close on Friday?",
         "options": [
-          "This Saturday",
-          "Next Monday",
-          "This Friday",
-          "Next Saturday"
-        ],
-        "correctIndex": 0,
-        "explain": "這個問題的答案是本週六，因為公告中提到會在這一天關閉。"
-      },
-      {
-        "q": "What should students do before the library closure?",
-        "options": [
-          "Return all books",
-          "Check out needed materials",
-          "Study in the library",
-          "Attend a maintenance meeting"
+          "5 PM",
+          "3 PM",
+          "4 PM",
+          "2 PM"
         ],
         "correctIndex": 1,
-        "explain": "學生應該在圖書館關閉之前檢查並借用所需的材料。"
+        "explain": "圖書館將在星期五下午3點關閉。"
+      },
+      {
+        "q": "Why is the library closing early?",
+        "options": [
+          "For a holiday",
+          "For maintenance",
+          "For an event",
+          "For staff training"
+        ],
+        "correctIndex": 1,
+        "explain": "圖書館提前關閉是因為要進行維護。"
       }
     ]
   }

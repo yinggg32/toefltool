@@ -11590,5 +11590,53 @@
     "zh": "覆盖",
     "ex": "The overlay of colors in the painting creates a dynamic visual effect.",
     "cat": "📰 每日新詞：art and architecture"
+  },
+  {
+    "word": "phytoplankton",
+    "pos": "n.",
+    "root": "phyto—植物; plankton—浮游生物",
+    "zh": "浮游植物",
+    "ex": "Phytoplankton are essential for aquatic food webs and oxygen production.",
+    "cat": "📰 每日新詞：biology"
+  },
+  {
+    "word": "zoology",
+    "pos": "n.",
+    "root": "zoo—動物; logy—學科",
+    "zh": "動物學",
+    "ex": "Zoology studies animal behavior, physiology, and classification.",
+    "cat": "📰 每日新詞：biology"
+  },
+  {
+    "word": "cellular respiration",
+    "pos": "n.",
+    "root": "cell—細胞; respiration—呼吸",
+    "zh": "細胞呼吸",
+    "ex": "Cellular respiration is the process by which cells convert glucose into energy.",
+    "cat": "📰 每日新詞：biology"
+  },
+  {
+    "word": "endemic",
+    "pos": "adj.",
+    "root": "endem—地方性; -ic—形容詞後綴",
+    "zh": "地方性的",
+    "ex": "Endemic species are native to a specific geographic area.",
+    "cat": "📰 每日新詞：biology"
+  },
+  {
+    "word": "transgene",
+    "pos": "n.",
+    "root": "trans—轉移; gene—基因",
+    "zh": "轉基因",
+    "ex": "Transgenes are used in genetic engineering to introduce new traits into organisms.",
+    "cat": "📰 每日新詞：biology"
+  },
+  {
+    "word": "ecology",
+    "pos": "n.",
+    "root": "eco—環境; logy—學科",
+    "zh": "生態學",
+    "ex": "Ecology studies the interactions between organisms and their environment.",
+    "cat": "📰 每日新詞：biology"
   }
 ]

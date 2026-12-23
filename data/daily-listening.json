@@ -1,80 +1,80 @@
 {
   "chooseResponse": [
     {
-      "q": "What time is the meeting?",
+      "q": "What do you think of the new cafe?",
       "options": [
-        "At 3 PM.",
-        "It’s tomorrow.",
-        "In the main hall.",
-        "I forgot."
+        "It's great!",
+        "I don't like it.",
+        "It's too expensive.",
+        "I'm indifferent."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hi, Professor! I wanted to ask about the upcoming exam.\nProfessor: Sure! What would you like to know?\nStudent: I’m curious about the topics we should focus on.\nProfessor: The exam will cover everything from the last three chapters.",
+    "transcript": "Student: Hey, have you tried the new cafe on campus?\nAdvisor: Yes, I went there yesterday. What did you think?\nStudent: I really liked the atmosphere. It feels cozy!\nAdvisor: I agree! Plus, the coffee is pretty good too.",
     "questions": [
       {
-        "q": "What is the purpose of the conversation?",
+        "q": "What does the student think about the cafe?",
         "options": [
-          "To discuss an exam.",
-          "To schedule a meeting.",
-          "To talk about grades.",
-          "To change a course."
+          "It's cozy.",
+          "It's too loud.",
+          "The food is bad.",
+          "It's too small."
         ],
         "correctIndex": 0,
-        "explain": "這段對話是關於即將到來的考試。"
+        "explain": "學生認為咖啡廳的氛圍很舒適。"
       },
       {
-        "q": "Which chapters will be on the exam?",
+        "q": "When did the advisor visit the cafe?",
         "options": [
-          "First two chapters.",
-          "Last three chapters.",
-          "Only the first chapter.",
-          "All chapters."
+          "Yesterday.",
+          "Last week.",
+          "This morning.",
+          "Last month."
         ],
-        "correctIndex": 1,
-        "explain": "考試將涵蓋最後三個章節。"
+        "correctIndex": 0,
+        "explain": "顧問昨天去過咖啡廳。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The library will be closed this Friday for maintenance. Please plan accordingly and make sure to return any borrowed materials before then. We apologize for any inconvenience.",
+    "transcript": "Attention, students! The library will be closing early today at 5 PM for maintenance. Please plan your study time accordingly. We apologize for any inconvenience this may cause. Thank you for your understanding.",
     "questions": [
       {
-        "q": "Why will the library be closed?",
+        "q": "What time will the library close today?",
         "options": [
-          "For a holiday.",
-          "For maintenance.",
-          "For an event.",
-          "For staff training."
+          "4 PM",
+          "5 PM",
+          "6 PM",
+          "7 PM"
         ],
         "correctIndex": 1,
-        "explain": "圖書館本週五因維修而關閉。"
+        "explain": "圖書館今天將在下午5點關閉。"
       },
       {
-        "q": "What should students do before Friday?",
+        "q": "Why is the library closing early?",
         "options": [
-          "Take a study break.",
-          "Return borrowed materials.",
-          "Reserve a study room.",
-          "Check out new books."
+          "For an event.",
+          "For maintenance.",
+          "For cleaning.",
+          "For inventory."
         ],
         "correctIndex": 1,
-        "explain": "學生應在星期五之前歸還借出的材料。"
+        "explain": "圖書館因為維護工作而提前關閉。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, I want to discuss the concept of biodiversity. Biodiversity refers to the variety of life found on Earth, including the different species of plants, animals, and microorganisms. It plays a crucial role in maintaining ecosystem health, providing resources such as food, clean water, and medicines. Biodiversity also contributes to ecological stability, enabling ecosystems to recover from disturbances. As human activities continue to threaten biodiversity, it’s essential to understand its importance and promote conservation efforts to protect our planet’s natural heritage.",
+    "transcript": "Today, I will explain the concept of biodiversity. Biodiversity refers to the variety of life found on Earth, including the different species of plants, animals, and microorganisms. It is crucial for maintaining ecological balance and supports ecosystem services, such as pollination, water purification, and disease regulation. High biodiversity contributes to resilience against environmental changes and is essential for food security. Conservation efforts aim to protect biodiversity by creating protected areas and restoring habitats. Understanding and preserving biodiversity is vital for human survival and the health of our planet.",
     "questions": [
       {
         "q": "What is biodiversity?",
         "options": [
-          "Variety of life on Earth.",
-          "A type of ecosystem.",
-          "A conservation method.",
-          "A scientific study."
+          "Variety of species.",
+          "Only animal species.",
+          "Only plant species.",
+          "Ecosystem interaction."
         ],
         "correctIndex": 0,
         "explain": "生物多樣性是地球上生命的多樣性。"
@@ -82,35 +82,35 @@
       {
         "q": "Why is biodiversity important?",
         "options": [
-          "It increases pollution.",
-          "It supports ecosystem health.",
-          "It reduces species variety.",
-          "It makes ecosystems weaker."
+          "For aesthetic reasons.",
+          "It enhances technological advances.",
+          "It maintains ecological balance.",
+          "It helps in urban planning."
         ],
-        "correctIndex": 1,
-        "explain": "生物多樣性對維持生態系統健康至關重要。"
+        "correctIndex": 2,
+        "explain": "生物多樣性對維持生態平衡至關重要。"
       },
       {
-        "q": "What role does biodiversity play in food supply?",
+        "q": "What do conservation efforts aim to do?",
         "options": [
-          "It decreases food options.",
-          "It provides food resources.",
-          "It complicates agriculture.",
-          "It creates food shortages."
+          "Promote tourism.",
+          "Protect biodiversity.",
+          "Increase pollution.",
+          "Reduce urbanization."
         ],
         "correctIndex": 1,
-        "explain": "生物多樣性提供食物資源。"
+        "explain": "保護工作旨在保護生物多樣性。"
       },
       {
-        "q": "What threats does biodiversity face?",
+        "q": "Which services does biodiversity support?",
         "options": [
-          "Natural disasters.",
-          "Human activities.",
-          "Weather changes.",
-          "Animal migrations."
+          "Financial services.",
+          "Ecosystem services.",
+          "Transportation services.",
+          "Health services."
         ],
         "correctIndex": 1,
-        "explain": "人類活動持續威脅生物多樣性。"
+        "explain": "生物多樣性支持生態系統服務。"
       }
     ]
   }

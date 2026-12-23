@@ -2,126 +2,134 @@
   "buildSentences": [
     {
       "words": [
-        "the",
         "students",
-        "have",
-        "submitted",
-        "their",
-        "assignments",
-        "on",
-        "time"
-      ],
-      "display": "The students have submitted their assignments on time."
-    },
-    {
-      "words": [
-        "i",
-        "would",
-        "like",
-        "to",
-        "discuss",
-        "the",
-        "upcoming",
-        "project"
-      ],
-      "display": "I would like to discuss the upcoming project."
-    },
-    {
-      "words": [
-        "the",
-        "researchers",
-        "found",
-        "significant",
-        "results",
-        "from",
-        "the",
-        "experiment"
-      ],
-      "display": "The researchers found significant results from the experiment."
-    },
-    {
-      "words": [
-        "she",
-        "plans",
-        "to",
+        "should",
         "attend",
+        "all",
+        "classes",
+        "to",
+        "understand",
         "the",
-        "conference",
-        "next",
-        "month"
+        "material"
       ],
-      "display": "She plans to attend the conference next month."
+      "display": "Students should attend all classes to understand the material."
+    },
+    {
+      "words": [
+        "the",
+        "research",
+        "study",
+        "revealed",
+        "important",
+        "findings",
+        "about",
+        "climate",
+        "change"
+      ],
+      "display": "The research study revealed important findings about climate change."
+    },
+    {
+      "words": [
+        "participating",
+        "in",
+        "extracurricular",
+        "activities",
+        "benefits",
+        "students",
+        "in",
+        "many",
+        "ways"
+      ],
+      "display": "Participating in extracurricular activities benefits students in many ways."
     },
     {
       "words": [
         "the",
         "professor",
         "encouraged",
+        "us",
+        "to",
+        "explore",
+        "different",
+        "research",
+        "methods"
+      ],
+      "display": "The professor encouraged us to explore different research methods."
+    },
+    {
+      "words": [
+        "reading",
+        "literature",
+        "enhances",
+        "critical",
+        "thinking",
+        "and",
+        "communication",
+        "skills"
+      ],
+      "display": "Reading literature enhances critical thinking and communication skills."
+    },
+    {
+      "words": [
+        "students",
+        "must",
+        "submit",
+        "their",
+        "assignments",
+        "by",
+        "the",
+        "deadline",
+        "to",
+        "avoid",
+        "penalties"
+      ],
+      "display": "Students must submit their assignments by the deadline to avoid penalties."
+    },
+    {
+      "words": [
+        "collaboration",
+        "on",
+        "projects",
+        "teaches",
+        "teamwork",
+        "and",
+        "effective",
+        "communication"
+      ],
+      "display": "Collaboration on projects teaches teamwork and effective communication."
+    },
+    {
+      "words": [
+        "the",
+        "library",
+        "offers",
+        "many",
+        "resources",
+        "for",
         "students",
         "to",
-        "participate",
+        "use",
         "in",
-        "the",
-        "workshop"
-      ],
-      "display": "The professor encouraged students to participate in the workshop."
-    },
-    {
-      "words": [
-        "they",
-        "need",
-        "to",
-        "prepare",
-        "for",
-        "the",
-        "final",
-        "examinations"
-      ],
-      "display": "They need to prepare for the final examinations."
-    },
-    {
-      "words": [
-        "the",
-        "team",
-        "will",
-        "present",
         "their",
-        "findings",
-        "at",
-        "the",
-        "meeting"
+        "studies"
       ],
-      "display": "The team will present their findings at the meeting."
-    },
-    {
-      "words": [
-        "he",
-        "is",
-        "interested",
-        "in",
-        "learning",
-        "more",
-        "about",
-        "the",
-        "subject"
-      ],
-      "display": "He is interested in learning more about the subject."
+      "display": "The library offers many resources for students to use in their studies."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，請求延遲提交期末報告的截止日期。",
-    "寄信給宿舍辦公室，詢問租約延長的程序。",
-    "寄信給圖書館，詢問如何借閱電子書。",
-    "寄信給社團主席，表達對加入社團的興趣。",
-    "寄信給客服，請求退款並解釋原因。",
-    "寄信給導師，請求指導如何選擇下一學期的課程。"
+    "寄信給教授，詢問是否可以更改期末報告的主題。",
+    "寄信給宿舍辦公室，請求延長搬出日期。",
+    "寄信給圖書館，反映在借書過程中遇到的問題。",
+    "寄信給學生會，建議舉辦一個文化交流活動。",
+    "寄信給客服，詢問有關訂單的狀態及發貨時間。",
+    "寄信給實習指導老師，感謝他們的指導與支持。"
   ],
   "discussionPrompts": [
-    "教授問：「學生應該如何平衡學業和社交活動？」",
-    "教授問：「科技的發展對教育有何影響？」",
-    "教授問：「環保政策是否應該優先於經濟增長？」",
-    "教授問：「大學教育的目的應該是什麼？」",
-    "教授問：「文化多樣性在社會中的重要性為何？」",
-    "教授問：「藝術在現代社會中扮演什麼角色？」"
+    "教授問：「社交媒體對青少年的心理健康影響如何？」",
+    "教授問：「在變化中的全球經濟中，應該如何平衡經濟增長與環境保護？」",
+    "教授問：「教育制度應如何應對科技帶來的新挑戰？」",
+    "教授問：「從歷史的角度看，戰爭對社會的長期影響是什麼？」",
+    "教授問：「在當前的職場中，跨文化交流的重要性有哪些？」",
+    "教授問：「如何評估人工智慧對未來工作的影響？」"
   ]
 }
