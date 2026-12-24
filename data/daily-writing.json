@@ -2,134 +2,126 @@
   "buildSentences": [
     {
       "words": [
+        "the",
         "students",
-        "should",
-        "attend",
-        "all",
-        "classes",
-        "to",
-        "understand",
+        "prepared",
+        "for",
         "the",
-        "material"
+        "final",
+        "examinations",
+        "thoroughly"
       ],
-      "display": "Students should attend all classes to understand the material."
+      "display": "The students prepared for the final examinations thoroughly."
     },
     {
       "words": [
         "the",
-        "research",
-        "study",
-        "revealed",
-        "important",
+        "researcher",
+        "discussed",
+        "the",
         "findings",
-        "about",
-        "climate",
-        "change"
+        "of",
+        "the",
+        "study"
       ],
-      "display": "The research study revealed important findings about climate change."
+      "display": "The researcher discussed the findings of the study."
     },
     {
       "words": [
+        "children",
+        "benefit",
+        "greatly",
+        "from",
         "participating",
         "in",
-        "extracurricular",
-        "activities",
-        "benefits",
-        "students",
-        "in",
-        "many",
-        "ways"
+        "team",
+        "sports"
       ],
-      "display": "Participating in extracurricular activities benefits students in many ways."
+      "display": "Children benefit greatly from participating in team sports."
     },
     {
       "words": [
         "the",
-        "professor",
-        "encouraged",
-        "us",
+        "university",
+        "offers",
+        "various",
+        "courses",
         "to",
-        "explore",
-        "different",
-        "research",
-        "methods"
+        "support",
+        "students"
       ],
-      "display": "The professor encouraged us to explore different research methods."
+      "display": "The university offers various courses to support students."
+    },
+    {
+      "words": [
+        "technology",
+        "has",
+        "changed",
+        "the",
+        "way",
+        "people",
+        "communicate",
+        "today"
+      ],
+      "display": "Technology has changed the way people communicate today."
     },
     {
       "words": [
         "reading",
         "literature",
-        "enhances",
-        "critical",
-        "thinking",
+        "can",
+        "broaden",
+        "one's",
+        "perspective",
         "and",
-        "communication",
-        "skills"
+        "understanding"
       ],
-      "display": "Reading literature enhances critical thinking and communication skills."
+      "display": "Reading literature can broaden one's perspective and understanding."
     },
     {
       "words": [
-        "students",
-        "must",
-        "submit",
-        "their",
-        "assignments",
-        "by",
         "the",
-        "deadline",
-        "to",
-        "avoid",
-        "penalties"
-      ],
-      "display": "Students must submit their assignments by the deadline to avoid penalties."
-    },
-    {
-      "words": [
-        "collaboration",
+        "conference",
+        "will",
+        "focus",
         "on",
-        "projects",
-        "teaches",
-        "teamwork",
-        "and",
-        "effective",
-        "communication"
+        "innovations",
+        "in",
+        "sustainable",
+        "energy"
       ],
-      "display": "Collaboration on projects teaches teamwork and effective communication."
+      "display": "The conference will focus on innovations in sustainable energy."
     },
     {
       "words": [
-        "the",
-        "library",
-        "offers",
-        "many",
-        "resources",
-        "for",
         "students",
+        "should",
+        "engage",
+        "with",
+        "different",
+        "cultures",
         "to",
-        "use",
-        "in",
+        "enhance",
         "their",
-        "studies"
+        "learning"
       ],
-      "display": "The library offers many resources for students to use in their studies."
+      "display": "Students should engage with different cultures to enhance their learning."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，詢問是否可以更改期末報告的主題。",
-    "寄信給宿舍辦公室，請求延長搬出日期。",
-    "寄信給圖書館，反映在借書過程中遇到的問題。",
-    "寄信給學生會，建議舉辦一個文化交流活動。",
-    "寄信給客服，詢問有關訂單的狀態及發貨時間。",
-    "寄信給實習指導老師，感謝他們的指導與支持。"
+    "寄信給宿舍辦公室，詢問有關房間分配的問題。",
+    "寄信給圖書館，請求延長借書期限。",
+    "寄信給學校社團，表達加入的意願並詢問相關資訊。",
+    "寄信給客戶服務，反映最近購買產品的問題。",
+    "寄信給教授，請教有關課程作業的具體要求。",
+    "寄信給學校行政部門，詢問申請獎學金的流程。"
   ],
   "discussionPrompts": [
-    "教授問：「社交媒體對青少年的心理健康影響如何？」",
-    "教授問：「在變化中的全球經濟中，應該如何平衡經濟增長與環境保護？」",
-    "教授問：「教育制度應如何應對科技帶來的新挑戰？」",
-    "教授問：「從歷史的角度看，戰爭對社會的長期影響是什麼？」",
-    "教授問：「在當前的職場中，跨文化交流的重要性有哪些？」",
-    "教授問：「如何評估人工智慧對未來工作的影響？」"
+    "教授問：「你認為科技對教育的影響是正面還是負面？」",
+    "教授問：「社交媒體在現代社會中扮演什麼角色？」",
+    "教授問：「文化多樣性對社會發展的重要性是什麼？」",
+    "教授問：「環境保護與經濟發展之間的平衡該如何維持？」",
+    "教授問：「大學教育的目的應該是什麼？」",
+    "教授問：「移民對於一個國家的經濟有何影響？」"
   ]
 }

@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I love reading books in my free time.",
-    "My favorite season is autumn because of the colors.",
-    "Traveling to new places brings me joy and excitement.",
-    "Cooking is a great way to relax and be creative.",
-    "I enjoy listening to music while I study or work.",
-    "Walking in nature helps clear my mind and reduce stress.",
-    "Volunteering at local charities makes me feel fulfilled and happy.",
-    "I often try new recipes on weekends to improve my cooking skills.",
-    "Learning a new language can be challenging but rewarding in many ways.",
-    "Finding time for hobbies can be difficult, yet it's essential for a balanced life."
+    "I enjoy reading mystery novels.",
+    "The park is beautiful in the spring.",
+    "Cooking can be a fun and relaxing hobby.",
+    "Traveling teaches us about different cultures.",
+    "Music helps me focus when I study.",
+    "Volunteering is a great way to give back.",
+    "Hiking provides both exercise and breathtaking views.",
+    "Learning a new language can be challenging yet rewarding.",
+    "Gardening not only beautifies your space but can also be therapeutic.",
+    "Attending workshops can enhance your skills and expand your network."
   ],
   "interviewScenarios": [
-    {
-      "topic": "興趣愛好",
-      "intro": "You have agreed to take part in a research study about hobbies.",
-      "questions": [
-        "Q1: What hobbies do you enjoy in your free time?",
-        "Q2: Have you faced any challenges when trying to pursue your hobbies?",
-        "Q3: In your opinion, why are hobbies important for people?",
-        "Q4: What advice would you give someone looking to start a new hobby?"
-      ]
-    },
     {
       "topic": "環保意識",
       "intro": "You have agreed to take part in a research study about environmental awareness.",
       "questions": [
-        "Q1: Can you share an experience that made you more aware of environmental issues?",
-        "Q2: What challenges do you think people face in being environmentally conscious?",
-        "Q3: What is your opinion on the effectiveness of recycling programs?",
-        "Q4: How would you recommend individuals reduce their environmental footprint?"
+        "Q1: Can you share your personal experiences with recycling?",
+        "Q2: What challenges do people face when trying to be more eco-friendly?",
+        "Q3: What is your opinion on the importance of environmental education?",
+        "Q4: What advice would you give to someone looking to live a more sustainable lifestyle?"
       ]
     },
     {
-      "topic": "個人理財",
-      "intro": "You have agreed to take part in a research study about personal finance.",
+      "topic": "運動習慣",
+      "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
-        "Q1: What was your first experience with managing your own money?",
-        "Q2: What difficulties do people often encounter when budgeting?",
-        "Q3: How important do you think financial literacy is for young adults?",
-        "Q4: What tips would you give someone trying to save money effectively?"
+        "Q1: What types of physical activities do you enjoy the most?",
+        "Q2: What obstacles do you encounter when trying to maintain a regular exercise routine?",
+        "Q3: How important do you believe exercise is for overall health?",
+        "Q4: What recommendations would you offer for someone who wants to start exercising?"
+      ]
+    },
+    {
+      "topic": "食物選擇",
+      "intro": "You have agreed to take part in a research study about food choices.",
+      "questions": [
+        "Q1: What factors influence your food choices when shopping?",
+        "Q2: Have you faced any challenges when trying to eat healthier?",
+        "Q3: What is your opinion on the impact of diet on personal health?",
+        "Q4: What tips would you give someone looking to improve their diet?"
       ]
     }
   ]

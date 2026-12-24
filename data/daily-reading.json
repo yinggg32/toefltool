@@ -2,113 +2,107 @@
   "cloze": {
     "segments": [
       {
-        "text": "Photosynthesis is the process by which plants use sunlight to convert carbon dioxide and water into glucose and oxygen. This process is essential for life on Earth, as it provides the primary energy source for nearly all organisms. During photosynthesis, light energy is captured by chlorophyll, a green pigment found in the leaves. The overall equation can be simplified to show that carbon dioxide and water are transformed into glucose, while oxygen is released as a byproduct. This transformation occurs in two main stages: the light-dependent reactions and the light-independent reactions. The former involves the absorption of light, while the latter is concerned with the synthesis of sugars. Thus, photosynthesis plays a vital role in maintaining the balance of ecosystems."
+        "text": "The process of photosyn"
       },
       {
-        "blank": "proce"
+        "blank": "thesis"
       },
       {
-        "text": "ss..."
+        "text": " is critical for plants, as it allows them to convert light energy into chemical energy. During this process, plants take in carbon dioxide from the air and water from the soil. The "
       },
       {
-        "blank": "gluc"
+        "blank": "products"
       },
       {
-        "text": "...ose and oxygen."
+        "text": " of photosynthesis include glucose, which serves as an energy source, and oxygen, which is released into the atmosphere. This oxygen is essential for the survival of many organisms on Earth. Furthermore, photosynthesis plays a vital role in the "
       },
       {
-        "blank": "chlo"
+        "blank": "carbon"
       },
       {
-        "text": "...rophyll."
+        "text": " cycle, a natural process that regulates the amount of carbon dioxide in the atmosphere. Understanding photosynthesis is crucial for addressing climate change, as it directly impacts the Earth's "
       },
       {
-        "blank": "synth"
+        "blank": "ecosys"
       },
       {
-        "text": "...esis."
-      },
-      {
-        "blank": "bala"
-      },
-      {
-        "text": "...nce of ecosystems."
+        "text": "tems and the overall health of our planet."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is a crucial biological process that allows plants to produce energy. Through a series of chemical reactions, plants convert light energy into chemical energy stored in glucose, a sugar that serves as food. This process not only sustains the plants themselves but also supports life on Earth, providing oxygen and food for other organisms. The rate of photosynthesis can be influenced by several factors, including light intensity, temperature, and carbon dioxide concentration. Understanding photosynthesis helps scientists develop better agricultural practices and address issues related to climate change and food security.",
+    "passage": "Photosynthesis is the process by which green plants, algae, and some bacteria convert light energy into chemical energy. This process is essential for life on Earth, as it produces oxygen and organic compounds that serve as food for various organisms. During photosynthesis, plants absorb sunlight using chlorophyll, a pigment found in their leaves. This energy is then used to convert carbon dioxide and water into glucose and oxygen. The glucose can be stored for later use or utilized immediately for energy, while the oxygen is released as a byproduct, benefiting aerobic organisms.",
     "questions": [
       {
-        "q": "What is the main purpose of photosynthesis?",
+        "q": "What is the main idea of the passage?",
         "options": [
-          "To produce glucose and oxygen",
-          "To absorb carbon dioxide",
-          "To release energy",
-          "To store sunlight"
+          "Photosynthesis produces oxygen and glucose.",
+          "Chlorophyll absorbs sunlight during photosynthesis.",
+          "Photosynthesis is crucial for life on Earth.",
+          "Plants convert light energy into chemical energy."
         ],
-        "correctIndex": 0,
-        "explain": "光合作用的主要目的是生產葡萄糖和氧氣，這是植物的食物來源。"
+        "correctIndex": 2,
+        "explain": "這段文字的主要觀點是光合作用對地球生命的重要性。"
       },
       {
-        "q": "Which factor can influence the rate of photosynthesis?",
+        "q": "What do plants absorb to perform photosynthesis?",
         "options": [
-          "Soil pH",
-          "Light intensity",
-          "Plant height",
-          "Root depth"
+          "Oxygen and glucose.",
+          "Carbon dioxide and sunlight.",
+          "Water and minerals.",
+          "Carbon dioxide and water."
         ],
-        "correctIndex": 1,
-        "explain": "光強度是影響光合作用速率的主要因素之一。"
+        "correctIndex": 3,
+        "explain": "植物進行光合作用時，吸收二氧化碳和水。"
       },
       {
-        "q": "What can be inferred about the importance of photosynthesis?",
+        "q": "What can be inferred about the role of glucose produced during photosynthesis?",
         "options": [
-          "It is only important for plants",
-          "It helps in food security",
-          "It requires no external factors",
-          "It is detrimental to ecosystems"
+          "It is used only for energy.",
+          "It can be stored for later use.",
+          "It is harmful to plants.",
+          "It is used exclusively by animals."
         ],
         "correctIndex": 1,
-        "explain": "光合作用對於食物安全至關重要，因為它提供了所有生物所需的食物和氧氣。"
+        "explain": "可以推斷出，光合作用中產生的葡萄糖可以被儲存起來以備後用。"
       },
       {
-        "q": "What does the term 'chemical energy' refer to in the context of photosynthesis?",
+        "q": "What does the term 'aerobic organisms' refer to in the passage?",
         "options": [
-          "Energy from sunlight",
-          "Energy stored in glucose",
-          "Energy released during respiration",
-          "Energy from carbon dioxide"
+          "Organisms that do not require oxygen.",
+          "Organisms that use oxygen for respiration.",
+          "Plants that perform photosynthesis.",
+          "Bacteria that decompose organic matter."
         ],
         "correctIndex": 1,
-        "explain": "在光合作用中，'化學能'指的是儲存在葡萄糖中的能量。"
+        "explain": "在這段文字中，'需氧生物'指的是使用氧氣進行呼吸的生物。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The university library will be closing early this Friday at 3 PM for maintenance. Please plan your visits accordingly. We apologize for any inconvenience caused and appreciate your understanding.",
+    "passage": "Attention students: The library will be closed for renovations from April 1st to April 15th. Please make sure to return all borrowed materials by March 31st. Thank you for your understanding!",
     "questions": [
       {
-        "q": "What time will the library close on Friday?",
+        "q": "When will the library be closed?",
         "options": [
-          "5 PM",
-          "3 PM",
-          "4 PM",
-          "2 PM"
+          "From April 1st to April 15th.",
+          "All of April.",
+          "March 31st only.",
+          "April 15th to April 30th."
         ],
-        "correctIndex": 1,
-        "explain": "圖書館將在星期五下午3點關閉。"
+        "correctIndex": 0,
+        "explain": "圖書館將在4月1日至4月15日關閉。"
       },
       {
-        "q": "Why is the library closing early?",
+        "q": "What should students do before March 31st?",
         "options": [
-          "For a holiday",
-          "For maintenance",
-          "For an event",
-          "For staff training"
+          "Visit the library.",
+          "Return all borrowed materials.",
+          "Borrow more books.",
+          "Participate in library events."
         ],
         "correctIndex": 1,
-        "explain": "圖書館提前關閉是因為要進行維護。"
+        "explain": "學生必須在3月31日之前歸還所有借用的資料。"
       }
     ]
   }
