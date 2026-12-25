@@ -2,107 +2,101 @@
   "cloze": {
     "segments": [
       {
-        "text": "The process of photosyn"
+        "text": "The human brain is a highly complex organ, consisting of billions of neurons. It is responsible for controlling all bodily functions, including mov"
       },
       {
-        "blank": "thesis"
+        "blank": "ement"
       },
       {
-        "text": " is critical for plants, as it allows them to convert light energy into chemical energy. During this process, plants take in carbon dioxide from the air and water from the soil. The "
+        "text": ", thought, and sensation. The brain is divided into several parts, each with specific functions. The cerebrum, for instance, is involved in high-level processes such as reasoning and vol"
       },
       {
-        "blank": "products"
+        "blank": "untary"
       },
       {
-        "text": " of photosynthesis include glucose, which serves as an energy source, and oxygen, which is released into the atmosphere. This oxygen is essential for the survival of many organisms on Earth. Furthermore, photosynthesis plays a vital role in the "
+        "text": " movement. Meanwhile, the cerebellum plays a critical role in coordination and balance. Neuroplasticity allows the brain to adapt and rewire itself in response to experiences. This "
       },
       {
-        "blank": "carbon"
+        "blank": "adap"
       },
       {
-        "text": " cycle, a natural process that regulates the amount of carbon dioxide in the atmosphere. Understanding photosynthesis is crucial for addressing climate change, as it directly impacts the Earth's "
-      },
-      {
-        "blank": "ecosys"
-      },
-      {
-        "text": "tems and the overall health of our planet."
+        "text": ", or adaptability, is crucial for learning and memory retention. Understanding the brain's structure and functions helps scientists develop treatments for neurological disorders."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is the process by which green plants, algae, and some bacteria convert light energy into chemical energy. This process is essential for life on Earth, as it produces oxygen and organic compounds that serve as food for various organisms. During photosynthesis, plants absorb sunlight using chlorophyll, a pigment found in their leaves. This energy is then used to convert carbon dioxide and water into glucose and oxygen. The glucose can be stored for later use or utilized immediately for energy, while the oxygen is released as a byproduct, benefiting aerobic organisms.",
+    "passage": "The brain is a complex organ that regulates various bodily functions and processes. Understanding its structure aids in developing treatments for disorders. The two main parts of the brain, the cerebrum and cerebellum, have distinct roles in higher cognitive functions and motor control, respectively.",
     "questions": [
       {
         "q": "What is the main idea of the passage?",
         "options": [
-          "Photosynthesis produces oxygen and glucose.",
-          "Chlorophyll absorbs sunlight during photosynthesis.",
-          "Photosynthesis is crucial for life on Earth.",
-          "Plants convert light energy into chemical energy."
+          "The brain's complexity and its functions.",
+          "The structure of the cerebellum.",
+          "The role of neurons in the body.",
+          "Neuroplasticity in learning."
+        ],
+        "correctIndex": 0,
+        "explain": "本文的主旨在於說明大腦的複雜性及其功能。"
+      },
+      {
+        "q": "What is the role of the cerebrum?",
+        "options": [
+          "Coordination and balance.",
+          "High-level cognitive processes.",
+          "Regulating heart rate.",
+          "Motor functions."
+        ],
+        "correctIndex": 1,
+        "explain": "大腦皮層負責高層次的認知過程。"
+      },
+      {
+        "q": "What can be inferred about neuroplasticity?",
+        "options": [
+          "It is unchangeable after childhood.",
+          "It allows for learning and adaptation.",
+          "It only affects memory.",
+          "It is unrelated to brain disorders."
+        ],
+        "correctIndex": 1,
+        "explain": "神經可塑性允許大腦在學習和適應過程中進行調整。"
+      },
+      {
+        "q": "What does the term 'voluntary' most closely mean in this context?",
+        "options": [
+          "Involuntary",
+          "Automatic",
+          "Deliberate",
+          "Random"
         ],
         "correctIndex": 2,
-        "explain": "這段文字的主要觀點是光合作用對地球生命的重要性。"
-      },
-      {
-        "q": "What do plants absorb to perform photosynthesis?",
-        "options": [
-          "Oxygen and glucose.",
-          "Carbon dioxide and sunlight.",
-          "Water and minerals.",
-          "Carbon dioxide and water."
-        ],
-        "correctIndex": 3,
-        "explain": "植物進行光合作用時，吸收二氧化碳和水。"
-      },
-      {
-        "q": "What can be inferred about the role of glucose produced during photosynthesis?",
-        "options": [
-          "It is used only for energy.",
-          "It can be stored for later use.",
-          "It is harmful to plants.",
-          "It is used exclusively by animals."
-        ],
-        "correctIndex": 1,
-        "explain": "可以推斷出，光合作用中產生的葡萄糖可以被儲存起來以備後用。"
-      },
-      {
-        "q": "What does the term 'aerobic organisms' refer to in the passage?",
-        "options": [
-          "Organisms that do not require oxygen.",
-          "Organisms that use oxygen for respiration.",
-          "Plants that perform photosynthesis.",
-          "Bacteria that decompose organic matter."
-        ],
-        "correctIndex": 1,
-        "explain": "在這段文字中，'需氧生物'指的是使用氧氣進行呼吸的生物。"
+        "explain": "在此情境中，'voluntary' 是指經過深思熟慮的行為。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students: The library will be closed for renovations from April 1st to April 15th. Please make sure to return all borrowed materials by March 31st. Thank you for your understanding!",
+    "passage": "Attention students! The annual campus clean-up day is scheduled for this Saturday. Volunteers are needed to help with various activities throughout the campus. Sign up at the student union by Friday!",
     "questions": [
       {
-        "q": "When will the library be closed?",
+        "q": "When is the campus clean-up day?",
         "options": [
-          "From April 1st to April 15th.",
-          "All of April.",
-          "March 31st only.",
-          "April 15th to April 30th."
-        ],
-        "correctIndex": 0,
-        "explain": "圖書館將在4月1日至4月15日關閉。"
-      },
-      {
-        "q": "What should students do before March 31st?",
-        "options": [
-          "Visit the library.",
-          "Return all borrowed materials.",
-          "Borrow more books.",
-          "Participate in library events."
+          "Next Monday",
+          "This Saturday",
+          "Tomorrow",
+          "Next Friday"
         ],
         "correctIndex": 1,
-        "explain": "學生必須在3月31日之前歸還所有借用的資料。"
+        "explain": "校園清理日定於本週六。"
+      },
+      {
+        "q": "Where can students sign up for the event?",
+        "options": [
+          "Library",
+          "Student union",
+          "Cafeteria",
+          "Gym"
+        ],
+        "correctIndex": 1,
+        "explain": "學生可以在學生聯合會報名參加這項活動。"
       }
     ]
   }

@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time is the study group meeting?",
+      "q": "What did you think of the lecture?",
       "options": [
-        "At 5 PM",
-        "I'm not sure",
-        "Maybe tomorrow",
-        "In the library"
+        "It was very informative.",
+        "I didn't understand it.",
+        "It was too long.",
+        "I loved the examples."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, have you heard about the study group for our history class?\nAdvisor: Yes, I have. It's scheduled for this Wednesday.\nStudent: What time is it?\nAdvisor: It's at 5 PM in the main library. Are you planning to attend?",
+    "transcript": "Student: Did you go to the art exhibit last weekend?\nAdvisor: Yes, I did! It was fascinating. Did you enjoy it?\nStudent: I only went to the opening night. What did you think of the installations?\nAdvisor: Some were really thought-provoking, especially the interactive pieces.",
     "questions": [
       {
-        "q": "When is the study group meeting?",
+        "q": "What was the student's experience at the exhibit?",
         "options": [
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday"
+          "They went to the opening night.",
+          "They missed the exhibit.",
+          "They went on a weekday.",
+          "They loved every installation."
         ],
-        "correctIndex": 1,
-        "explain": "學習小組會議在星期三舉行。"
+        "correctIndex": 0,
+        "explain": "學生只參加了開幕之夜。"
       },
       {
-        "q": "Where will the meeting take place?",
+        "q": "What did the advisor find interesting?",
         "options": [
-          "In the classroom",
-          "In the main library",
-          "In the cafeteria",
-          "At the student center"
+          "The paintings.",
+          "The interactive pieces.",
+          "The sculptures.",
+          "The lighting design."
         ],
         "correctIndex": 1,
-        "explain": "會議在主要圖書館舉行。"
+        "explain": "顧問覺得互動作品特別引人深思。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention all students: The university will be holding a career fair this Friday in the student union from 10 AM to 3 PM. Various companies will be present, so come prepared with your resumes. Don't miss this opportunity to network and find internships or job openings.",
+    "transcript": "Attention students! The campus library will have extended hours during finals week. Starting next Monday, the library will be open 24 hours until the end of the exam period. Make sure to take advantage of this service to study effectively.",
     "questions": [
       {
-        "q": "When is the career fair?",
+        "q": "When will the library be open 24 hours?",
         "options": [
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday"
+          "Starting this weekend.",
+          "Next Monday.",
+          "Until next month.",
+          "Only during weekends."
         ],
         "correctIndex": 1,
-        "explain": "職業博覽會在星期五舉行。"
+        "explain": "圖書館在下周一開始提供24小時開放。"
       },
       {
-        "q": "Where is the career fair taking place?",
+        "q": "What is the purpose of the extended hours?",
         "options": [
-          "At the gym",
-          "In the student union",
-          "In the library",
-          "In the auditorium"
+          "To host events.",
+          "For students to study.",
+          "To repair books.",
+          "To organize collections."
         ],
         "correctIndex": 1,
-        "explain": "職業博覽會在學生聯合會舉行。"
+        "explain": "延長開放時間是為了讓學生能夠有效學習。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will discuss the concept of biodiversity. Biodiversity refers to the variety of life found on Earth, encompassing different species, ecosystems, and genetic variations. It's crucial for ecosystem resilience, and it plays a vital role in ecosystem services like pollination and water purification. Unfortunately, human activities such as deforestation and pollution threaten biodiversity, leading to habitat loss and species extinction. Protecting biodiversity is essential for maintaining the health of our planet and ensuring resources for future generations.",
+    "transcript": "Today, we will discuss the concept of biodiversity. Biodiversity refers to the variety of life found on Earth, encompassing different species of plants, animals, fungi, and microorganisms. It is essential for ecosystem stability and resilience. High biodiversity contributes to ecosystem services such as pollination, nutrient cycling, and climate regulation. Unfortunately, biodiversity is threatened by human activities like habitat destruction, pollution, and climate change. Conservation efforts are crucial to protect the variety of life and maintain the health of our planet.",
     "questions": [
       {
-        "q": "What does biodiversity encompass?",
+        "q": "What does biodiversity include?",
         "options": [
-          "Only animal species",
-          "Only plant species",
-          "Various species and ecosystems",
-          "Only genetic variations"
+          "Only animal species.",
+          "Only plant species.",
+          "All forms of life.",
+          "Only microorganisms."
         ],
         "correctIndex": 2,
-        "explain": "生物多樣性包含不同物種和生態系統。"
+        "explain": "生物多樣性包括所有生命形式。"
       },
       {
         "q": "Why is biodiversity important?",
         "options": [
-          "It increases pollution",
-          "It helps in ecosystem resilience",
-          "It reduces species diversity",
-          "It makes ecosystems fragile"
+          "It increases pollution.",
+          "It stabilizes ecosystems.",
+          "It reduces species variety.",
+          "It promotes habitat destruction."
         ],
         "correctIndex": 1,
-        "explain": "生物多樣性有助於生態系統的韌性。"
+        "explain": "生物多樣性對生態系統的穩定性至關重要。"
       },
       {
         "q": "What threatens biodiversity?",
         "options": [
-          "Natural disasters",
-          "Human activities",
-          "Weather changes",
-          "Animal migrations"
+          "Natural selection.",
+          "Human activities.",
+          "Seasonal changes.",
+          "Migration patterns."
         ],
         "correctIndex": 1,
-        "explain": "人類活動如森林砍伐和污染威脅生物多樣性。"
+        "explain": "人類活動威脅生物多樣性。"
       },
       {
-        "q": "What is one role of biodiversity mentioned?",
+        "q": "What can be done to help biodiversity?",
         "options": [
-          "Climate change",
-          "Pollination",
-          "Noise reduction",
-          "Soil erosion"
+          "Ignore conservation.",
+          "Promote habitat destruction.",
+          "Support conservation efforts.",
+          "Increase pollution."
         ],
-        "correctIndex": 1,
-        "explain": "生物多樣性在授粉中扮演重要角色。"
+        "correctIndex": 2,
+        "explain": "支持保護工作可以幫助生物多樣性。"
       }
     ]
   }

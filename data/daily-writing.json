@@ -3,125 +3,128 @@
     {
       "words": [
         "the",
-        "students",
-        "prepared",
-        "for",
-        "the",
-        "final",
-        "examinations",
-        "thoroughly"
-      ],
-      "display": "The students prepared for the final examinations thoroughly."
-    },
-    {
-      "words": [
-        "the",
-        "researcher",
-        "discussed",
-        "the",
-        "findings",
-        "of",
-        "the",
-        "study"
-      ],
-      "display": "The researcher discussed the findings of the study."
-    },
-    {
-      "words": [
-        "children",
-        "benefit",
-        "greatly",
-        "from",
-        "participating",
-        "in",
+        "research",
         "team",
-        "sports"
+        "published",
+        "a",
+        "groundbreaking",
+        "study",
+        "recently"
       ],
-      "display": "Children benefit greatly from participating in team sports."
-    },
-    {
-      "words": [
-        "the",
-        "university",
-        "offers",
-        "various",
-        "courses",
-        "to",
-        "support",
-        "students"
-      ],
-      "display": "The university offers various courses to support students."
-    },
-    {
-      "words": [
-        "technology",
-        "has",
-        "changed",
-        "the",
-        "way",
-        "people",
-        "communicate",
-        "today"
-      ],
-      "display": "Technology has changed the way people communicate today."
-    },
-    {
-      "words": [
-        "reading",
-        "literature",
-        "can",
-        "broaden",
-        "one's",
-        "perspective",
-        "and",
-        "understanding"
-      ],
-      "display": "Reading literature can broaden one's perspective and understanding."
-    },
-    {
-      "words": [
-        "the",
-        "conference",
-        "will",
-        "focus",
-        "on",
-        "innovations",
-        "in",
-        "sustainable",
-        "energy"
-      ],
-      "display": "The conference will focus on innovations in sustainable energy."
+      "display": "The research team published a groundbreaking study recently."
     },
     {
       "words": [
         "students",
         "should",
-        "engage",
-        "with",
-        "different",
-        "cultures",
-        "to",
-        "enhance",
+        "always",
+        "review",
         "their",
-        "learning"
+        "notes",
+        "before",
+        "exams"
       ],
-      "display": "Students should engage with different cultures to enhance their learning."
+      "display": "Students should always review their notes before exams."
+    },
+    {
+      "words": [
+        "the",
+        "library",
+        "will",
+        "be",
+        "closed",
+        "for",
+        "renovations",
+        "next",
+        "month"
+      ],
+      "display": "The library will be closed for renovations next month."
+    },
+    {
+      "words": [
+        "our",
+        "club",
+        "is",
+        "hosting",
+        "a",
+        "guest",
+        "speaker",
+        "next",
+        "week"
+      ],
+      "display": "Our club is hosting a guest speaker next week."
+    },
+    {
+      "words": [
+        "customer",
+        "service",
+        "is",
+        "available",
+        "to",
+        "assist",
+        "you",
+        "twenty-four",
+        "seven"
+      ],
+      "display": "Customer service is available to assist you twenty-four seven."
+    },
+    {
+      "words": [
+        "the",
+        "professor",
+        "encouraged",
+        "students",
+        "to",
+        "participate",
+        "in",
+        "the",
+        "discussion"
+      ],
+      "display": "The professor encouraged students to participate in the discussion."
+    },
+    {
+      "words": [
+        "it",
+        "is",
+        "important",
+        "to",
+        "maintain",
+        "a",
+        "healthy",
+        "work-life",
+        "balance"
+      ],
+      "display": "It is important to maintain a healthy work-life balance."
+    },
+    {
+      "words": [
+        "they",
+        "decided",
+        "to",
+        "extend",
+        "the",
+        "deadline",
+        "for",
+        "the",
+        "assignment"
+      ],
+      "display": "They decided to extend the deadline for the assignment."
     }
   ],
   "emailPrompts": [
-    "寄信給宿舍辦公室，詢問有關房間分配的問題。",
-    "寄信給圖書館，請求延長借書期限。",
-    "寄信給學校社團，表達加入的意願並詢問相關資訊。",
-    "寄信給客戶服務，反映最近購買產品的問題。",
-    "寄信給教授，請教有關課程作業的具體要求。",
-    "寄信給學校行政部門，詢問申請獎學金的流程。"
+    "寄信給教授，請求調整報告截止日期，因為有其他課程的衝突。",
+    "寄信給宿舍辦公室，詢問更新的入住手續和時間。",
+    "寄信給圖書館，請求延長書籍的借閱期限，以便完成研究。",
+    "寄信給學生會，表達想參加即將舉辦的社交活動的興趣。",
+    "寄信給客服，反映最近購買的產品有缺陷，要求退款。",
+    "寄信給校友會，詢問是否有將來的聚會計劃和參加方式。"
   ],
   "discussionPrompts": [
-    "教授問：「你認為科技對教育的影響是正面還是負面？」",
-    "教授問：「社交媒體在現代社會中扮演什麼角色？」",
-    "教授問：「文化多樣性對社會發展的重要性是什麼？」",
-    "教授問：「環境保護與經濟發展之間的平衡該如何維持？」",
-    "教授問：「大學教育的目的應該是什麼？」",
-    "教授問：「移民對於一個國家的經濟有何影響？」"
+    "教授問：「你如何看待科技對教育的影響？」",
+    "教授問：「在討論環境保護時，應該優先考慮哪些因素？」",
+    "教授問：「文化差異在國際商務中的角色是什麼？」",
+    "教授問：「社交媒體對青少年心理健康的影響有多大？」",
+    "教授問：「全球化對地方文化的影響是正面還是負面？」",
+    "教授問：「你認為應該如何平衡經濟發展與環境保護？」"
   ]
 }

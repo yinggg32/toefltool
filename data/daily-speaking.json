@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I enjoy reading mystery novels.",
-    "The park is beautiful in the spring.",
-    "Cooking can be a fun and relaxing hobby.",
-    "Traveling teaches us about different cultures.",
-    "Music helps me focus when I study.",
-    "Volunteering is a great way to give back.",
-    "Hiking provides both exercise and breathtaking views.",
-    "Learning a new language can be challenging yet rewarding.",
-    "Gardening not only beautifies your space but can also be therapeutic.",
-    "Attending workshops can enhance your skills and expand your network."
+    "I love to read every evening.",
+    "The weather has been quite nice lately.",
+    "My friends and I went hiking last weekend.",
+    "Cooking new recipes is a fun hobby of mine.",
+    "I usually wake up early to exercise at the gym.",
+    "Traveling to new places helps me relax and explore.",
+    "Listening to music while studying improves my focus.",
+    "Volunteering at the local animal shelter brings me joy.",
+    "I enjoy taking long walks in the park during autumn.",
+    "Finding time to balance work and leisure can be challenging."
   ],
   "interviewScenarios": [
     {
-      "topic": "環保意識",
-      "intro": "You have agreed to take part in a research study about environmental awareness.",
+      "topic": "饮食习惯",
+      "intro": "You have agreed to take part in a research study about eating habits.",
       "questions": [
-        "Q1: Can you share your personal experiences with recycling?",
-        "Q2: What challenges do people face when trying to be more eco-friendly?",
-        "Q3: What is your opinion on the importance of environmental education?",
-        "Q4: What advice would you give to someone looking to live a more sustainable lifestyle?"
+        "Q1: Can you describe your daily eating habits?",
+        "Q2: What difficulties do you face in maintaining healthy eating?",
+        "Q3: How important do you think it is to have good eating habits?",
+        "Q4: What advice would you give someone trying to eat healthier?"
       ]
     },
     {
-      "topic": "運動習慣",
-      "intro": "You have agreed to take part in a research study about exercise habits.",
+      "topic": "运动习惯",
+      "intro": "You have agreed to take part in a research study about exercise routines.",
       "questions": [
-        "Q1: What types of physical activities do you enjoy the most?",
-        "Q2: What obstacles do you encounter when trying to maintain a regular exercise routine?",
-        "Q3: How important do you believe exercise is for overall health?",
-        "Q4: What recommendations would you offer for someone who wants to start exercising?"
+        "Q1: What types of exercise do you enjoy the most?",
+        "Q2: Have you ever struggled to keep up with your exercise routine?",
+        "Q3: In your opinion, how does regular exercise impact overall health?",
+        "Q4: What tips would you suggest for someone starting a new exercise program?"
       ]
     },
     {
-      "topic": "食物選擇",
-      "intro": "You have agreed to take part in a research study about food choices.",
+      "topic": "学习方法",
+      "intro": "You have agreed to take part in a research study about study techniques.",
       "questions": [
-        "Q1: What factors influence your food choices when shopping?",
-        "Q2: Have you faced any challenges when trying to eat healthier?",
-        "Q3: What is your opinion on the impact of diet on personal health?",
-        "Q4: What tips would you give someone looking to improve their diet?"
+        "Q1: What study methods work best for you?",
+        "Q2: Have you encountered any challenges while studying for exams?",
+        "Q3: How effective do you think group study sessions are?",
+        "Q4: What advice would you give to students struggling with their studies?"
       ]
     }
   ]
