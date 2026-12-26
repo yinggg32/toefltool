@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I love to read every evening.",
-    "The weather has been quite nice lately.",
-    "My friends and I went hiking last weekend.",
-    "Cooking new recipes is a fun hobby of mine.",
-    "I usually wake up early to exercise at the gym.",
-    "Traveling to new places helps me relax and explore.",
-    "Listening to music while studying improves my focus.",
-    "Volunteering at the local animal shelter brings me joy.",
-    "I enjoy taking long walks in the park during autumn.",
-    "Finding time to balance work and leisure can be challenging."
+    "I love reading books in my free time.",
+    "My favorite season is autumn for its colors.",
+    "I enjoy cooking new recipes on the weekends.",
+    "Traveling to new places always excites me.",
+    "I often visit my local park to relax and unwind.",
+    "Listening to music helps me focus while studying.",
+    "I like to take long walks to clear my mind.",
+    "Spending time with friends brings me a lot of joy.",
+    "I believe that volunteering can make a big difference.",
+    "Taking breaks during work can boost productivity and creativity."
   ],
   "interviewScenarios": [
     {
-      "topic": "饮食习惯",
+      "topic": "飲食習慣",
       "intro": "You have agreed to take part in a research study about eating habits.",
       "questions": [
-        "Q1: Can you describe your daily eating habits?",
-        "Q2: What difficulties do you face in maintaining healthy eating?",
-        "Q3: How important do you think it is to have good eating habits?",
+        "Q1: Can you describe your typical daily meals?",
+        "Q2: What challenges do you face in maintaining a healthy diet?",
+        "Q3: How important do you think healthy eating is for overall well-being?",
         "Q4: What advice would you give someone trying to eat healthier?"
       ]
     },
     {
-      "topic": "运动习惯",
-      "intro": "You have agreed to take part in a research study about exercise routines.",
+      "topic": "運動習慣",
+      "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
-        "Q1: What types of exercise do you enjoy the most?",
-        "Q2: Have you ever struggled to keep up with your exercise routine?",
-        "Q3: In your opinion, how does regular exercise impact overall health?",
-        "Q4: What tips would you suggest for someone starting a new exercise program?"
+        "Q1: What type of exercise do you enjoy the most?",
+        "Q2: Have you ever faced difficulties in sticking to a workout routine?",
+        "Q3: In your opinion, how does regular exercise impact mental health?",
+        "Q4: What tips would you offer to someone who wants to start exercising?"
       ]
     },
     {
-      "topic": "学习方法",
-      "intro": "You have agreed to take part in a research study about study techniques.",
+      "topic": "藝術欣賞",
+      "intro": "You have agreed to take part in a research study about art appreciation.",
       "questions": [
-        "Q1: What study methods work best for you?",
-        "Q2: Have you encountered any challenges while studying for exams?",
-        "Q3: How effective do you think group study sessions are?",
-        "Q4: What advice would you give to students struggling with their studies?"
+        "Q1: What type of art do you enjoy the most and why?",
+        "Q2: Have you ever felt challenged to understand certain art styles?",
+        "Q3: How do you think art influences culture and society?",
+        "Q4: What would you recommend to someone new to appreciating art?"
       ]
     }
   ]

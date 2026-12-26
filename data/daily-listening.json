@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What did you think of the lecture?",
+      "q": "What do you think about the new library hours?",
       "options": [
-        "It was very informative.",
-        "I didn't understand it.",
-        "It was too long.",
-        "I loved the examples."
+        "They're great!",
+        "I don't like them.",
+        "I haven't checked them.",
+        "They seem unnecessary."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Did you go to the art exhibit last weekend?\nAdvisor: Yes, I did! It was fascinating. Did you enjoy it?\nStudent: I only went to the opening night. What did you think of the installations?\nAdvisor: Some were really thought-provoking, especially the interactive pieces.",
+    "transcript": "Student: Have you seen the new library hours?\nAdvisor: Yes, they opened earlier and close later now.\nStudent: Really? That’s convenient for late study sessions!\nAdvisor: Exactly! I think it’ll help a lot of students.",
     "questions": [
       {
-        "q": "What was the student's experience at the exhibit?",
+        "q": "What are the new library hours?",
         "options": [
-          "They went to the opening night.",
-          "They missed the exhibit.",
-          "They went on a weekday.",
-          "They loved every installation."
+          "They are earlier and later.",
+          "They are the same as before.",
+          "They have reduced hours.",
+          "They are only during weekends."
         ],
         "correctIndex": 0,
-        "explain": "學生只參加了開幕之夜。"
+        "explain": "新圖書館的開放時間比以前早，關閉的時間也更晚。"
       },
       {
-        "q": "What did the advisor find interesting?",
+        "q": "How might these changes help students?",
         "options": [
-          "The paintings.",
-          "The interactive pieces.",
-          "The sculptures.",
-          "The lighting design."
+          "By providing more study time.",
+          "By limiting access to resources.",
+          "By requiring more staff.",
+          "By reducing noise levels."
         ],
-        "correctIndex": 1,
-        "explain": "顧問覺得互動作品特別引人深思。"
+        "correctIndex": 0,
+        "explain": "這些改變可能會提供更多的學習時間，幫助學生更好地利用圖書館資源。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The campus library will have extended hours during finals week. Starting next Monday, the library will be open 24 hours until the end of the exam period. Make sure to take advantage of this service to study effectively.",
+    "transcript": "Attention students! Starting next week, the campus gym will have extended hours from 6 AM to 11 PM on weekdays. This is to accommodate more schedules and help you stay active. Please make sure to check the website for any updates.",
     "questions": [
       {
-        "q": "When will the library be open 24 hours?",
+        "q": "When will the gym open on weekdays?",
         "options": [
-          "Starting this weekend.",
-          "Next Monday.",
-          "Until next month.",
-          "Only during weekends."
+          "6 AM",
+          "8 AM",
+          "7 AM",
+          "5 AM"
         ],
-        "correctIndex": 1,
-        "explain": "圖書館在下周一開始提供24小時開放。"
+        "correctIndex": 0,
+        "explain": "健身房在平日將於早上六點開放。"
       },
       {
-        "q": "What is the purpose of the extended hours?",
+        "q": "What should students do for updates?",
         "options": [
-          "To host events.",
-          "For students to study.",
-          "To repair books.",
-          "To organize collections."
+          "Visit the website.",
+          "Ask the staff.",
+          "Check the bulletin board.",
+          "Call the gym."
         ],
-        "correctIndex": 1,
-        "explain": "延長開放時間是為了讓學生能夠有效學習。"
+        "correctIndex": 0,
+        "explain": "學生應該訪問網站以獲取最新消息。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will discuss the concept of biodiversity. Biodiversity refers to the variety of life found on Earth, encompassing different species of plants, animals, fungi, and microorganisms. It is essential for ecosystem stability and resilience. High biodiversity contributes to ecosystem services such as pollination, nutrient cycling, and climate regulation. Unfortunately, biodiversity is threatened by human activities like habitat destruction, pollution, and climate change. Conservation efforts are crucial to protect the variety of life and maintain the health of our planet.",
+    "transcript": "Today, I want to discuss the concept of sustainable agriculture. Sustainable agriculture is a method of farming that focuses on producing food while preserving the environment. It emphasizes practices that protect soil health, reduce water usage, and minimize chemical inputs. Farmers can use crop rotation, organic fertilizers, and integrated pest management to maintain productivity without harming natural ecosystems. This approach not only supports the current population's food needs but also ensures that future generations can continue to farm sustainably.",
     "questions": [
       {
-        "q": "What does biodiversity include?",
+        "q": "What is sustainable agriculture?",
         "options": [
-          "Only animal species.",
-          "Only plant species.",
-          "All forms of life.",
-          "Only microorganisms."
+          "A method of unhealthy farming.",
+          "A practice that harms ecosystems.",
+          "A way to grow food sustainably.",
+          "A technique for urban development."
         ],
         "correctIndex": 2,
-        "explain": "生物多樣性包括所有生命形式。"
+        "explain": "可持續農業是一種強調在保護環境的同時生產食物的方法。"
       },
       {
-        "q": "Why is biodiversity important?",
+        "q": "Which practice is included in sustainable agriculture?",
         "options": [
-          "It increases pollution.",
-          "It stabilizes ecosystems.",
-          "It reduces species variety.",
-          "It promotes habitat destruction."
+          "Using more chemicals.",
+          "Crop rotation.",
+          "Overgrazing.",
+          "Single crop planting."
         ],
         "correctIndex": 1,
-        "explain": "生物多樣性對生態系統的穩定性至關重要。"
+        "explain": "可持續農業包括作物輪作作為一種保護土壤健康的做法。"
       },
       {
-        "q": "What threatens biodiversity?",
+        "q": "Why is sustainable agriculture important?",
         "options": [
-          "Natural selection.",
-          "Human activities.",
-          "Seasonal changes.",
-          "Migration patterns."
-        ],
-        "correctIndex": 1,
-        "explain": "人類活動威脅生物多樣性。"
-      },
-      {
-        "q": "What can be done to help biodiversity?",
-        "options": [
-          "Ignore conservation.",
-          "Promote habitat destruction.",
-          "Support conservation efforts.",
-          "Increase pollution."
+          "It harms the environment.",
+          "It reduces food production.",
+          "It supports future generations.",
+          "It increases chemical use."
         ],
         "correctIndex": 2,
-        "explain": "支持保護工作可以幫助生物多樣性。"
+        "explain": "可持續農業確保未來世代也能持續耕作，滿足食物需求。"
+      },
+      {
+        "q": "What does integrated pest management involve?",
+        "options": [
+          "Using more pesticides.",
+          "Ignoring pests entirely.",
+          "Balancing pest control methods.",
+          "Planting only one crop."
+        ],
+        "correctIndex": 2,
+        "explain": "綜合害蟲管理涉及平衡使用多種害蟲控制方法，以減少對環境的影響。"
       }
     ]
   }
