@@ -11654,5 +11654,37 @@
     "zh": "心室",
     "ex": "Scientists study the ventricle of planets, such as Mars, to understand their geological history.",
     "cat": "📰 每日新詞：astronomy and space science"
+  },
+  {
+    "word": " morbidity",
+    "pos": "n.",
+    "root": "morb-疾病; -idity名詞後綴",
+    "zh": "發病率",
+    "ex": "Morbidity can have significant economic implications for society.",
+    "cat": "📰 每日新詞：public health"
+  },
+  {
+    "word": "assessment",
+    "pos": "n.",
+    "root": "assess-評估; -ment名詞後綴",
+    "zh": "評估",
+    "ex": "Regular health assessments can identify potential health issues early.",
+    "cat": "📰 每日新詞：public health"
+  },
+  {
+    "word": "response",
+    "pos": "n.",
+    "root": "re-再; spond-回答; -e名詞後綴",
+    "zh": "反應",
+    "ex": "An effective response to health crises requires coordination among agencies.",
+    "cat": "📰 每日新詞：public health"
+  },
+  {
+    "word": "vulnerability",
+    "pos": "n.",
+    "root": "vulner-脆弱的; -ability名詞後綴",
+    "zh": "脆弱性",
+    "ex": "Vulnerability to health issues can be exacerbated by social factors.",
+    "cat": "📰 每日新詞：public health"
   }
 ]

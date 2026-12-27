@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What do you think about the new library hours?",
+      "q": "Did you finish your project yet?",
       "options": [
-        "They're great!",
-        "I don't like them.",
-        "I haven't checked them.",
-        "They seem unnecessary."
+        "Not yet, I'm still working on it.",
+        "Yes, I submitted it yesterday.",
+        "I lost my notes, so no.",
+        "I'm waiting for my group members."
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     }
   ],
   "conversation": {
-    "transcript": "Student: Have you seen the new library hours?\nAdvisor: Yes, they opened earlier and close later now.\nStudent: Really? That’s convenient for late study sessions!\nAdvisor: Exactly! I think it’ll help a lot of students.",
+    "transcript": "Student: Hey, have you seen the schedule for the upcoming art exhibition?\nAdvisor: Yes, I just got a copy. Are you planning to attend?\nStudent: Definitely! I heard there will be some live installations.\nAdvisor: That's right, and it's a great opportunity to meet local artists.",
     "questions": [
       {
-        "q": "What are the new library hours?",
+        "q": "What does the student plan to do?",
         "options": [
-          "They are earlier and later.",
-          "They are the same as before.",
-          "They have reduced hours.",
-          "They are only during weekends."
+          "Attend the art exhibition.",
+          "Help set up the exhibition.",
+          "Visit local artists.",
+          "Skip the exhibition."
         ],
         "correctIndex": 0,
-        "explain": "新圖書館的開放時間比以前早，關閉的時間也更晚。"
+        "explain": "學生打算參加藝術展覽。"
       },
       {
-        "q": "How might these changes help students?",
+        "q": "What is featured at the exhibition?",
         "options": [
-          "By providing more study time.",
-          "By limiting access to resources.",
-          "By requiring more staff.",
-          "By reducing noise levels."
+          "Paintings only.",
+          "Live installations.",
+          "Fiction readings.",
+          "Sculpture workshops."
         ],
-        "correctIndex": 0,
-        "explain": "這些改變可能會提供更多的學習時間，幫助學生更好地利用圖書館資源。"
+        "correctIndex": 1,
+        "explain": "展覽中會有現場安裝藝術。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! Starting next week, the campus gym will have extended hours from 6 AM to 11 PM on weekdays. This is to accommodate more schedules and help you stay active. Please make sure to check the website for any updates.",
+    "transcript": "Attention students: The university library will be closed for maintenance this weekend. Please plan your studies accordingly. We apologize for any inconvenience this may cause and appreciate your understanding. Thank you.",
     "questions": [
       {
-        "q": "When will the gym open on weekdays?",
+        "q": "Why will the library be closed?",
         "options": [
-          "6 AM",
-          "8 AM",
-          "7 AM",
-          "5 AM"
+          "For holiday celebrations.",
+          "For maintenance work.",
+          "Due to a power outage.",
+          "For a special event."
         ],
-        "correctIndex": 0,
-        "explain": "健身房在平日將於早上六點開放。"
+        "correctIndex": 1,
+        "explain": "圖書館將因維護工作而關閉。"
       },
       {
-        "q": "What should students do for updates?",
+        "q": "When will the library be closed?",
         "options": [
-          "Visit the website.",
-          "Ask the staff.",
-          "Check the bulletin board.",
-          "Call the gym."
+          "This weekend.",
+          "Next week.",
+          "All month.",
+          "Tomorrow only."
         ],
         "correctIndex": 0,
-        "explain": "學生應該訪問網站以獲取最新消息。"
+        "explain": "圖書館將在這個週末關閉。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, I want to discuss the concept of sustainable agriculture. Sustainable agriculture is a method of farming that focuses on producing food while preserving the environment. It emphasizes practices that protect soil health, reduce water usage, and minimize chemical inputs. Farmers can use crop rotation, organic fertilizers, and integrated pest management to maintain productivity without harming natural ecosystems. This approach not only supports the current population's food needs but also ensures that future generations can continue to farm sustainably.",
+    "transcript": "Today, we're going to explore the concept of renewable energy. Renewable energy is energy derived from resources that are naturally replenished on a human timescale, such as sunlight, wind, rain, tides, waves, and geothermal heat. Unlike fossil fuels, which can take millions of years to form, renewable energy sources can be regenerated in a short time. This aspect makes them crucial for sustainable development. The use of renewable energy can help reduce greenhouse gas emissions, decrease our reliance on fossil fuels, and mitigate climate change. Countries around the world are increasingly investing in renewable energy technologies to create a more sustainable future.",
     "questions": [
       {
-        "q": "What is sustainable agriculture?",
+        "q": "What is the main topic of the lecture?",
         "options": [
-          "A method of unhealthy farming.",
-          "A practice that harms ecosystems.",
-          "A way to grow food sustainably.",
-          "A technique for urban development."
-        ],
-        "correctIndex": 2,
-        "explain": "可持續農業是一種強調在保護環境的同時生產食物的方法。"
-      },
-      {
-        "q": "Which practice is included in sustainable agriculture?",
-        "options": [
-          "Using more chemicals.",
-          "Crop rotation.",
-          "Overgrazing.",
-          "Single crop planting."
+          "Fossil fuel extraction.",
+          "Renewable energy sources.",
+          "Climate change effects.",
+          "Sustainable agriculture."
         ],
         "correctIndex": 1,
-        "explain": "可持續農業包括作物輪作作為一種保護土壤健康的做法。"
+        "explain": "本講座的主題是可再生能源。"
       },
       {
-        "q": "Why is sustainable agriculture important?",
+        "q": "Why are renewable energy sources important?",
         "options": [
-          "It harms the environment.",
-          "It reduces food production.",
-          "It supports future generations.",
-          "It increases chemical use."
+          "They are cheaper than fossil fuels.",
+          "They help in sustainable development.",
+          "They are more efficient than coal.",
+          "They are used for non-renewable resources."
         ],
-        "correctIndex": 2,
-        "explain": "可持續農業確保未來世代也能持續耕作，滿足食物需求。"
+        "correctIndex": 1,
+        "explain": "可再生能源對可持續發展至關重要。"
       },
       {
-        "q": "What does integrated pest management involve?",
+        "q": "What is NOT a renewable energy source mentioned?",
         "options": [
-          "Using more pesticides.",
-          "Ignoring pests entirely.",
-          "Balancing pest control methods.",
-          "Planting only one crop."
+          "Solar energy.",
+          "Wind energy.",
+          "Natural gas.",
+          "Geothermal heat."
         ],
         "correctIndex": 2,
-        "explain": "綜合害蟲管理涉及平衡使用多種害蟲控制方法，以減少對環境的影響。"
+        "explain": "天然氣不是可再生能源來源。"
+      },
+      {
+        "q": "How does renewable energy affect greenhouse gases?",
+        "options": [
+          "It increases greenhouse gas emissions.",
+          "It has no impact on emissions.",
+          "It reduces greenhouse gas emissions.",
+          "It eliminates all emissions."
+        ],
+        "correctIndex": 2,
+        "explain": "可再生能源能減少溫室氣體排放。"
       }
     ]
   }

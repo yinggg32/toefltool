@@ -2,107 +2,101 @@
   "cloze": {
     "segments": [
       {
-        "text": "The phenomenon of photosynthesis is crucial for life on Earth. It occurs primarily in plants, where light energy is converted into chemical energy. During this process, plants absorb carbon dioxi"
+        "text": "The human brain is an incredibly complex organ, responsible for a myriad of functions. It processes information at extraordinary speeds, allowing us to think, learn, and reme"
       },
       {
-        "blank": "de"
+        "blank": "mber"
       },
       {
-        "text": " and water, and release oxygen as a byproduct. This not only provides energy for the plants but also sustains a majority of life forms on the planet. The basic equation of photosynthesis can be represen"
+        "text": " various experiences. The brain's structure includes the cerebrum, cerebellum, and brainstem, each playing a vital role. For instance, the cerebrum is involved in h"
       },
       {
-        "blank": "ted"
+        "blank": "igher"
       },
       {
-        "text": " as: 6CO2 + 6H2O + light energy → C6H12O6 + 6O2. This reaction highlights the interdependence between plants and other organisms. Furthermore, photosynthesis plays a significant role in the ecosyst"
+        "text": " cognitive functions such as reasoning and problem-solving. Additionally, neural plasticity enables the brain to adapt and change in response to new"
       },
       {
-        "blank": "em's"
+        "blank": "experi"
       },
       {
-        "text": " carbon cycle, helping to regulate atmospheric carbon levels. Understanding photosynthesis is essential not only for biology but also for addressing climate change and developing sustainable energy solut"
-      },
-      {
-        "blank": "ions."
-      },
-      {
-        "text": " Research in this area continues to uncover the complexities and efficiencies of this vital process."
+        "text": "ences, underscoring its remarkable ability to learn and grow. This adaptability is crucial for recovery from injuries, as the brain can sometimes reorganize itself."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is a biochemical process that converts light energy into chemical energy in plants, algae, and some bacteria. This process is fundamental for life on Earth, as it provides the primary energy source for nearly all ecosystems. During photosynthesis, carbon dioxide and water react in the presence of sunlight to produce glucose and oxygen. The oxygen produced is released into the atmosphere, which is essential for the survival of aerobic organisms. Photosynthesis not only supports food chains but also plays a critical role in maintaining the balance of atmospheric gases.",
+    "passage": "The study of the human brain has revealed significant insights into its complex functions and structures. One key area of research is neural plasticity, which refers to the brain's ability to reorganize itself by forming new neural connections. This phenomenon enables individuals to adapt to new experiences, learn new skills, and recover from injuries. Understanding how neural plasticity works is vital for developing therapeutic strategies for brain injuries and neurological disorders, leading to improved outcomes for patients.",
     "questions": [
       {
-        "q": "What is the main idea of the passage?",
+        "q": "What is the main focus of the passage?",
         "options": [
-          "Photosynthesis is essential for life.",
-          "Photosynthesis occurs in animals.",
-          "Photosynthesis is a natural process without benefits.",
-          "Photosynthesis is only important for plants."
-        ],
-        "correctIndex": 0,
-        "explain": "這段文字的主旨是光合作用對生命的重要性，特別是對植物及其生態系的支持。"
-      },
-      {
-        "q": "Which two products are formed during photosynthesis?",
-        "options": [
-          "Oxygen and glucose",
-          "Carbon dioxide and water",
-          "Energy and carbon",
-          "Nitrogen and oxygen"
-        ],
-        "correctIndex": 0,
-        "explain": "光合作用的產物是氧氣和葡萄糖，它們對生物體的生命過程至關重要。"
-      },
-      {
-        "q": "What inference can be made about the role of photosynthesis in the ecosystem?",
-        "options": [
-          "It is harmful to the ecosystem.",
-          "It has no impact on food chains.",
-          "It supports life by producing energy.",
-          "It only affects plants."
+          "The structure of the human brain.",
+          "The functions of the human brain.",
+          "Neural plasticity and its implications.",
+          "The history of brain research."
         ],
         "correctIndex": 2,
-        "explain": "根據段落的描述，光合作用對生態系統是支持生命的過程，因為它提供了能量。"
+        "explain": "這段文字的重點在於神經可塑性及其所帶來的影響。"
       },
       {
-        "q": "What does the term 'aerobic' refer to in the passage?",
+        "q": "What does neural plasticity enable?",
         "options": [
-          "Organisms that require oxygen",
-          "Organisms that live in water",
-          "Processes that do not need light",
-          "Organisms that can survive without air"
+          "Memory retention only.",
+          "Reorganization of neural connections.",
+          "Increased brain size.",
+          "Reduction of cognitive functions."
         ],
-        "correctIndex": 0,
-        "explain": "'Aerobic'一詞指的是需要氧氣的生物，這是許多生物生存的基本要求。"
+        "correctIndex": 1,
+        "explain": "神經可塑性使大腦能夠重新組織神經連接。"
+      },
+      {
+        "q": "What can be inferred about neural plasticity?",
+        "options": [
+          "It only occurs in children.",
+          "It is beneficial for learning and recovery.",
+          "It has no impact on brain injuries.",
+          "It is a fixed characteristic of the brain."
+        ],
+        "correctIndex": 1,
+        "explain": "神經可塑性對學習和康復是有益的，這是文中提到的。"
+      },
+      {
+        "q": "What does the term 'neural connections' refer to?",
+        "options": [
+          "The physical size of the brain.",
+          "The links between different areas of the brain.",
+          "The rate at which the brain functions.",
+          "The age of the brain."
+        ],
+        "correctIndex": 1,
+        "explain": "'神經連接'指的是大腦不同區域之間的聯繫。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The campus library will be hosting a book fair this Friday from 10 AM to 4 PM. All students are encouraged to attend and explore a wide range of books at discounted prices. Don't miss this opportunity!",
+    "passage": "Attention students: The library will be closed for maintenance on Saturday from 8 AM to 4 PM. We apologize for any inconvenience. Please plan accordingly and utilize online resources during this time.",
     "questions": [
       {
-        "q": "What event is happening on Friday?",
+        "q": "When will the library be closed?",
         "options": [
-          "A book fair",
-          "A sports event",
-          "A music concert",
-          "A seminar"
-        ],
-        "correctIndex": 0,
-        "explain": "這段文字提到的事件是圖書館將舉辦書展，所有學生被鼓勵參加。"
-      },
-      {
-        "q": "What are students encouraged to do at the book fair?",
-        "options": [
-          "Buy textbooks",
-          "Explore various books",
-          "Attend lectures",
-          "Meet authors"
+          "On Sunday.",
+          "On Saturday.",
+          "On Friday.",
+          "On Monday."
         ],
         "correctIndex": 1,
-        "explain": "學生被鼓勵在書展上探索各類書籍，這是活動的主要目的。"
+        "explain": "圖書館在星期六會關閉。"
+      },
+      {
+        "q": "Why is the library closing?",
+        "options": [
+          "For a special event.",
+          "For maintenance.",
+          "To expand the building.",
+          "To inventory books."
+        ],
+        "correctIndex": 1,
+        "explain": "圖書館關閉是為了進行維護工作。"
       }
     ]
   }
