@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "Did you finish your project yet?",
+      "q": "Did you finish the assignment?",
       "options": [
-        "Not yet, I'm still working on it.",
-        "Yes, I submitted it yesterday.",
-        "I lost my notes, so no.",
-        "I'm waiting for my group members."
+        "Yes, I did.",
+        "No, not yet.",
+        "I'm almost done.",
+        "I forgot about it."
       ],
-      "correctIndex": 1
+      "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, have you seen the schedule for the upcoming art exhibition?\nAdvisor: Yes, I just got a copy. Are you planning to attend?\nStudent: Definitely! I heard there will be some live installations.\nAdvisor: That's right, and it's a great opportunity to meet local artists.",
+    "transcript": "Student: Hey, did you get the notes from last lecture?\nProfessor: Yes, I uploaded them to the course website.\nStudent: Great! I wasn’t able to attend, so I really need them.\nProfessor: No problem. Let me know if you have any questions after reviewing them.",
     "questions": [
       {
-        "q": "What does the student plan to do?",
+        "q": "What did the professor do with the notes?",
         "options": [
-          "Attend the art exhibition.",
-          "Help set up the exhibition.",
-          "Visit local artists.",
-          "Skip the exhibition."
+          "Uploaded them online.",
+          "Gave them to the student.",
+          "Did not provide them.",
+          "Sent them via email."
         ],
         "correctIndex": 0,
-        "explain": "學生打算參加藝術展覽。"
+        "explain": "教授把筆記上傳到網上。"
       },
       {
-        "q": "What is featured at the exhibition?",
+        "q": "Why did the student need the notes?",
         "options": [
-          "Paintings only.",
-          "Live installations.",
-          "Fiction readings.",
-          "Sculpture workshops."
+          "They were sick.",
+          "They forgot to attend.",
+          "They lost their notes.",
+          "They wanted to study."
         ],
         "correctIndex": 1,
-        "explain": "展覽中會有現場安裝藝術。"
+        "explain": "學生需要筆記因為他們忘記參加課程。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students: The university library will be closed for maintenance this weekend. Please plan your studies accordingly. We apologize for any inconvenience this may cause and appreciate your understanding. Thank you.",
+    "transcript": "Attention students! The library will be closed this Saturday for maintenance. Please plan your studies accordingly and return any borrowed materials before Friday. Thank you for your understanding.",
     "questions": [
       {
-        "q": "Why will the library be closed?",
+        "q": "Why is the library closing?",
         "options": [
-          "For holiday celebrations.",
-          "For maintenance work.",
-          "Due to a power outage.",
-          "For a special event."
+          "For a holiday.",
+          "For maintenance.",
+          "For upgrades.",
+          "For inventory."
         ],
         "correctIndex": 1,
-        "explain": "圖書館將因維護工作而關閉。"
+        "explain": "圖書館因為維護而關閉。"
       },
       {
-        "q": "When will the library be closed?",
+        "q": "When should students return borrowed materials?",
         "options": [
-          "This weekend.",
-          "Next week.",
-          "All month.",
-          "Tomorrow only."
+          "On Saturday.",
+          "By Friday.",
+          "On Sunday.",
+          "Next week."
         ],
-        "correctIndex": 0,
-        "explain": "圖書館將在這個週末關閉。"
+        "correctIndex": 1,
+        "explain": "學生應該在星期五之前歸還借出的資料。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we're going to explore the concept of renewable energy. Renewable energy is energy derived from resources that are naturally replenished on a human timescale, such as sunlight, wind, rain, tides, waves, and geothermal heat. Unlike fossil fuels, which can take millions of years to form, renewable energy sources can be regenerated in a short time. This aspect makes them crucial for sustainable development. The use of renewable energy can help reduce greenhouse gas emissions, decrease our reliance on fossil fuels, and mitigate climate change. Countries around the world are increasingly investing in renewable energy technologies to create a more sustainable future.",
+    "transcript": "Today, we'll discuss the concept of biodiversity. Biodiversity refers to the variety of life on Earth, including the different species of plants, animals, and microorganisms. It is crucial for ecosystem stability and resilience. High biodiversity often means that ecosystems can better withstand environmental changes, such as climate change or natural disasters. Various species play specific roles in their ecosystems, contributing to processes like pollination, nutrient cycling, and habitat creation. Protecting biodiversity is essential for maintaining ecological balance and ensuring that ecosystems can provide services such as clean air, water, and food.",
     "questions": [
       {
-        "q": "What is the main topic of the lecture?",
+        "q": "What does biodiversity refer to?",
         "options": [
-          "Fossil fuel extraction.",
-          "Renewable energy sources.",
+          "Types of ecosystems.",
+          "Variety of life on Earth.",
           "Climate change effects.",
-          "Sustainable agriculture."
+          "Human impacts on species."
         ],
         "correctIndex": 1,
-        "explain": "本講座的主題是可再生能源。"
+        "explain": "生物多樣性指的是地球上生命的多樣性。"
       },
       {
-        "q": "Why are renewable energy sources important?",
+        "q": "Why is biodiversity important?",
         "options": [
-          "They are cheaper than fossil fuels.",
-          "They help in sustainable development.",
-          "They are more efficient than coal.",
-          "They are used for non-renewable resources."
-        ],
-        "correctIndex": 1,
-        "explain": "可再生能源對可持續發展至關重要。"
-      },
-      {
-        "q": "What is NOT a renewable energy source mentioned?",
-        "options": [
-          "Solar energy.",
-          "Wind energy.",
-          "Natural gas.",
-          "Geothermal heat."
+          "It helps with species extinction.",
+          "It provides food for humans.",
+          "It ensures ecosystem stability.",
+          "It reduces pollution."
         ],
         "correctIndex": 2,
-        "explain": "天然氣不是可再生能源來源。"
+        "explain": "生物多樣性確保生態系統的穩定性。"
       },
       {
-        "q": "How does renewable energy affect greenhouse gases?",
+        "q": "What can high biodiversity improve?",
         "options": [
-          "It increases greenhouse gas emissions.",
-          "It has no impact on emissions.",
-          "It reduces greenhouse gas emissions.",
-          "It eliminates all emissions."
+          "Economic growth.",
+          "Environmental conditions.",
+          "Ecosystem resilience.",
+          "Urbanization."
         ],
         "correctIndex": 2,
-        "explain": "可再生能源能減少溫室氣體排放。"
+        "explain": "高生物多樣性可以提高生態系統的韌性。"
+      },
+      {
+        "q": "What services do ecosystems provide?",
+        "options": [
+          "Tourism opportunities.",
+          "Medical advancements.",
+          "Clean air and water.",
+          "Transportation networks."
+        ],
+        "correctIndex": 2,
+        "explain": "生態系統提供清潔的空氣和水等服務。"
       }
     ]
   }

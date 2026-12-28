@@ -11686,5 +11686,29 @@
     "zh": "脆弱性",
     "ex": "Vulnerability to health issues can be exacerbated by social factors.",
     "cat": "📰 每日新詞：public health"
+  },
+  {
+    "word": "liberal",
+    "pos": "adj.",
+    "root": "liber-自由+al-的",
+    "zh": "自由的",
+    "ex": "Liberal policies often promote social change and individual rights.",
+    "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "legitimate",
+    "pos": "adj.",
+    "root": "legit-合法+imate-的",
+    "zh": "合法的",
+    "ex": "The government's actions must be seen as legitimate to gain public support.",
+    "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "disenfranchise",
+    "pos": "v.",
+    "root": "dis-去除+enfranchise-給予權利",
+    "zh": "剝奪選舉權",
+    "ex": "Efforts to disenfranchise minority voters have sparked widespread outrage.",
+    "cat": "📰 每日新詞：political science"
   }
 ]

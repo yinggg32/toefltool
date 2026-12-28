@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I enjoy reading books in my free time.",
+    "I enjoy reading books every evening.",
     "My favorite season is autumn because of the colors.",
-    "Traveling to new places is always exciting for me.",
-    "I often cook meals using fresh ingredients from the market.",
-    "Listening to music helps me relax after a long day.",
-    "I prefer to exercise outdoors rather than in a gym.",
-    "Spending time with family is important for maintaining relationships.",
-    "I love learning about different cultures through food and traditions.",
-    "Photography is a hobby that allows me to capture special moments.",
-    "Volunteering in my community has enriched my life in many ways."
+    "I love to cook new recipes on weekends.",
+    "Traveling to new places always excites me.",
+    "Listening to music helps me relax after work.",
+    "I often go hiking to enjoy nature and fresh air.",
+    "Taking pictures during my trips captures great memories.",
+    "I like to learn about different cultures through food.",
+    "Every summer, I volunteer at a local community center.",
+    "Spending time with family makes me feel grateful and happy."
   ],
   "interviewScenarios": [
     {
-      "topic": "旅行經驗",
-      "intro": "You have agreed to take part in a research study about travel experiences.",
+      "topic": "旅行計劃",
+      "intro": "You have agreed to take part in a research study about travel planning.",
       "questions": [
-        "Q1: Can you share your most memorable travel experience?",
-        "Q2: What are some challenges you faced while traveling?",
-        "Q3: How do you think travel impacts personal growth?",
-        "Q4: What advice would you give to someone planning their first trip?"
+        "Q1: Can you share a recent travel experience you had?",
+        "Q2: What challenges did you face while planning that trip?",
+        "Q3: How do you feel about traveling to new destinations?",
+        "Q4: What advice would you give someone planning their first trip?"
       ]
     },
     {
-      "topic": "學習方法",
-      "intro": "You have agreed to take part in a research study about study methods.",
+      "topic": "運動習慣",
+      "intro": "You have agreed to take part in a research study about exercise habits.",
       "questions": [
-        "Q1: What study methods have worked best for you?",
-        "Q2: What challenges do you encounter while studying?",
-        "Q3: In your opinion, what makes an effective study environment?",
-        "Q4: What tips would you suggest to improve study habits?"
+        "Q1: What types of exercise do you enjoy the most?",
+        "Q2: Have you ever struggled to maintain a regular workout routine?",
+        "Q3: In your opinion, why is exercise important for everyone?",
+        "Q4: What tips would you give to someone who wants to start exercising?"
       ]
     },
     {
-      "topic": "環保意識",
-      "intro": "You have agreed to take part in a research study about environmental awareness.",
+      "topic": "音樂的影響",
+      "intro": "You have agreed to take part in a research study about the influence of music.",
       "questions": [
-        "Q1: How did you first become interested in environmental issues?",
-        "Q2: What are some common misconceptions about environmentalism?",
-        "Q3: Do you believe individuals can make a significant impact on the environment?",
-        "Q4: What actions do you recommend for someone wanting to be more environmentally conscious?"
+        "Q1: What kind of music do you listen to regularly?",
+        "Q2: How does music affect your mood or emotions?",
+        "Q3: What role do you think music plays in people's lives?",
+        "Q4: How would you recommend someone find new music they might enjoy?"
       ]
     }
   ]
