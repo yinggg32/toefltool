@@ -11710,5 +11710,45 @@
     "zh": "剝奪選舉權",
     "ex": "Efforts to disenfranchise minority voters have sparked widespread outrage.",
     "cat": "📰 每日新詞：political science"
+  },
+  {
+    "word": "anthropocene",
+    "pos": "n.",
+    "root": "anthropo-人類 + -cene 時代",
+    "zh": "人類世",
+    "ex": "The Anthropocene epoch is characterized by significant human impact on the Earth.",
+    "cat": "📰 每日新詞：anthropology"
+  },
+  {
+    "word": "hunter-gatherer",
+    "pos": "n.",
+    "root": "hunter-獵人 + gatherer-採集者",
+    "zh": "狩獵採集者",
+    "ex": "Hunter-gatherer societies relied on their environment for survival.",
+    "cat": "📰 每日新詞：anthropology"
+  },
+  {
+    "word": "ceremonial",
+    "pos": "adj.",
+    "root": "ceremon-儀式 + -ial",
+    "zh": "儀式的",
+    "ex": "Ceremonial practices can vary widely between cultures.",
+    "cat": "📰 每日新詞：anthropology"
+  },
+  {
+    "word": "spirituality",
+    "pos": "n.",
+    "root": "spirit-精神 + -uality",
+    "zh": "靈性",
+    "ex": "Spirituality plays a significant role in many cultural practices.",
+    "cat": "📰 每日新詞：anthropology"
+  },
+  {
+    "word": "observational",
+    "pos": "adj.",
+    "root": "observ-觀察 + -ational",
+    "zh": "觀察的",
+    "ex": "Observational methods are commonly used in anthropological research.",
+    "cat": "📰 每日新詞：anthropology"
   }
 ]

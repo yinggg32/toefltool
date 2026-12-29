@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "Did you finish the assignment?",
+      "q": "What does the professor think?",
       "options": [
-        "Yes, I did.",
-        "No, not yet.",
-        "I'm almost done.",
-        "I forgot about it."
+        "It's a great idea.",
+        "It's too complicated.",
+        "We need more data.",
+        "Let's discuss later."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hey, did you get the notes from last lecture?\nProfessor: Yes, I uploaded them to the course website.\nStudent: Great! I wasn’t able to attend, so I really need them.\nProfessor: No problem. Let me know if you have any questions after reviewing them.",
+    "transcript": "Student: Hi, I wanted to ask about next week's presentation.\nProfessor: Of course! What would you like to know?\nStudent: I'm unsure about the format we should use.\nProfessor: I recommend sticking to PowerPoint, but feel free to be creative.",
     "questions": [
       {
-        "q": "What did the professor do with the notes?",
+        "q": "What is the main concern of the student?",
         "options": [
-          "Uploaded them online.",
-          "Gave them to the student.",
-          "Did not provide them.",
-          "Sent them via email."
+          "Presentation format.",
+          "Time limits.",
+          "Content length.",
+          "Group size."
         ],
         "correctIndex": 0,
-        "explain": "教授把筆記上傳到網上。"
+        "explain": "學生主要擔心演示的格式。"
       },
       {
-        "q": "Why did the student need the notes?",
+        "q": "What does the professor suggest?",
         "options": [
-          "They were sick.",
-          "They forgot to attend.",
-          "They lost their notes.",
-          "They wanted to study."
+          "Use slides.",
+          "Avoid visuals.",
+          "Use handouts.",
+          "Present individually."
         ],
-        "correctIndex": 1,
-        "explain": "學生需要筆記因為他們忘記參加課程。"
+        "correctIndex": 0,
+        "explain": "教授建議使用幻燈片。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The library will be closed this Saturday for maintenance. Please plan your studies accordingly and return any borrowed materials before Friday. Thank you for your understanding.",
+    "transcript": "Attention all students, this is a reminder that the library will be closed for renovations beginning next Monday. Please make sure to check out any materials you may need by the end of this week.",
     "questions": [
       {
         "q": "Why is the library closing?",
         "options": [
-          "For a holiday.",
-          "For maintenance.",
-          "For upgrades.",
+          "For cleaning.",
+          "For renovations.",
+          "For staff training.",
           "For inventory."
         ],
         "correctIndex": 1,
-        "explain": "圖書館因為維護而關閉。"
+        "explain": "圖書館關閉是因為進行翻新。"
       },
       {
-        "q": "When should students return borrowed materials?",
+        "q": "When should students check out materials?",
         "options": [
-          "On Saturday.",
-          "By Friday.",
-          "On Sunday.",
-          "Next week."
+          "By next month.",
+          "By the end of this week.",
+          "By next Monday.",
+          "By tomorrow."
         ],
         "correctIndex": 1,
-        "explain": "學生應該在星期五之前歸還借出的資料。"
+        "explain": "學生應在本週末之前借出材料。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we'll discuss the concept of biodiversity. Biodiversity refers to the variety of life on Earth, including the different species of plants, animals, and microorganisms. It is crucial for ecosystem stability and resilience. High biodiversity often means that ecosystems can better withstand environmental changes, such as climate change or natural disasters. Various species play specific roles in their ecosystems, contributing to processes like pollination, nutrient cycling, and habitat creation. Protecting biodiversity is essential for maintaining ecological balance and ensuring that ecosystems can provide services such as clean air, water, and food.",
+    "transcript": "Today, we will discuss the concept of ecosystem services. Ecosystem services are the benefits that humans derive from nature. They can be categorized into four main types: provisioning services, which provide food and water; regulating services, which maintain climate and air quality; cultural services, which provide recreational and spiritual benefits; and supporting services, which are necessary for the production of all other ecosystem services. Understanding these services is crucial for sustainable development and conservation efforts.",
     "questions": [
       {
-        "q": "What does biodiversity refer to?",
+        "q": "What are ecosystem services?",
         "options": [
-          "Types of ecosystems.",
-          "Variety of life on Earth.",
-          "Climate change effects.",
-          "Human impacts on species."
+          "Benefits from technology.",
+          "Benefits from nature.",
+          "Benefits from economy.",
+          "Benefits from society."
         ],
         "correctIndex": 1,
-        "explain": "生物多樣性指的是地球上生命的多樣性。"
+        "explain": "生態系統服務是人類從自然獲得的好處。"
       },
       {
-        "q": "Why is biodiversity important?",
+        "q": "How many main types of ecosystem services are mentioned?",
         "options": [
-          "It helps with species extinction.",
-          "It provides food for humans.",
-          "It ensures ecosystem stability.",
-          "It reduces pollution."
+          "Two.",
+          "Three.",
+          "Four.",
+          "Five."
         ],
         "correctIndex": 2,
-        "explain": "生物多樣性確保生態系統的穩定性。"
+        "explain": "提到的主要生態系統服務類型有四種。"
       },
       {
-        "q": "What can high biodiversity improve?",
+        "q": "What do provisioning services provide?",
         "options": [
-          "Economic growth.",
-          "Environmental conditions.",
-          "Ecosystem resilience.",
-          "Urbanization."
+          "Air quality.",
+          "Food and water.",
+          "Cultural benefits.",
+          "Climate regulation."
         ],
-        "correctIndex": 2,
-        "explain": "高生物多樣性可以提高生態系統的韌性。"
+        "correctIndex": 1,
+        "explain": "供應服務提供食物和水。"
       },
       {
-        "q": "What services do ecosystems provide?",
+        "q": "Why is understanding these services important?",
         "options": [
-          "Tourism opportunities.",
-          "Medical advancements.",
-          "Clean air and water.",
-          "Transportation networks."
+          "For urban planning.",
+          "For technology development.",
+          "For sustainable development.",
+          "For political reasons."
         ],
         "correctIndex": 2,
-        "explain": "生態系統提供清潔的空氣和水等服務。"
+        "explain": "理解這些服務對可持續發展至關重要。"
       }
     ]
   }
