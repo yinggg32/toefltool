@@ -2,107 +2,119 @@
   "cloze": {
     "segments": [
       {
-        "text": "The process of photosynthesis is essential for life on Earth. It occurs in the chloroplasts of plant cells, where light energy is converted into chemical energy. During this process, plants take in carbon dioxide from the atmosphere and water from the soil. The chlorophyll in plants absorbs sunlight, which triggers a series of chemical reactions. As a result, glucose is produced, providing energy for the plant. Additionally, oxygen is released as a byproduct into the air. This cycle is not only vital for plant growth but also for maintaining the balance of gases in our atmosphere. Without photosynthesis, life as we know it would be impossible."
+        "text": "The concept of a bioma"
       },
       {
-        "blank": "sis"
+        "blank": "ss"
       },
       {
-        "text": "essential for life on Earth. It occurs in the chloroplasts of plant cells, where light energy is converted into chemical energy. During this process, plants take in carbon dioxide from the atmosph"
+        "text": " is essential in understanding "
       },
       {
-        "blank": "ere"
+        "blank": "eco"
       },
       {
-        "text": "and water from the soil. The chlorophyll in plants absorbs sunlight, which triggers a series of chemical reactions. As a result, glucose is produced, providing energy for th"
+        "text": "systems. A biome is a large community of "
       },
       {
-        "blank": "e plant"
+        "blank": "pl"
       },
       {
-        "text": ". Additionally, oxygen is released as a byproduct into the air. This cycle is not only vital for plant growth but also for maintaining the balance of gases in our atmosph"
+        "text": "ants and animals that share similar conditions. These "
       },
       {
-        "blank": "ere"
+        "blank": "hab"
       },
       {
-        "text": ". Without photosynthesis, life as we know it would be impossible."
+        "text": "itats can be found across multiple continents, influencing the "
+      },
+      {
+        "blank": "div"
+      },
+      {
+        "text": "ersity of life. The study of biomes helps scientists to "
+      },
+      {
+        "blank": "an"
+      },
+      {
+        "text": "alyze the impacts of climate change and human activities on ecosystems."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is a crucial biological process that enables plants to convert light energy into chemical energy, producing glucose and oxygen. This process occurs in the chloroplasts of plant cells, where chlorophyll captures sunlight. By taking in carbon dioxide and water, plants synthesize glucose, which serves as energy. Oxygen is released as a byproduct, contributing to the atmosphere's balance. Photosynthesis not only supports plant life but also sustains most life forms on Earth by providing the necessary oxygen and organic compounds.",
+    "passage": "Biomes represent significant ecological communities characterized by specific climates, flora, and fauna. The major biomes include forests, deserts, grasslands, tundra, and aquatic systems. Each biome has adapted to its environment; for example, cactus plants in deserts conserve water, while trees in forests compete for sunlight. Understanding these systems is crucial for conservation efforts, as they support global biodiversity and provide essential resources such as food, medicine, and clean air.",
     "questions": [
       {
-        "q": "What is the main idea of the passage?",
+        "q": "What is the main purpose of the passage?",
         "options": [
-          "Photosynthesis is essential for life",
-          "Chloroplasts are found in animal cells",
-          "Plants require sunlight to survive",
-          "Oxygen is harmful to the atmosphere"
+          "To describe different biomes",
+          "To explain climate change",
+          "To discuss human effects on the environment",
+          "To analyze plant competition"
         ],
         "correctIndex": 0,
-        "explain": "這段文字的主要觀點是光合作用對於地球上的生命至關重要。"
+        "explain": "本文的主要目的是描述不同的生物群落及其特徵。"
       },
       {
-        "q": "Where does photosynthesis take place in plants?",
+        "q": "Which biome is mentioned as having species that conserve water?",
         "options": [
-          "In the nucleus",
-          "In the chloroplasts",
-          "In the roots",
-          "In the leaves"
+          "Forests",
+          "Deserts",
+          "Grasslands",
+          "Tundra"
         ],
         "correctIndex": 1,
-        "explain": "光合作用是在植物的葉綠體內進行的。"
+        "explain": "沙漠的物種，如仙人掌，具有保水能力。"
       },
       {
-        "q": "What can be inferred about oxygen's role in photosynthesis?",
+        "q": "What can be inferred about forests from the passage?",
         "options": [
-          "It is consumed by plants",
-          "It is a waste product",
-          "It is not related to photosynthesis",
-          "It is not important for the environment"
+          "They have many species that need water",
+          "They compete for sunlight",
+          "They are found only in tropical regions",
+          "They do not affect biodiversity"
         ],
         "correctIndex": 1,
-        "explain": "氧氣是光合作用的副產品，並對環境至關重要。"
+        "explain": "根據文章，森林中的植物為了獲取陽光而競爭。"
       },
       {
-        "q": "What does the term 'chlorophyll' refer to?",
+        "q": "What does the word 'flora' most likely refer to in the passage?",
         "options": [
-          "A type of plant",
-          "A pigment in plants",
-          "A chemical reaction",
-          "A source of energy"
+          "Animal life",
+          "Plant life",
+          "Climate systems",
+          "Soil conditions"
         ],
         "correctIndex": 1,
-        "explain": "葉綠素是植物中一種顏色的物質，對光合作用至關重要。"
+        "explain": "此處的 'flora' 指的是植物生活，即生物群落中的植物。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students: The library will be closed for renovations starting next Monday and will reopen in two weeks. Please plan your study schedules accordingly and make use of online resources during this time.",
+    "passage": "Attention students: The library will be closed for maintenance this Friday from 8 AM to 4 PM. Please plan your study sessions accordingly. We apologize for any inconvenience and appreciate your understanding.",
     "questions": [
       {
-        "q": "When will the library close?",
+        "q": "When will the library be closed?",
         "options": [
-          "Next Monday",
+          "This Thursday",
           "This Friday",
-          "Next Tuesday",
-          "In one week"
-        ],
-        "correctIndex": 0,
-        "explain": "圖書館將於下週一關閉。"
-      },
-      {
-        "q": "How long will the library be closed?",
-        "options": [
-          "One week",
-          "Two weeks",
-          "Three weeks",
-          "Four weeks"
+          "Next Monday",
+          "Next Friday"
         ],
         "correctIndex": 1,
-        "explain": "圖書館將關閉兩週。"
+        "explain": "圖書館將於本週五關閉，維護時間為8 AM至4 PM。"
+      },
+      {
+        "q": "What is the reason for the library closure?",
+        "options": [
+          "Inventory check",
+          "Staff training",
+          "Maintenance",
+          "Public holiday"
+        ],
+        "correctIndex": 2,
+        "explain": "圖書館關閉的原因是維護。"
       }
     ]
   }

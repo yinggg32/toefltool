@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What does the professor think?",
+      "q": "What time is the meeting?",
       "options": [
-        "It's a great idea.",
-        "It's too complicated.",
-        "We need more data.",
-        "Let's discuss later."
+        "At 10 AM.",
+        "I'm not sure.",
+        "It's in the afternoon.",
+        "Let's reschedule."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hi, I wanted to ask about next week's presentation.\nProfessor: Of course! What would you like to know?\nStudent: I'm unsure about the format we should use.\nProfessor: I recommend sticking to PowerPoint, but feel free to be creative.",
+    "transcript": "Student: Hi, Professor Lee. I wanted to ask about the upcoming project.\nProfessor: Sure! What do you need help with?\nStudent: I'm unsure about the topic selection. Can I get some suggestions?\nProfessor: Absolutely! What interests you the most?",
     "questions": [
       {
-        "q": "What is the main concern of the student?",
+        "q": "What is the student seeking advice on?",
         "options": [
-          "Presentation format.",
-          "Time limits.",
-          "Content length.",
-          "Group size."
+          "Choosing a topic.",
+          "Finding resources.",
+          "Understanding the grading criteria.",
+          "Meeting the deadline."
         ],
         "correctIndex": 0,
-        "explain": "學生主要擔心演示的格式。"
+        "explain": "學生在尋求有關選擇主題的建議。"
       },
       {
-        "q": "What does the professor suggest?",
+        "q": "What does the professor offer to do?",
         "options": [
-          "Use slides.",
-          "Avoid visuals.",
-          "Use handouts.",
-          "Present individually."
+          "Give a lecture.",
+          "Help with suggestions.",
+          "Grade the project.",
+          "Change the topic."
         ],
-        "correctIndex": 0,
-        "explain": "教授建議使用幻燈片。"
+        "correctIndex": 1,
+        "explain": "教授提供幫助並給出建議。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention all students, this is a reminder that the library will be closed for renovations beginning next Monday. Please make sure to check out any materials you may need by the end of this week.",
+    "transcript": "Attention students! The university library will be closed for maintenance this weekend, from Friday evening until Monday morning. Please plan your study sessions accordingly. Thank you for your understanding.",
     "questions": [
       {
-        "q": "Why is the library closing?",
+        "q": "When will the library be closed?",
         "options": [
-          "For cleaning.",
-          "For renovations.",
-          "For staff training.",
-          "For inventory."
+          "All week.",
+          "Only Friday.",
+          "This weekend.",
+          "Only Saturday."
         ],
-        "correctIndex": 1,
-        "explain": "圖書館關閉是因為進行翻新。"
+        "correctIndex": 2,
+        "explain": "圖書館將在這個週末關閉。"
       },
       {
-        "q": "When should students check out materials?",
+        "q": "Why is the library closed?",
         "options": [
-          "By next month.",
-          "By the end of this week.",
-          "By next Monday.",
-          "By tomorrow."
+          "For holidays.",
+          "For maintenance.",
+          "For renovations.",
+          "Due to staff shortage."
         ],
         "correctIndex": 1,
-        "explain": "學生應在本週末之前借出材料。"
+        "explain": "圖書館因維修而關閉。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will discuss the concept of ecosystem services. Ecosystem services are the benefits that humans derive from nature. They can be categorized into four main types: provisioning services, which provide food and water; regulating services, which maintain climate and air quality; cultural services, which provide recreational and spiritual benefits; and supporting services, which are necessary for the production of all other ecosystem services. Understanding these services is crucial for sustainable development and conservation efforts.",
+    "transcript": "Today, we're going to discuss the concept of 'photosynthesis.' Photosynthesis is the process by which green plants, algae, and some bacteria convert light energy into chemical energy. During this process, these organisms use sunlight to convert carbon dioxide and water into glucose and oxygen. The glucose produced serves as food for the plant, while oxygen is released into the atmosphere. This process is crucial for life on Earth, as it provides the oxygen we breathe and is the foundation of the food chain.",
     "questions": [
       {
-        "q": "What are ecosystem services?",
+        "q": "What is photosynthesis?",
         "options": [
-          "Benefits from technology.",
-          "Benefits from nature.",
-          "Benefits from economy.",
-          "Benefits from society."
+          "Conversion of light energy.",
+          "Release of carbon dioxide.",
+          "Absorption of nutrients.",
+          "Growth of plants."
+        ],
+        "correctIndex": 0,
+        "explain": "光合作用是將光能轉換為化學能的過程。"
+      },
+      {
+        "q": "What do plants produce during photosynthesis?",
+        "options": [
+          "Carbon dioxide.",
+          "Glucose and oxygen.",
+          "Nitrogen.",
+          "Water vapor."
         ],
         "correctIndex": 1,
-        "explain": "生態系統服務是人類從自然獲得的好處。"
+        "explain": "植物在光合作用過程中產生葡萄糖和氧氣。"
       },
       {
-        "q": "How many main types of ecosystem services are mentioned?",
+        "q": "Why is photosynthesis important?",
         "options": [
-          "Two.",
-          "Three.",
-          "Four.",
-          "Five."
+          "It creates heat.",
+          "It provides food for animals.",
+          "It produces oxygen and food.",
+          "It generates electricity."
         ],
         "correctIndex": 2,
-        "explain": "提到的主要生態系統服務類型有四種。"
+        "explain": "光合作用對生命重要，因為它產生氧氣和食物。"
       },
       {
-        "q": "What do provisioning services provide?",
+        "q": "What do plants use to perform photosynthesis?",
         "options": [
-          "Air quality.",
-          "Food and water.",
-          "Cultural benefits.",
-          "Climate regulation."
+          "Nutrients from soil.",
+          "Sunlight, carbon dioxide, and water.",
+          "Fossil fuels.",
+          "Minerals from rocks."
         ],
         "correctIndex": 1,
-        "explain": "供應服務提供食物和水。"
-      },
-      {
-        "q": "Why is understanding these services important?",
-        "options": [
-          "For urban planning.",
-          "For technology development.",
-          "For sustainable development.",
-          "For political reasons."
-        ],
-        "correctIndex": 2,
-        "explain": "理解這些服務對可持續發展至關重要。"
+        "explain": "植物需要陽光、二氧化碳和水來進行光合作用。"
       }
     ]
   }
