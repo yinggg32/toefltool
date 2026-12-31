@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I enjoy reading books every evening.",
-    "Cooking is a great way to relax after work.",
-    "Traveling allows me to explore new cultures and foods.",
-    "I often listen to music while studying for exams.",
-    "Walking in the park helps me clear my mind and think.",
-    "I like to write in my journal to reflect on my day.",
-    "Gardening gives me a sense of accomplishment and peace.",
-    "Learning a new language can be challenging but rewarding.",
-    "Volunteering in my community helps me connect with others.",
-    "Keeping a balanced diet is essential for physical and mental health."
+    "I love to read books every night.",
+    "The weather is quite nice today.",
+    "She enjoys painting in her free time.",
+    "We went to the beach last weekend.",
+    "He plays soccer with his friends every Saturday.",
+    "My favorite movie is a classic from the 90s.",
+    "They decided to travel to Europe this summer.",
+    "I often cook new recipes for my family and friends.",
+    "She has been learning French for over a year now.",
+    "We should appreciate the little moments in life."
   ],
   "interviewScenarios": [
     {
-      "topic": "旅行計劃",
+      "topic": "旅行計畫",
       "intro": "You have agreed to take part in a research study about travel planning.",
       "questions": [
-        "Q1: Can you describe a memorable trip you have taken?",
-        "Q2: What challenges do you usually face when planning a trip?",
-        "Q3: In your opinion, what is the most important aspect of travel planning?",
-        "Q4: What advice would you give someone who is planning their first trip?"
+        "Q1: Can you tell me about your last travel experience?",
+        "Q2: What challenges did you face while planning that trip?",
+        "Q3: How do you feel about the importance of travel in personal growth?",
+        "Q4: What advice would you give someone planning their first trip?"
       ]
     },
     {
-      "topic": "運動習慣",
-      "intro": "You have agreed to take part in a research study about exercise habits.",
+      "topic": "時間管理",
+      "intro": "You have agreed to take part in a research study about time management.",
       "questions": [
-        "Q1: How often do you engage in physical exercise each week?",
-        "Q2: What obstacles do you encounter that make it hard to exercise?",
-        "Q3: Why do you think regular exercise is important for overall health?",
-        "Q4: What tips would you offer to someone trying to start a workout routine?"
+        "Q1: How do you usually manage your time during a busy week?",
+        "Q2: What difficulties do you encounter when trying to stay organized?",
+        "Q3: In your opinion, why is time management crucial for success?",
+        "Q4: What tips would you suggest for improving time management skills?"
       ]
     },
     {
-      "topic": "職業選擇",
-      "intro": "You have agreed to take part in a research study about career choices.",
+      "topic": "健康飲食",
+      "intro": "You have agreed to take part in a research study about healthy eating.",
       "questions": [
-        "Q1: What influenced your decision to pursue your current career?",
-        "Q2: Are there any challenges you face in your job?",
-        "Q3: What do you think makes a career fulfilling or satisfying?",
-        "Q4: What advice would you give to someone deciding on their career path?"
+        "Q1: What is your typical daily diet like?",
+        "Q2: What challenges do you face in maintaining a healthy diet?",
+        "Q3: How important do you think nutrition is for overall health?",
+        "Q4: What advice would you give someone looking to eat healthier?"
       ]
     }
   ]

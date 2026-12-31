@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What time is the meeting?",
+      "q": "What do you think about the new cafeteria menu?",
       "options": [
-        "At 10 AM.",
-        "I'm not sure.",
-        "It's in the afternoon.",
-        "Let's reschedule."
+        "It's great!",
+        "I don't like it.",
+        "I haven't tried it.",
+        "It's too expensive."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Hi, Professor Lee. I wanted to ask about the upcoming project.\nProfessor: Sure! What do you need help with?\nStudent: I'm unsure about the topic selection. Can I get some suggestions?\nProfessor: Absolutely! What interests you the most?",
+    "transcript": "Student: Have you seen the new cafeteria menu?\nAdvisor: Yes, I just checked it out this morning.\nStudent: What do you think of the options?\nAdvisor: I think they are quite diverse this time!",
     "questions": [
       {
-        "q": "What is the student seeking advice on?",
+        "q": "What did the student ask about?",
         "options": [
-          "Choosing a topic.",
-          "Finding resources.",
-          "Understanding the grading criteria.",
-          "Meeting the deadline."
-        ],
-        "correctIndex": 0,
-        "explain": "學生在尋求有關選擇主題的建議。"
-      },
-      {
-        "q": "What does the professor offer to do?",
-        "options": [
-          "Give a lecture.",
-          "Help with suggestions.",
-          "Grade the project.",
-          "Change the topic."
+          "New library hours",
+          "New cafeteria menu",
+          "Upcoming exams",
+          "Campus events"
         ],
         "correctIndex": 1,
-        "explain": "教授提供幫助並給出建議。"
+        "explain": "學生詢問新的餐廳菜單。"
+      },
+      {
+        "q": "How did the advisor respond?",
+        "options": [
+          "Negative remarks",
+          "Neutral comments",
+          "Positive feedback",
+          "Indifferent"
+        ],
+        "correctIndex": 2,
+        "explain": "顧問給了積極的反饋。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The university library will be closed for maintenance this weekend, from Friday evening until Monday morning. Please plan your study sessions accordingly. Thank you for your understanding.",
+    "transcript": "Attention students! The campus library will extend its hours for finals week. Starting Monday, the library will be open from 8 AM to 2 AM. We encourage you to take advantage of these extended hours for your studying needs.",
     "questions": [
       {
-        "q": "When will the library be closed?",
+        "q": "What is the main purpose of the announcement?",
         "options": [
-          "All week.",
-          "Only Friday.",
-          "This weekend.",
-          "Only Saturday."
-        ],
-        "correctIndex": 2,
-        "explain": "圖書館將在這個週末關閉。"
-      },
-      {
-        "q": "Why is the library closed?",
-        "options": [
-          "For holidays.",
-          "For maintenance.",
-          "For renovations.",
-          "Due to staff shortage."
+          "Library closure times",
+          "Extended library hours",
+          "New book arrivals",
+          "Library staff changes"
         ],
         "correctIndex": 1,
-        "explain": "圖書館因維修而關閉。"
+        "explain": "公告的主要目的是延長圖書館的開放時間。"
+      },
+      {
+        "q": "When will the new library hours start?",
+        "options": [
+          "Next week",
+          "This weekend",
+          "Tomorrow",
+          "Monday"
+        ],
+        "correctIndex": 3,
+        "explain": "新的圖書館開放時間將於星期一開始。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we're going to discuss the concept of 'photosynthesis.' Photosynthesis is the process by which green plants, algae, and some bacteria convert light energy into chemical energy. During this process, these organisms use sunlight to convert carbon dioxide and water into glucose and oxygen. The glucose produced serves as food for the plant, while oxygen is released into the atmosphere. This process is crucial for life on Earth, as it provides the oxygen we breathe and is the foundation of the food chain.",
+    "transcript": "Today, we will discuss the concept of 'sustainable development.' Sustainable development is a way of thinking about how we can meet our present needs without compromising the ability of future generations to meet their own needs. It encompasses various aspects, including economic growth, environmental preservation, and social equity. The idea is to find a balance among these areas to create a better quality of life for everyone, now and in the future. By implementing sustainable practices, we can ensure that resources are available for generations to come.",
     "questions": [
       {
-        "q": "What is photosynthesis?",
+        "q": "What is sustainable development?",
         "options": [
-          "Conversion of light energy.",
-          "Release of carbon dioxide.",
-          "Absorption of nutrients.",
-          "Growth of plants."
-        ],
-        "correctIndex": 0,
-        "explain": "光合作用是將光能轉換為化學能的過程。"
-      },
-      {
-        "q": "What do plants produce during photosynthesis?",
-        "options": [
-          "Carbon dioxide.",
-          "Glucose and oxygen.",
-          "Nitrogen.",
-          "Water vapor."
+          "A financial plan",
+          "A way to ensure future resources",
+          "A new economic theory",
+          "A type of environmental policy"
         ],
         "correctIndex": 1,
-        "explain": "植物在光合作用過程中產生葡萄糖和氧氣。"
+        "explain": "可持續發展是確保未來資源的一種方法。"
       },
       {
-        "q": "Why is photosynthesis important?",
+        "q": "Which aspect is NOT mentioned as part of sustainable development?",
         "options": [
-          "It creates heat.",
-          "It provides food for animals.",
-          "It produces oxygen and food.",
-          "It generates electricity."
+          "Economic growth",
+          "Environmental preservation",
+          "Social equity",
+          "Technological advancement"
+        ],
+        "correctIndex": 3,
+        "explain": "技術進步不是可持續發展的一部分。"
+      },
+      {
+        "q": "What is the goal of sustainable practices?",
+        "options": [
+          "To accumulate wealth",
+          "To improve short-term profits",
+          "To create a better quality of life",
+          "To increase population density"
         ],
         "correctIndex": 2,
-        "explain": "光合作用對生命重要，因為它產生氧氣和食物。"
+        "explain": "可持續實踐的目標是創造更好的生活質量。"
       },
       {
-        "q": "What do plants use to perform photosynthesis?",
+        "q": "How does sustainable development view future generations?",
         "options": [
-          "Nutrients from soil.",
-          "Sunlight, carbon dioxide, and water.",
-          "Fossil fuels.",
-          "Minerals from rocks."
+          "As less important",
+          "As a priority",
+          "As a burden",
+          "As irrelevant"
         ],
         "correctIndex": 1,
-        "explain": "植物需要陽光、二氧化碳和水來進行光合作用。"
+        "explain": "可持續發展將未來世代視為優先考量。"
       }
     ]
   }

@@ -2,119 +2,107 @@
   "cloze": {
     "segments": [
       {
-        "text": "The concept of a bioma"
+        "text": "The study of genetics involves the examination of genes, which are the basic units of heredity. Genes are composed of DNA and determine various traits in living organisms. The process of gene expression starts with the transcription of DNA into mRNA. This mRNA then undergoes translation to form proteins. These proteins are essential for many cellular functions and contribute to an organism's phenotype. Genetic variation occurs due to mutations, which can lead to different traits among individuals. Understanding these concepts is crucial for advancements in fields like medicine, agriculture, and conservation. The ability to manipulate genes through techniques such as CRISPR is revolutionizing science."
       },
       {
-        "blank": "ss"
+        "blank": "ics"
       },
       {
-        "text": " is essential in understanding "
+        "text": "Moreover, studying genetics allows scientists to understand hereditary diseases, which can be passed down from one generation to another. This knowledge aids in developing targeted therapies and prevention strategies."
       },
       {
-        "blank": "eco"
+        "blank": "bility"
       },
       {
-        "text": "systems. A biome is a large community of "
+        "text": " Furthermore, genetics plays a significant role in evolution, as it helps explain how species adapt to their environments over time."
       },
       {
-        "blank": "pl"
+        "blank": "tion"
       },
       {
-        "text": "ants and animals that share similar conditions. These "
+        "text": " In conclusion, the field of genetics is a vital area of research that has profound implications for our understanding of life itself."
       },
       {
-        "blank": "hab"
+        "blank": "in"
       },
       {
-        "text": "itats can be found across multiple continents, influencing the "
-      },
-      {
-        "blank": "div"
-      },
-      {
-        "text": "ersity of life. The study of biomes helps scientists to "
-      },
-      {
-        "blank": "an"
-      },
-      {
-        "text": "alyze the impacts of climate change and human activities on ecosystems."
+        "text": " As technology advances, the potential for genetic research continues to expand."
       }
     ]
   },
   "academic": {
-    "passage": "Biomes represent significant ecological communities characterized by specific climates, flora, and fauna. The major biomes include forests, deserts, grasslands, tundra, and aquatic systems. Each biome has adapted to its environment; for example, cactus plants in deserts conserve water, while trees in forests compete for sunlight. Understanding these systems is crucial for conservation efforts, as they support global biodiversity and provide essential resources such as food, medicine, and clean air.",
+    "passage": "Genetics is the branch of biology that studies genes, heredity, and genetic variation in living organisms. It explores how traits are inherited from one generation to the next and how genetic diversity contributes to the adaptability of species. Recent advancements, particularly in molecular genetics, have unveiled the mechanisms behind gene expression and regulation. This knowledge has significant implications for medicine, agriculture, and environmental conservation, as it enables scientists to address issues such as genetic diseases and crop resistance.",
     "questions": [
       {
-        "q": "What is the main purpose of the passage?",
+        "q": "What is the main focus of genetics?",
         "options": [
-          "To describe different biomes",
-          "To explain climate change",
-          "To discuss human effects on the environment",
-          "To analyze plant competition"
+          "Study of heredity and genetic variation",
+          "Study of animal behavior",
+          "Study of ecosystems",
+          "Study of cellular processes"
         ],
         "correctIndex": 0,
-        "explain": "本文的主要目的是描述不同的生物群落及其特徵。"
+        "explain": "遺傳學主要研究遺傳與基因變異的過程，是生物學的一個重要分支。"
       },
       {
-        "q": "Which biome is mentioned as having species that conserve water?",
+        "q": "What can genetic knowledge help develop in medicine?",
         "options": [
-          "Forests",
-          "Deserts",
-          "Grasslands",
-          "Tundra"
+          "Targeted therapies",
+          "New species",
+          "Plant fertilizers",
+          "Animal behavior studies"
         ],
-        "correctIndex": 1,
-        "explain": "沙漠的物種，如仙人掌，具有保水能力。"
+        "correctIndex": 0,
+        "explain": "遺傳學的知識能幫助開發針對疾病的療法。"
       },
       {
-        "q": "What can be inferred about forests from the passage?",
+        "q": "What inference can be made about the role of genetics in agriculture?",
         "options": [
-          "They have many species that need water",
-          "They compete for sunlight",
-          "They are found only in tropical regions",
-          "They do not affect biodiversity"
+          "It is irrelevant to agriculture",
+          "It helps improve crop resistance",
+          "It only focuses on animal breeding",
+          "It has no impact on food supply"
         ],
         "correctIndex": 1,
-        "explain": "根據文章，森林中的植物為了獲取陽光而競爭。"
+        "explain": "遺傳學在農業中的應用可以幫助提高作物的抗性，從而改善食物供應。"
       },
       {
-        "q": "What does the word 'flora' most likely refer to in the passage?",
+        "q": "What does the term 'gene expression' refer to?",
         "options": [
-          "Animal life",
-          "Plant life",
-          "Climate systems",
-          "Soil conditions"
+          "The process by which genes are copied",
+          "The physical traits of an organism",
+          "The inheritance of traits from parents",
+          "The study of genetic coding"
         ],
-        "correctIndex": 1,
-        "explain": "此處的 'flora' 指的是植物生活，即生物群落中的植物。"
+        "correctIndex": 0,
+        "explain": "基因表達是指基因被複製並轉化為蛋白質的過程。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students: The library will be closed for maintenance this Friday from 8 AM to 4 PM. Please plan your study sessions accordingly. We apologize for any inconvenience and appreciate your understanding.",
+    "passage": "Attention students! The campus library will be closed for maintenance on Saturday, October 14th. Please plan your study schedule accordingly. We apologize for any inconvenience caused and appreciate your understanding.",
     "questions": [
       {
-        "q": "When will the library be closed?",
+        "q": "On what date will the campus library be closed?",
         "options": [
-          "This Thursday",
-          "This Friday",
-          "Next Monday",
-          "Next Friday"
+          "October 14th",
+          "October 15th",
+          "October 13th",
+          "October 16th"
         ],
-        "correctIndex": 1,
-        "explain": "圖書館將於本週五關閉，維護時間為8 AM至4 PM。"
+        "correctIndex": 0,
+        "explain": "圖書館將在10月14日關閉，因此這是正確的日期。"
       },
       {
-        "q": "What is the reason for the library closure?",
+        "q": "Why is the library closing?",
         "options": [
-          "Inventory check",
-          "Staff training",
-          "Maintenance",
-          "Public holiday"
+          "For maintenance",
+          "For a holiday",
+          "For an event",
+          "For inventory"
         ],
-        "correctIndex": 2,
-        "explain": "圖書館關閉的原因是維護。"
+        "correctIndex": 0,
+        "explain": "圖書館因為需要維修而關閉。"
       }
     ]
   }

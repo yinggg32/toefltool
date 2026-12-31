@@ -4,40 +4,95 @@
       "words": [
         "the",
         "students",
-        "discussed",
+        "are",
+        "studying",
+        "for",
         "their",
-        "project",
-        "ideas",
-        "during",
-        "class"
+        "final",
+        "exams"
       ],
-      "display": "The students discussed their project ideas during class."
+      "display": "The students are studying for their final exams."
     },
     {
       "words": [
-        "reading",
-        "important",
-        "is",
-        "a",
-        "skill",
-        "for",
-        "academic",
-        "success"
+        "the",
+        "researcher",
+        "presented",
+        "his",
+        "findings",
+        "at",
+        "the",
+        "conference"
       ],
-      "display": "Reading is an important skill for academic success."
+      "display": "The researcher presented his findings at the conference."
+    },
+    {
+      "words": [
+        "she",
+        "enjoys",
+        "reading",
+        "books",
+        "about",
+        "history",
+        "and",
+        "culture"
+      ],
+      "display": "She enjoys reading books about history and culture."
     },
     {
       "words": [
         "the",
         "professor",
-        "offered",
-        "valuable",
-        "feedback",
-        "on",
+        "asked",
         "the",
-        "papers"
+        "students",
+        "to",
+        "submit",
+        "their",
+        "projects"
       ],
-      "display": "The professor offered valuable feedback on the papers."
+      "display": "The professor asked the students to submit their projects."
+    },
+    {
+      "words": [
+        "they",
+        "decided",
+        "to",
+        "organize",
+        "a",
+        "community",
+        "event",
+        "next",
+        "month"
+      ],
+      "display": "They decided to organize a community event next month."
+    },
+    {
+      "words": [
+        "the",
+        "city",
+        "plans",
+        "to",
+        "improve",
+        "public",
+        "transportation",
+        "services"
+      ],
+      "display": "The city plans to improve public transportation services."
+    },
+    {
+      "words": [
+        "his",
+        "presentation",
+        "was",
+        "well",
+        "received",
+        "and",
+        "sparked",
+        "many",
+        "discussions"
+      ],
+      "display": "His presentation was well received and sparked many discussions."
     },
     {
       "words": [
@@ -45,83 +100,30 @@
         "should",
         "participate",
         "in",
-        "group",
-        "discussions",
+        "extracurricular",
+        "activities",
         "to",
-        "learn"
+        "enhance",
+        "their",
+        "skills"
       ],
-      "display": "Students should participate in group discussions to learn."
-    },
-    {
-      "words": [
-        "it",
-        "is",
-        "essential",
-        "to",
-        "manage",
-        "time",
-        "effectively",
-        "during",
-        "exams"
-      ],
-      "display": "It is essential to manage time effectively during exams."
-    },
-    {
-      "words": [
-        "the",
-        "library",
-        "provides",
-        "access",
-        "to",
-        "many",
-        "research",
-        "resources"
-      ],
-      "display": "The library provides access to many research resources."
-    },
-    {
-      "words": [
-        "attending",
-        "lectures",
-        "regularly",
-        "can",
-        "improve",
-        "understanding",
-        "of",
-        "subjects"
-      ],
-      "display": "Attending lectures regularly can improve understanding of subjects."
-    },
-    {
-      "words": [
-        "students",
-        "are",
-        "encouraged",
-        "to",
-        "form",
-        "study",
-        "groups",
-        "for",
-        "better",
-        "learning"
-      ],
-      "display": "Students are encouraged to form study groups for better learning."
+      "display": "Students should participate in extracurricular activities to enhance their skills."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，詢問有關考試的準備建議。",
-    "寄信給宿舍辦公室，請求更換房間的安排。",
-    "寄信給圖書館，詢問藏書的可用性。",
-    "寄信給社團，表示希望加入並要求更多資訊。",
-    "寄信給客戶服務，反映最近的購物體驗問題。",
-    "寄信給學校行政部門，申請加強語言課程的資訊。"
+    "寄信給教授，請假參加會議，解釋因事無法到場。",
+    "寄信給宿舍辦公室，請求更換房間的原因。",
+    "寄信給圖書館，詢問關於延長借書期限的政策。",
+    "寄信給學生會，表達對即將舉行的活動的興趣。",
+    "寄信給客戶服務，反映最近購買商品的問題。",
+    "寄信給學校輔導員，請求諮詢學業上的困難。"
   ],
   "discussionPrompts": [
-    "教授問：「你認為網路對學習的影響是正面還是負面？」",
-    "教授問：「在當今社會，藝術教育的重要性如何？」",
-    "教授問：「科技進步會如何影響未來的工作市場？」",
-    "教授問：「環境保護與經濟發展之間應如何取得平衡？」",
-    "教授問：「文化差異對於國際合作有何影響？」",
-    "教授問：「大學應該如何應對心理健康問題？」"
+    "教授問：「科技對現代社會的影響是正面還是負面？」",
+    "教授問：「全球化是否威脅到本土文化的保存？」",
+    "教授問：「在教育中，傳統教學方式還是現代科技更有效？」",
+    "教授問：「社交媒體對人際關係的影響是什麼？」",
+    "教授問：「氣候變化的主要原因是什麼？」",
+    "教授問：「藝術在社會運動中的角色有多重要？」"
   ]
 }

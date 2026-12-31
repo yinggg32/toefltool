@@ -11758,5 +11758,21 @@
     "zh": "人口過剩",
     "ex": "Overpopulation can exacerbate environmental degradation and resource depletion.",
     "cat": "📰 每日新詞：environmental science"
+  },
+  {
+    "word": "price",
+    "pos": "n./v.",
+    "root": "價格—price",
+    "zh": "價格",
+    "ex": "Price determination is influenced by both supply and demand in the market.",
+    "cat": "📰 每日新詞：economics"
+  },
+  {
+    "word": "industry",
+    "pos": "n.",
+    "root": "產業—industry",
+    "zh": "產業",
+    "ex": "The technology industry has seen rapid growth in recent years.",
+    "cat": "📰 每日新詞：economics"
   }
 ]
