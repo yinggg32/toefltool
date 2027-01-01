@@ -11774,5 +11774,45 @@
     "zh": "產業",
     "ex": "The technology industry has seen rapid growth in recent years.",
     "cat": "📰 每日新詞：economics"
+  },
+  {
+    "word": "macroeconomics",
+    "pos": "n.",
+    "root": "macro-大+economics經濟學",
+    "zh": "宏觀經濟學",
+    "ex": "Macroeconomics examines the behavior of an economy as a whole.",
+    "cat": "📰 每日新詞：economics"
+  },
+  {
+    "word": "microeconomics",
+    "pos": "n.",
+    "root": "micro-小+economics經濟學",
+    "zh": "微觀經濟學",
+    "ex": "Microeconomics focuses on the individual consumers and firms in an economy.",
+    "cat": "📰 每日新詞：economics"
+  },
+  {
+    "word": "producer",
+    "pos": "n.",
+    "root": "pro-向前+duc-引導+er者",
+    "zh": "生產者",
+    "ex": "Producers play a vital role in the supply chain.",
+    "cat": "📰 每日新詞：economics"
+  },
+  {
+    "word": "taxation",
+    "pos": "n.",
+    "root": "tax-稅+ation行為",
+    "zh": "稅收",
+    "ex": "Taxation is a primary method for governments to raise revenue.",
+    "cat": "📰 每日新詞：economics"
+  },
+  {
+    "word": "correlation",
+    "pos": "n.",
+    "root": "cor-共同+relat-關聯+ion行為",
+    "zh": "相關性",
+    "ex": "There is a strong correlation between education levels and income.",
+    "cat": "📰 每日新詞：economics"
   }
 ]

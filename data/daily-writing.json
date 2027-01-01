@@ -4,126 +4,123 @@
       "words": [
         "the",
         "students",
-        "are",
-        "studying",
-        "for",
+        "discussed",
+        "the",
+        "importance",
+        "of",
+        "cultural",
+        "diversity"
+      ],
+      "display": "The students discussed the importance of cultural diversity."
+    },
+    {
+      "words": [
+        "new",
+        "technologies",
+        "have",
+        "changed",
+        "the",
+        "way",
+        "we",
+        "communicate"
+      ],
+      "display": "New technologies have changed the way we communicate."
+    },
+    {
+      "words": [
+        "the",
+        "researchers",
+        "found",
+        "significant",
+        "results",
+        "in",
         "their",
-        "final",
-        "exams"
+        "study"
       ],
-      "display": "The students are studying for their final exams."
+      "display": "The researchers found significant results in their study."
     },
     {
       "words": [
-        "the",
-        "researcher",
-        "presented",
-        "his",
-        "findings",
-        "at",
-        "the",
-        "conference"
+        "many",
+        "people",
+        "believe",
+        "that",
+        "exercise",
+        "improves",
+        "mental",
+        "health"
       ],
-      "display": "The researcher presented his findings at the conference."
-    },
-    {
-      "words": [
-        "she",
-        "enjoys",
-        "reading",
-        "books",
-        "about",
-        "history",
-        "and",
-        "culture"
-      ],
-      "display": "She enjoys reading books about history and culture."
+      "display": "Many people believe that exercise improves mental health."
     },
     {
       "words": [
         "the",
         "professor",
-        "asked",
-        "the",
+        "encouraged",
         "students",
         "to",
-        "submit",
-        "their",
-        "projects"
-      ],
-      "display": "The professor asked the students to submit their projects."
-    },
-    {
-      "words": [
-        "they",
-        "decided",
-        "to",
-        "organize",
-        "a",
-        "community",
-        "event",
-        "next",
-        "month"
-      ],
-      "display": "They decided to organize a community event next month."
-    },
-    {
-      "words": [
-        "the",
-        "city",
-        "plans",
-        "to",
-        "improve",
-        "public",
-        "transportation",
-        "services"
-      ],
-      "display": "The city plans to improve public transportation services."
-    },
-    {
-      "words": [
-        "his",
-        "presentation",
-        "was",
-        "well",
-        "received",
-        "and",
-        "sparked",
-        "many",
+        "participate",
+        "in",
         "discussions"
       ],
-      "display": "His presentation was well received and sparked many discussions."
+      "display": "The professor encouraged students to participate in discussions."
+    },
+    {
+      "words": [
+        "effective",
+        "communication",
+        "skills",
+        "are",
+        "essential",
+        "in",
+        "the",
+        "workplace"
+      ],
+      "display": "Effective communication skills are essential in the workplace."
     },
     {
       "words": [
         "students",
         "should",
-        "participate",
-        "in",
-        "extracurricular",
-        "activities",
-        "to",
-        "enhance",
-        "their",
-        "skills"
+        "develop",
+        "critical",
+        "thinking",
+        "skills",
+        "during",
+        "college"
       ],
-      "display": "Students should participate in extracurricular activities to enhance their skills."
+      "display": "Students should develop critical thinking skills during college."
+    },
+    {
+      "words": [
+        "the",
+        "presentation",
+        "was",
+        "both",
+        "informative",
+        "and",
+        "engaging",
+        "for",
+        "the",
+        "audience"
+      ],
+      "display": "The presentation was both informative and engaging for the audience."
     }
   ],
   "emailPrompts": [
-    "寄信給教授，請假參加會議，解釋因事無法到場。",
-    "寄信給宿舍辦公室，請求更換房間的原因。",
-    "寄信給圖書館，詢問關於延長借書期限的政策。",
-    "寄信給學生會，表達對即將舉行的活動的興趣。",
-    "寄信給客戶服務，反映最近購買商品的問題。",
-    "寄信給學校輔導員，請求諮詢學業上的困難。"
+    "寄信給教授，請求延長論文的截止日期，因為最近遇到了一些挑戰。",
+    "寄信給宿舍辦公室，詢問是否可以更換房間。",
+    "寄信給圖書館，請求延長借書期限，因為還未完成閱讀。",
+    "寄信給社團負責人，詢問如何參加即將舉行的活動。",
+    "寄信給客戶服務部，反映最近一次購物的問題，並要求退款。",
+    "寄信給學校的職業諮詢中心，詢問有關實習機會的資訊。"
   ],
   "discussionPrompts": [
-    "教授問：「科技對現代社會的影響是正面還是負面？」",
-    "教授問：「全球化是否威脅到本土文化的保存？」",
-    "教授問：「在教育中，傳統教學方式還是現代科技更有效？」",
-    "教授問：「社交媒體對人際關係的影響是什麼？」",
-    "教授問：「氣候變化的主要原因是什麼？」",
-    "教授問：「藝術在社會運動中的角色有多重要？」"
+    "教授問：「你認為科技對人際關係的影響是正面還是負面？」",
+    "教授問：「在當今社會中，藝術的作用是什麼？」",
+    "教授問：「環保措施是否應該優先於經濟增長？」",
+    "教授問：「教育應該如何適應快速變化的世界？」",
+    "教授問：「社交媒體如何改變了我們的溝通方式？」",
+    "教授問：「性別平等在職場中的重要性為何？」"
   ]
 }

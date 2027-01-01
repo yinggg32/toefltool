@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What do you think about the new cafeteria menu?",
+      "q": "What did you think of the lecture?",
       "options": [
-        "It's great!",
-        "I don't like it.",
-        "I haven't tried it.",
-        "It's too expensive."
+        "It was really interesting.",
+        "I didn't understand it.",
+        "It was too long.",
+        "I fell asleep."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Have you seen the new cafeteria menu?\nAdvisor: Yes, I just checked it out this morning.\nStudent: What do you think of the options?\nAdvisor: I think they are quite diverse this time!",
+    "transcript": "Student: Did you attend the guest lecture on climate change?\nProfessor: Yes, I found it very informative. What about you?\nStudent: I thought it was a bit overwhelming, honestly.\nProfessor: I can see that. There was a lot of data presented.",
     "questions": [
       {
-        "q": "What did the student ask about?",
+        "q": "What did the student think about the lecture?",
         "options": [
-          "New library hours",
-          "New cafeteria menu",
-          "Upcoming exams",
-          "Campus events"
+          "It was too long.",
+          "It was overwhelming.",
+          "It was boring.",
+          "It was very informative."
         ],
         "correctIndex": 1,
-        "explain": "學生詢問新的餐廳菜單。"
+        "explain": "學生覺得講座的內容讓人感到不知所措。"
       },
       {
-        "q": "How did the advisor respond?",
+        "q": "What does the professor think of the lecture?",
         "options": [
-          "Negative remarks",
-          "Neutral comments",
-          "Positive feedback",
-          "Indifferent"
+          "It was boring.",
+          "It was informative.",
+          "It was confusing.",
+          "It was short."
         ],
-        "correctIndex": 2,
-        "explain": "顧問給了積極的反饋。"
+        "correctIndex": 1,
+        "explain": "教授認為講座內容非常有資訊性。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students! The campus library will extend its hours for finals week. Starting Monday, the library will be open from 8 AM to 2 AM. We encourage you to take advantage of these extended hours for your studying needs.",
+    "transcript": "Attention students, the library will be hosting a special event on renewable energy this Friday at 3 PM. Guest speakers will discuss various topics, including solar power and wind energy. Don't miss this opportunity to learn more and ask questions!",
     "questions": [
       {
-        "q": "What is the main purpose of the announcement?",
+        "q": "What is the topic of the event?",
         "options": [
-          "Library closure times",
-          "Extended library hours",
-          "New book arrivals",
-          "Library staff changes"
+          "Digital technology.",
+          "Renewable energy.",
+          "Climate change.",
+          "Environmental policy."
         ],
         "correctIndex": 1,
-        "explain": "公告的主要目的是延長圖書館的開放時間。"
+        "explain": "活動的主題是可再生能源。"
       },
       {
-        "q": "When will the new library hours start?",
+        "q": "When is the event taking place?",
         "options": [
-          "Next week",
-          "This weekend",
-          "Tomorrow",
-          "Monday"
+          "This Saturday at 2 PM.",
+          "This Friday at 3 PM.",
+          "Next Monday at 1 PM.",
+          "This Wednesday at 5 PM."
         ],
-        "correctIndex": 3,
-        "explain": "新的圖書館開放時間將於星期一開始。"
+        "correctIndex": 1,
+        "explain": "活動定於本週五下午三點舉行。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, we will discuss the concept of 'sustainable development.' Sustainable development is a way of thinking about how we can meet our present needs without compromising the ability of future generations to meet their own needs. It encompasses various aspects, including economic growth, environmental preservation, and social equity. The idea is to find a balance among these areas to create a better quality of life for everyone, now and in the future. By implementing sustainable practices, we can ensure that resources are available for generations to come.",
+    "transcript": "Today, I want to talk about the concept of ecosystem services. Ecosystem services refer to the benefits that humans receive from natural ecosystems. These include provisioning services, such as food and water; regulating services, like climate regulation and flood control; cultural services, which encompass recreational and spiritual benefits; and supporting services that maintain the conditions for life on Earth, including soil formation and nutrient cycling. Understanding these services is crucial for conservation efforts and sustainable development.",
     "questions": [
       {
-        "q": "What is sustainable development?",
+        "q": "What are ecosystem services?",
         "options": [
-          "A financial plan",
-          "A way to ensure future resources",
-          "A new economic theory",
-          "A type of environmental policy"
+          "Benefits from natural ecosystems.",
+          "Negative impacts of ecosystems.",
+          "Wastes produced by nature.",
+          "Only food-related services."
+        ],
+        "correctIndex": 0,
+        "explain": "生態系統服務是指人類從自然生態系統中獲得的好處。"
+      },
+      {
+        "q": "What is an example of provisioning services?",
+        "options": [
+          "Climate regulation.",
+          "Food and water.",
+          "Spiritual benefits.",
+          "Soil formation."
         ],
         "correctIndex": 1,
-        "explain": "可持續發展是確保未來資源的一種方法。"
+        "explain": "供應服務的例子包括食物和水。"
       },
       {
-        "q": "Which aspect is NOT mentioned as part of sustainable development?",
+        "q": "Why is understanding ecosystem services important?",
         "options": [
-          "Economic growth",
-          "Environmental preservation",
-          "Social equity",
-          "Technological advancement"
+          "For entertainment purposes.",
+          "For conservation and sustainability.",
+          "To increase pollution.",
+          "To promote urban development."
         ],
-        "correctIndex": 3,
-        "explain": "技術進步不是可持續發展的一部分。"
+        "correctIndex": 1,
+        "explain": "了解生態系統服務對於保護和可持續發展至關重要。"
       },
       {
-        "q": "What is the goal of sustainable practices?",
+        "q": "Which service helps in maintaining life conditions on Earth?",
         "options": [
-          "To accumulate wealth",
-          "To improve short-term profits",
-          "To create a better quality of life",
-          "To increase population density"
+          "Cultural services.",
+          "Provisioning services.",
+          "Supporting services.",
+          "Regulating services."
         ],
         "correctIndex": 2,
-        "explain": "可持續實踐的目標是創造更好的生活質量。"
-      },
-      {
-        "q": "How does sustainable development view future generations?",
-        "options": [
-          "As less important",
-          "As a priority",
-          "As a burden",
-          "As irrelevant"
-        ],
-        "correctIndex": 1,
-        "explain": "可持續發展將未來世代視為優先考量。"
+        "explain": "支持服務是維持地球生命條件的服務。"
       }
     ]
   }

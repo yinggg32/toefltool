@@ -2,107 +2,101 @@
   "cloze": {
     "segments": [
       {
-        "text": "The study of genetics involves the examination of genes, which are the basic units of heredity. Genes are composed of DNA and determine various traits in living organisms. The process of gene expression starts with the transcription of DNA into mRNA. This mRNA then undergoes translation to form proteins. These proteins are essential for many cellular functions and contribute to an organism's phenotype. Genetic variation occurs due to mutations, which can lead to different traits among individuals. Understanding these concepts is crucial for advancements in fields like medicine, agriculture, and conservation. The ability to manipulate genes through techniques such as CRISPR is revolutionizing science."
+        "text": "The process of photosynthesis is vital for plant growth and survival. It occurs primarily in the leaves, where chlorophyll captures sunlight. This light is used to convert carbon diox"
       },
       {
-        "blank": "ics"
+        "blank": "ide"
       },
       {
-        "text": "Moreover, studying genetics allows scientists to understand hereditary diseases, which can be passed down from one generation to another. This knowledge aids in developing targeted therapies and prevention strategies."
+        "text": " and water into glucose and oxygen. The overall reaction can be summarized by a simple equation. During photosynthesis, plants not only produce food for themselves but also contribute to the Earth's atmosphere by relea"
       },
       {
-        "blank": "bility"
+        "blank": "sing"
       },
       {
-        "text": " Furthermore, genetics plays a significant role in evolution, as it helps explain how species adapt to their environments over time."
+        "text": " oxygen, which is essential for most living organisms. In addition, photosynthesis plays a crucial role in the carbon cycle, helping to regulate levels of carbon dioxide in the atmosphere. Understanding this process is important for comprehending cli"
       },
       {
-        "blank": "tion"
+        "blank": "mate"
       },
       {
-        "text": " In conclusion, the field of genetics is a vital area of research that has profound implications for our understanding of life itself."
-      },
-      {
-        "blank": "in"
-      },
-      {
-        "text": " As technology advances, the potential for genetic research continues to expand."
+        "text": " change and its effects on the environment. Research continues to explore how different factors, such as light intensity and temperature, affect the efficiency of photosynthesis."
       }
     ]
   },
   "academic": {
-    "passage": "Genetics is the branch of biology that studies genes, heredity, and genetic variation in living organisms. It explores how traits are inherited from one generation to the next and how genetic diversity contributes to the adaptability of species. Recent advancements, particularly in molecular genetics, have unveiled the mechanisms behind gene expression and regulation. This knowledge has significant implications for medicine, agriculture, and environmental conservation, as it enables scientists to address issues such as genetic diseases and crop resistance.",
+    "passage": "Photosynthesis is the biochemical process that converts light energy into chemical energy in plants. It primarily occurs in the chloroplasts of plant cells. During this process, plants absorb carbon dioxide from the atmosphere and water from the soil. The light energy captured by chlorophyll drives the conversion of these raw materials into glucose, a sugar that serves as food, and oxygen, which is released as a byproduct. This remarkable ability not only sustains plant life but also supports life on Earth by providing oxygen and food.",
     "questions": [
       {
-        "q": "What is the main focus of genetics?",
+        "q": "What is the main idea of the passage?",
         "options": [
-          "Study of heredity and genetic variation",
-          "Study of animal behavior",
-          "Study of ecosystems",
-          "Study of cellular processes"
+          "The importance of photosynthesis",
+          "The structure of chloroplasts",
+          "The process of cellular respiration",
+          "The role of carbon dioxide"
         ],
         "correctIndex": 0,
-        "explain": "遺傳學主要研究遺傳與基因變異的過程，是生物學的一個重要分支。"
+        "explain": "這篇文章的主要觀點是光合作用的重要性，因為它不僅支持植物的生長，還維持地球上生命的存在。"
       },
       {
-        "q": "What can genetic knowledge help develop in medicine?",
+        "q": "Where does photosynthesis primarily occur?",
         "options": [
-          "Targeted therapies",
-          "New species",
-          "Plant fertilizers",
-          "Animal behavior studies"
+          "In the roots",
+          "In the flowers",
+          "In the leaves",
+          "In the stems"
         ],
-        "correctIndex": 0,
-        "explain": "遺傳學的知識能幫助開發針對疾病的療法。"
+        "correctIndex": 2,
+        "explain": "光合作用主要發生在植物的葉子中，因為葉子裡的葉綠素能夠捕捉陽光。"
       },
       {
-        "q": "What inference can be made about the role of genetics in agriculture?",
+        "q": "What can be inferred about the relationship between photosynthesis and the environment?",
         "options": [
-          "It is irrelevant to agriculture",
-          "It helps improve crop resistance",
-          "It only focuses on animal breeding",
-          "It has no impact on food supply"
+          "Photosynthesis has no impact on the environment",
+          "Photosynthesis contributes to carbon cycling",
+          "Photosynthesis increases carbon dioxide levels",
+          "Photosynthesis is harmful to the environment"
         ],
         "correctIndex": 1,
-        "explain": "遺傳學在農業中的應用可以幫助提高作物的抗性，從而改善食物供應。"
+        "explain": "光合作用有助於碳循環，因為它吸收二氧化碳並釋放氧氣，這對環境非常重要。"
       },
       {
-        "q": "What does the term 'gene expression' refer to?",
+        "q": "What does the term 'chloroplasts' most likely refer to?",
         "options": [
-          "The process by which genes are copied",
-          "The physical traits of an organism",
-          "The inheritance of traits from parents",
-          "The study of genetic coding"
+          "A type of sugar",
+          "An organelle in plant cells",
+          "A process in cellular respiration",
+          "A type of energy"
         ],
-        "correctIndex": 0,
-        "explain": "基因表達是指基因被複製並轉化為蛋白質的過程。"
+        "correctIndex": 1,
+        "explain": "在這個上下文中，'chloroplasts'指的是植物細胞中的一種細胞器，負責光合作用的進行。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students! The campus library will be closed for maintenance on Saturday, October 14th. Please plan your study schedule accordingly. We apologize for any inconvenience caused and appreciate your understanding.",
+    "passage": "Attention students: The library will be closed for maintenance this Saturday. Please plan your study sessions accordingly. We apologize for any inconvenience caused. Regular hours will resume on Monday.",
     "questions": [
       {
-        "q": "On what date will the campus library be closed?",
+        "q": "When will the library be closed?",
         "options": [
-          "October 14th",
-          "October 15th",
-          "October 13th",
-          "October 16th"
+          "Saturday",
+          "Monday",
+          "Friday",
+          "Sunday"
         ],
         "correctIndex": 0,
-        "explain": "圖書館將在10月14日關閉，因此這是正確的日期。"
+        "explain": "公告中明確提到圖書館將在星期六關閉。"
       },
       {
-        "q": "Why is the library closing?",
+        "q": "When will the library reopen?",
         "options": [
-          "For maintenance",
-          "For a holiday",
-          "For an event",
-          "For inventory"
+          "Monday",
+          "Tuesday",
+          "Saturday",
+          "Friday"
         ],
         "correctIndex": 0,
-        "explain": "圖書館因為需要維修而關閉。"
+        "explain": "公告指出，圖書館將在週一恢復正常開放時間。"
       }
     ]
   }
