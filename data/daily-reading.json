@@ -2,101 +2,107 @@
   "cloze": {
     "segments": [
       {
-        "text": "The process of photosynthesis is vital for plant growth and survival. It occurs primarily in the leaves, where chlorophyll captures sunlight. This light is used to convert carbon diox"
+        "text": "The phenomenon of photosynthesis is essential for life on Earth. It occurs in plants, converting light energy into chemical energy, primarily in the form of glucose. This process takes place mainly in the leaves, where chlorophyll absorbs sunlight. The light-dependent reactions generate ATP and NADPH, which are used in the subsequent light-independent reactions, or Calvin cycle, to produce carbohydrates. Importantly, photosynthesis also releases oxygen as a byproduct, which is critical for the survival of aerobic organisms. Over the years, research has shown how various factors such as temperature, light intensity, and CO2 concentration affect photosynthetic rates. Understanding these factors is vital for improving crop yield in an ever-changing climate."
       },
       {
-        "blank": "ide"
+        "blank": "sis"
       },
       {
-        "text": " and water into glucose and oxygen. The overall reaction can be summarized by a simple equation. During photosynthesis, plants not only produce food for themselves but also contribute to the Earth's atmosphere by relea"
+        "text": "The process begins with the absorption of sunlight, which excites electrons in chlorophyll. This excitation leads to the splitting of water molecules, releasing oxygen into the atmosphere. The ATP and NADPH produced during this phase are then utilized in the synthesis of glucose from carbon dioxide."
       },
       {
-        "blank": "sing"
+        "blank": "lvin"
       },
       {
-        "text": " oxygen, which is essential for most living organisms. In addition, photosynthesis plays a crucial role in the carbon cycle, helping to regulate levels of carbon dioxide in the atmosphere. Understanding this process is important for comprehending cli"
+        "text": "Through the Calvin cycle, CO2 is fixed into organic molecules, ultimately producing glucose, which serves as energy for the plant. This intricate system not only sustains plant life but also forms the foundation of the food chain."
       },
       {
-        "blank": "mate"
+        "blank": "trophy"
       },
       {
-        "text": " change and its effects on the environment. Research continues to explore how different factors, such as light intensity and temperature, affect the efficiency of photosynthesis."
+        "text": "Moreover, understanding photosynthesis is crucial in addressing global challenges such as food security and climate change. By optimizing photosynthetic efficiency, scientists can develop crops that are more resilient and productive."
+      },
+      {
+        "blank": "cul"
+      },
+      {
+        "text": "In conclusion, photosynthesis is a complex and vital process that supports life on Earth by providing energy and oxygen, and its study continues to be important in agricultural and environmental research."
       }
     ]
   },
   "academic": {
-    "passage": "Photosynthesis is the biochemical process that converts light energy into chemical energy in plants. It primarily occurs in the chloroplasts of plant cells. During this process, plants absorb carbon dioxide from the atmosphere and water from the soil. The light energy captured by chlorophyll drives the conversion of these raw materials into glucose, a sugar that serves as food, and oxygen, which is released as a byproduct. This remarkable ability not only sustains plant life but also supports life on Earth by providing oxygen and food.",
+    "passage": "Photosynthesis is the process by which green plants and some other organisms convert light energy into chemical energy. It primarily takes place in the chloroplasts of plant cells, where chlorophyll captures sunlight. Water and carbon dioxide are transformed into glucose and oxygen through a series of reactions. This process is essential not only for the plants themselves but also for life on Earth, as it provides oxygen for breathing and organic matter for food. Understanding photosynthesis is crucial for advancements in agriculture and ecology.",
     "questions": [
       {
         "q": "What is the main idea of the passage?",
         "options": [
-          "The importance of photosynthesis",
-          "The structure of chloroplasts",
-          "The process of cellular respiration",
-          "The role of carbon dioxide"
+          "Photosynthesis is essential for life on Earth.",
+          "Photosynthesis occurs in the chloroplasts only during the day.",
+          "Photosynthesis only benefits plants.",
+          "Photosynthesis is a simple chemical reaction."
         ],
         "correctIndex": 0,
-        "explain": "這篇文章的主要觀點是光合作用的重要性，因為它不僅支持植物的生長，還維持地球上生命的存在。"
+        "explain": "這段文字的主要思想在於光合作用對地球生命的重要性。"
       },
       {
-        "q": "Where does photosynthesis primarily occur?",
+        "q": "Where does photosynthesis primarily take place?",
         "options": [
-          "In the roots",
-          "In the flowers",
-          "In the leaves",
-          "In the stems"
-        ],
-        "correctIndex": 2,
-        "explain": "光合作用主要發生在植物的葉子中，因為葉子裡的葉綠素能夠捕捉陽光。"
-      },
-      {
-        "q": "What can be inferred about the relationship between photosynthesis and the environment?",
-        "options": [
-          "Photosynthesis has no impact on the environment",
-          "Photosynthesis contributes to carbon cycling",
-          "Photosynthesis increases carbon dioxide levels",
-          "Photosynthesis is harmful to the environment"
+          "In the mitochondria.",
+          "In the chloroplasts.",
+          "In the roots.",
+          "In the flowers."
         ],
         "correctIndex": 1,
-        "explain": "光合作用有助於碳循環，因為它吸收二氧化碳並釋放氧氣，這對環境非常重要。"
+        "explain": "光合作用主要發生在植物細胞的葉綠體中。"
       },
       {
-        "q": "What does the term 'chloroplasts' most likely refer to?",
+        "q": "Why is understanding photosynthesis important according to the passage?",
         "options": [
-          "A type of sugar",
-          "An organelle in plant cells",
-          "A process in cellular respiration",
-          "A type of energy"
+          "It helps in creating new species.",
+          "It is necessary for improving crop yields and ecological health.",
+          "It explains why some plants grow faster than others.",
+          "It shows how plants reproduce."
         ],
         "correctIndex": 1,
-        "explain": "在這個上下文中，'chloroplasts'指的是植物細胞中的一種細胞器，負責光合作用的進行。"
+        "explain": "了解光合作用有助於改善農作物產量和生態健康。"
+      },
+      {
+        "q": "What does the term 'chlorophyll' refer to in the passage?",
+        "options": [
+          "A kind of sugar produced by plants.",
+          "A pigment that captures sunlight.",
+          "A type of water used in photosynthesis.",
+          "A byproduct of the photosynthetic process."
+        ],
+        "correctIndex": 1,
+        "explain": "在這段文字中，'葉綠素'指的是一種捕獲陽光的色素。"
       }
     ]
   },
   "daily": {
-    "passage": "Attention students: The library will be closed for maintenance this Saturday. Please plan your study sessions accordingly. We apologize for any inconvenience caused. Regular hours will resume on Monday.",
+    "passage": "Attention students: The campus library will be closed for renovations from May 10 to June 1. Please plan accordingly and return any borrowed materials before the closure. Thank you for your understanding.",
     "questions": [
       {
         "q": "When will the library be closed?",
         "options": [
-          "Saturday",
-          "Monday",
-          "Friday",
-          "Sunday"
+          "From May 1 to May 10.",
+          "From May 10 to June 1.",
+          "From June 1 to June 10.",
+          "From May 15 to June 15."
         ],
-        "correctIndex": 0,
-        "explain": "公告中明確提到圖書館將在星期六關閉。"
+        "correctIndex": 1,
+        "explain": "圖書館將於5月10日至6月1日關閉。"
       },
       {
-        "q": "When will the library reopen?",
+        "q": "What should students do before the library closes?",
         "options": [
-          "Monday",
-          "Tuesday",
-          "Saturday",
-          "Friday"
+          "Borrow more books.",
+          "Return any borrowed materials.",
+          "Study in the library.",
+          "Attend library workshops."
         ],
-        "correctIndex": 0,
-        "explain": "公告指出，圖書館將在週一恢復正常開放時間。"
+        "correctIndex": 1,
+        "explain": "學生應在圖書館關閉前歸還借用的資料。"
       }
     ]
   }

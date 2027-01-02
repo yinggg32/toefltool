@@ -1,116 +1,116 @@
 {
   "chooseResponse": [
     {
-      "q": "What did you think of the lecture?",
+      "q": "How was your weekend?",
       "options": [
-        "It was really interesting.",
-        "I didn't understand it.",
-        "It was too long.",
-        "I fell asleep."
+        "It was great, thanks!",
+        "I didn't do much.",
+        "I went hiking.",
+        "I caught up on sleep."
       ],
       "correctIndex": 0
     }
   ],
   "conversation": {
-    "transcript": "Student: Did you attend the guest lecture on climate change?\nProfessor: Yes, I found it very informative. What about you?\nStudent: I thought it was a bit overwhelming, honestly.\nProfessor: I can see that. There was a lot of data presented.",
+    "transcript": "Student: Hey, did you finish the project for class?\nProfessor: Yes, I submitted it yesterday. How about you?\nStudent: I'm almost done, just need to polish it a bit.\nProfessor: That's good to hear. Remember to check the guidelines carefully.",
     "questions": [
       {
-        "q": "What did the student think about the lecture?",
+        "q": "What did the professor submit?",
         "options": [
-          "It was too long.",
-          "It was overwhelming.",
-          "It was boring.",
-          "It was very informative."
+          "A paper",
+          "A project",
+          "An email",
+          "A book"
         ],
         "correctIndex": 1,
-        "explain": "學生覺得講座的內容讓人感到不知所措。"
+        "explain": "教授提交了一個項目。"
       },
       {
-        "q": "What does the professor think of the lecture?",
+        "q": "What does the student need to do?",
         "options": [
-          "It was boring.",
-          "It was informative.",
-          "It was confusing.",
-          "It was short."
+          "Start over",
+          "Polish the project",
+          "Ask for help",
+          "Submit early"
         ],
         "correctIndex": 1,
-        "explain": "教授認為講座內容非常有資訊性。"
+        "explain": "學生需要對項目進行潤飾。"
       }
     ]
   },
   "announcement": {
-    "transcript": "Attention students, the library will be hosting a special event on renewable energy this Friday at 3 PM. Guest speakers will discuss various topics, including solar power and wind energy. Don't miss this opportunity to learn more and ask questions!",
+    "transcript": "Attention students! The library will be closing early this Friday at 5 PM for maintenance. Please plan your visits accordingly. We apologize for any inconvenience this may cause.",
     "questions": [
       {
-        "q": "What is the topic of the event?",
+        "q": "Why is the library closing early?",
         "options": [
-          "Digital technology.",
-          "Renewable energy.",
-          "Climate change.",
-          "Environmental policy."
+          "For a holiday",
+          "For maintenance",
+          "For a meeting",
+          "For an event"
         ],
         "correctIndex": 1,
-        "explain": "活動的主題是可再生能源。"
+        "explain": "圖書館因維護而提前關閉。"
       },
       {
-        "q": "When is the event taking place?",
+        "q": "What time will the library close?",
         "options": [
-          "This Saturday at 2 PM.",
-          "This Friday at 3 PM.",
-          "Next Monday at 1 PM.",
-          "This Wednesday at 5 PM."
+          "4 PM",
+          "5 PM",
+          "6 PM",
+          "7 PM"
         ],
         "correctIndex": 1,
-        "explain": "活動定於本週五下午三點舉行。"
+        "explain": "圖書館將於下午5點關閉。"
       }
     ]
   },
   "talk": {
-    "transcript": "Today, I want to talk about the concept of ecosystem services. Ecosystem services refer to the benefits that humans receive from natural ecosystems. These include provisioning services, such as food and water; regulating services, like climate regulation and flood control; cultural services, which encompass recreational and spiritual benefits; and supporting services that maintain the conditions for life on Earth, including soil formation and nutrient cycling. Understanding these services is crucial for conservation efforts and sustainable development.",
+    "transcript": "Today, we're going to explore the concept of biodiversity. Biodiversity refers to the variety of life on Earth, including different species of plants, animals, and microorganisms. It is crucial for ecosystem health because it ensures natural sustainability for all life forms. A diverse ecosystem can better withstand environmental changes and disasters. Furthermore, biodiversity provides us with food, medicine, and ecosystem services, such as pollination and clean water. Protecting biodiversity is essential for future generations, as it enhances resilience and adaptability in changing conditions.",
     "questions": [
       {
-        "q": "What are ecosystem services?",
+        "q": "What does biodiversity include?",
         "options": [
-          "Benefits from natural ecosystems.",
-          "Negative impacts of ecosystems.",
-          "Wastes produced by nature.",
-          "Only food-related services."
-        ],
-        "correctIndex": 0,
-        "explain": "生態系統服務是指人類從自然生態系統中獲得的好處。"
-      },
-      {
-        "q": "What is an example of provisioning services?",
-        "options": [
-          "Climate regulation.",
-          "Food and water.",
-          "Spiritual benefits.",
-          "Soil formation."
-        ],
-        "correctIndex": 1,
-        "explain": "供應服務的例子包括食物和水。"
-      },
-      {
-        "q": "Why is understanding ecosystem services important?",
-        "options": [
-          "For entertainment purposes.",
-          "For conservation and sustainability.",
-          "To increase pollution.",
-          "To promote urban development."
-        ],
-        "correctIndex": 1,
-        "explain": "了解生態系統服務對於保護和可持續發展至關重要。"
-      },
-      {
-        "q": "Which service helps in maintaining life conditions on Earth?",
-        "options": [
-          "Cultural services.",
-          "Provisioning services.",
-          "Supporting services.",
-          "Regulating services."
+          "Only animals",
+          "Only plants",
+          "Different species",
+          "Only microorganisms"
         ],
         "correctIndex": 2,
-        "explain": "支持服務是維持地球生命條件的服務。"
+        "explain": "生物多樣性包括不同的物種。"
+      },
+      {
+        "q": "Why is biodiversity important?",
+        "options": [
+          "It looks nice",
+          "It ensures ecosystem health",
+          "It costs less money",
+          "It is easy to study"
+        ],
+        "correctIndex": 1,
+        "explain": "生物多樣性對生態系統健康至關重要。"
+      },
+      {
+        "q": "What can a diverse ecosystem do better?",
+        "options": [
+          "Adapt to changes",
+          "Grow faster",
+          "Stay the same",
+          "Require less space"
+        ],
+        "correctIndex": 0,
+        "explain": "多樣化的生態系統能更好地適應變化。"
+      },
+      {
+        "q": "What does biodiversity provide for us?",
+        "options": [
+          "Only air",
+          "Only homes",
+          "Food and medicine",
+          "Only recreation"
+        ],
+        "correctIndex": 2,
+        "explain": "生物多樣性為我們提供食物和藥物。"
       }
     ]
   }

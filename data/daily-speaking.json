@@ -1,45 +1,45 @@
 {
   "shadowSentences": [
-    "I love reading books in my free time.",
-    "My favorite season is autumn because of the colors.",
-    "Cooking new recipes is a fun way to relax.",
-    "Traveling to new places helps me learn a lot.",
-    "I enjoy listening to music while I work or study.",
-    "Watching movies with friends is one of my favorite activities.",
-    "Learning a new language can be both challenging and rewarding.",
-    "Exercising regularly improves both mental and physical health.",
-    "Volunteering in the community creates a sense of belonging.",
-    "Developing a new hobby can enhance your life in many ways."
+    "I love to read books.",
+    "She enjoys going for walks.",
+    "They play soccer every weekend.",
+    "He likes to cook dinner for his friends.",
+    "We often visit the beach in summer.",
+    "I usually go to bed early on weekdays.",
+    "My brother plays the guitar very well.",
+    "She prefers tea over coffee in the morning.",
+    "We always celebrate birthdays with a big party.",
+    "I believe that traveling broadens the mind."
   ],
   "interviewScenarios": [
     {
-      "topic": "飲食習慣",
-      "intro": "You have agreed to take part in a research study about eating habits.",
+      "topic": "旅行計劃",
+      "intro": "You have agreed to take part in a research study about travel planning.",
       "questions": [
-        "Q1: Can you describe your typical eating habits?",
-        "Q2: How do your eating habits affect your daily life?",
-        "Q3: What do you think is the importance of healthy eating?",
-        "Q4: What advice would you give to someone wanting to improve their diet?"
+        "Q1: Can you share your most memorable travel experience?",
+        "Q2: What are some challenges you face when planning trips?",
+        "Q3: How important do you think travel is for personal growth?",
+        "Q4: What advice would you give to someone planning their first trip?"
       ]
     },
     {
-      "topic": "旅行體驗",
-      "intro": "You have agreed to take part in a research study about travel experiences.",
+      "topic": "健康飲食",
+      "intro": "You have agreed to take part in a research study about healthy eating.",
       "questions": [
-        "Q1: What is your most memorable travel experience?",
-        "Q2: What challenges did you face while traveling?",
-        "Q3: How do you feel traveling influences personal growth?",
-        "Q4: What recommendations do you have for first-time travelers?"
+        "Q1: What is your favorite healthy dish to prepare?",
+        "Q2: What difficulties do you encounter when trying to eat healthy?",
+        "Q3: In your opinion, how does diet affect mental health?",
+        "Q4: What tips would you offer to someone wanting to eat healthier?"
       ]
     },
     {
-      "topic": "時間管理",
-      "intro": "You have agreed to take part in a research study about time management.",
+      "topic": "興趣與愛好",
+      "intro": "You have agreed to take part in a research study about hobbies.",
       "questions": [
-        "Q1: How do you typically manage your time each day?",
-        "Q2: What difficulties do you encounter with time management?",
-        "Q3: In your opinion, why is effective time management important?",
-        "Q4: What strategies would you suggest for better time management?"
+        "Q1: What hobby do you enjoy the most and why?",
+        "Q2: Have you faced any obstacles in pursuing your hobbies?",
+        "Q3: How do you think hobbies contribute to a balanced life?",
+        "Q4: What recommendations can you give for finding a new hobby?"
       ]
     }
   ]
